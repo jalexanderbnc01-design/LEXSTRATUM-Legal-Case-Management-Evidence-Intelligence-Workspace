@@ -1,0 +1,612 @@
+﻿TECHNICAL NOISE AND VIBRATION OBSERVATION REPORT — RESIDENTIAL APARTMENT ACOUSTIC & STRUCTURAL LOG
+Systematic Sensory Observation Register, Suspected Transmission Path Analysis, and In-Unit Appliance Baseline
+Field
+	Detail
+	Document ID
+	NVOR-OH-COL-001
+	Revision Number
+	Rev. 0.1 (Initial Baseline Observation Framework)
+	Parent Portfolio Reference
+	Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001)
+	Companion Cross-References
+	APCA-OH-COL-001 | MDR-OH-COL-001 | PER-OH-COL-001 | AECD-OH-COL-001 | MCR-OH-COL-001 | AMIT-OH-COL-001 | MRA-OH-COL-001
+	Creation Date
+	December 7, 2026
+	Last Updated Date
+	December 7, 2026
+	Jurisdiction
+	City of Columbus, Franklin County, State of Ohio, United States
+	Tenant / Primary Observer
+	Jaime A. Hernandez
+	Document Purpose
+	Non-Invasive Architectural Acoustic & Vibration Monitoring Framework
+	
+
+MANDATORY INSTRUMENTATION & EVIDENTIARY DISCLAIMER BANNER:
+NON-CERTIFIED TENANT ACOUSTIC & VIBRATION OBSERVATION LOG. All decibel readings captured via consumer smartphone applications (e.g., iPhone MEMS microphone apps) are indicative field reference values ONLY and DO NOT constitute certified acoustic testing under ANSI S1.4 / IEC 61672 Type 1 or Type 2 sound level meter standards, nor formal STC/IIC laboratory/field ratings under ASTM E336 / ASTM E1007. Consumer smartphones lack NIST-traceable acoustic calibration, exhibit low-frequency roll-off below ~80–100 Hz, and have restricted dynamic range. Throughout this report, verified physical conditions ([VER-COND]) are strictly separated from suspected sound transmission paths ([SUSP-PATH]) and tenant sensory observations ([SENS-OBS]).
+1.0 PROPERTY INFORMATION
+Metadata Field
+	Record Detail
+	Verification Status
+	Subject Property Address
+	[Street Address Not Yet Specified]
+	Not Yet Verified (NYV)
+	Apartment Unit Number
+	[Unit Number NYV]
+	Not Yet Verified (NYV)
+	Vertical Stack / Floor Level
+	[Level NYV / Top-Mid-Bottom NYV]
+	Not Yet Verified (NYV)
+	Adjacent Demising Partitions
+	Above: [NYV] | Below: [NYV] | East: [NYV] | West: [NYV]
+	Not Yet Verified (NYV)
+	Building Structural System
+	Wood-Frame Type V vs. Steel/Concrete Podium [NYV]
+	Not Yet Verified (NYV)
+	Primary Property Management Entity
+	[Property Management Corporate Name NYV]
+	Not Yet Verified (NYV)
+	Building Ownership Entity
+	[Titled Real Estate Entity NYV]
+	Not Yet Verified (NYV)
+	2.0 ASSESSMENT PURPOSE & EVIDENTIARY CLASSIFICATION PROTOCOL
+2.1 Assessment Purpose
+The purpose of this technical report is to systematically record, catalog, and analyze recurring airborne sound, structure-borne impact impulses, continuous or intermittent mechanical equipment emissions, and tactile structural vibrations experienced within the Subject Property unit. This register establishes a methodical baseline to support ongoing landlord maintenance requests, landlord-tenant communication pursuant to statutory habitability standards under Ohio Revised Code Chapter 5321 (O.R.C. § 5321.04), and formal escalation to a board-certified acoustical consultant or the City of Columbus Department of Building and Zoning Services (BZS) / Code Enforcement where warranted.
+2.2 Mandatory Evidentiary Classification Tags
+To prevent premature legal conclusions and maintain evidentiary integrity, all entries in this report, companion registers, and digital appendices must carry explicit evidentiary tags:
+
+
+* [VER-COND] — Verified Physical Condition: A physical assembly defect, visible gap, missing isolation pad, unsealed pipe sleeve, rigid mechanical coupling, or documented hardware deficiency directly observable and photographed within the subject premises. Cross-referenced directly to APCA-OH-COL-001, MDR-OH-COL-001, or PER-OH-COL-001.
+* [SUSP-PATH] — Suspected Sound Transmission Path: An unconfirmed airborne flanking path or structure-borne mechanical/structural coupling route (e.g., shared ceiling joist cavity, continuous unbaffled subfloor, common plumbing chase, rigid HVAC ductwork) inferred from sensory directionality, architectural layout, and building assemblies. Labeled strictly as an unverified hypothesis pending invasive inspection or certified diagnostic acoustic testing.
+* [SENS-OBS] — Tenant Sensory Observation: Auditory, tactile, or visual observations perceived directly and recorded contemporaneously by Tenant Observer Jaime A. Hernandez.
+* [IND-MEAS] — Indicative Consumer Device Reading: Uncalibrated smartphone SPL or spectral readings captured via consumer MEMS hardware, presented solely for relative pattern recognition and frequency context, subject to explicit hardware limitations.
+3.0 APARTMENT LAYOUT REFERENCE & ACOUSTIC ZONE MAPPING
+Room identifiers match the Architectural Existing Conditions Documentation Package (AECD-OH-COL-001).
+
+
+Room Code
+	Architectural Space
+	Primary Demising Boundaries & Flanking Assemblies
+	Assembly Construction [NYV]
+	RM-01
+	Entry / Foyer
+	Common public corridor wall, entry door assembly, corridor drop ceiling
+	[NYV] Hollow/Solid Core Door
+	RM-02
+	Living / Dining Area
+	Demising party wall (adjacent unit), exterior balcony window-wall, ceiling/floor assembly
+	[NYV] Wood/Steel Stud GWB
+	RM-03
+	Kitchen
+	Wet-wall plumbing chase, kitchen demising wall, common floor/ceiling assembly
+	[NYV] Shared Utility Cavity
+	RM-04
+	Primary Bedroom
+	Demising party wall (lateral unit), ceiling/floor assembly (overhead unit), exterior glazing
+	[NYV] Multi-Layer GWB
+	RM-05
+	Bathroom
+	Vertical sanitary riser stack, common vent shaft, ceiling cavity
+	[NYV] Uninsulated Wet Chase
+	RM-06
+	Mechanical / Laundry Closet
+	In-unit air handler closet, vertical return chase, washer/dryer hookups
+	[NYV] Rigid Framed Utility
+	RM-07
+	Exterior Balcony / Glazing Wall
+	Aluminum-framed sliding glass door, perimeter exterior cladding, window mullions
+	[NYV] Single/Double Glazing
+	4.0 NOISE OBSERVATION LOCATIONS (OBS-LOC)
+Standardized observation stations ensure repeatable, spatially consistent sensory observations. All stationary measurements must be taken at seated ear height (~1.2 meters / 4 feet above finished floor) and positioned at least 1.0 meter away from major sound-reflective surfaces unless evaluating localized perimeter flanking.
+
+
+Location Code
+	Room Reference
+	Physical Position within Space
+	Primary Acoustic Interface Monitored
+	OBS-LOC-01
+	RM-01 Entry Foyer
+	Center of foyer, 1.2 m above floor, facing entry threshold
+	Corridor door seal, perimeter jamb flanking
+	OBS-LOC-02
+	RM-02 Living Area
+	Primary seating position, geometric center of space
+	Lateral party wall, overhead floor assembly
+	OBS-LOC-03
+	RM-02 Window Wall
+	1.0 m inward from primary sliding glass door / window assembly
+	Exterior facade transmission, perimeter seal
+	OBS-LOC-04
+	RM-03 Kitchen
+	Center of kitchen workspace, 1.2 m height
+	Countertop penetrations, vertical plumbing chase
+	OBS-LOC-05
+	RM-04 Bedroom Desk
+	Work/desk seated position, 1.2 m height
+	Lateral demising wall, overhead impact plane
+	OBS-LOC-06
+	RM-04 Bed Position
+	Center of mattress headboard plane, seated resting height
+	Headboard partition boundary, overhead ceiling
+	OBS-LOC-07
+	RM-06 Utility Corridor
+	0.5 m outside closed mechanical closet door
+	Mechanical equipment vibration, air handler casing
+	5.0 SUSPECTED NOISE SOURCES VS. VERIFIED CONDITIONS
+Part A: Verified Physical Conditions ([VER-COND])
+Condition ID
+	Physical Description
+	Location
+	Evidence Reference
+	COND-01
+	[NYV — Physical defect / unsealed penetration / missing isolation pad]
+	[RM-##]
+	MDR-OH-COL-001 / PER-OH-COL-001
+	COND-02
+	[NYV — Physical defect / rigid mechanical connection]
+	[RM-##]
+	MDR-OH-COL-001 / PER-OH-COL-001
+	COND-03
+	[NYV — Physical defect / perimeter weatherstrip failure]
+	[RM-##]
+	MDR-OH-COL-001 / PER-OH-COL-001
+	Part B: Suspected Noise Sources & Hypothesized Transmission Paths ([SUSP-PATH])
+Hypothesis ID
+	Suspected Source & Description
+	Inferred Transmission Route / Flanking Mechanism
+	Verification Status
+	PATH-01
+	Overhead residential impact (footfall, heel strikes, object drops)
+	[SUSP-PATH] Wood-frame floor joist cavity lacking resilient channels or decoupled ceiling assembly
+	Unverified Hypothesis (NYV)
+	PATH-02
+	Adjacent lateral speech / home theater audio transmission
+	[SUSP-PATH] Shared electrical outlet boxes positioned back-to-back, uninsulated wall cavity, or unsealed baseboard
+	Unverified Hypothesis (NYV)
+	PATH-03
+	Central / adjacent building mechanical equipment or condenser vibration
+	[SUSP-PATH] Rigid mechanical conduit or refrigerant line coupling directly into structural studs without isolation hangers
+	Unverified Hypothesis (NYV)
+	PATH-04
+	Sanitary drainage rush / water hammer hydraulic impulse
+	[SUSP-PATH] Uninsulated PVC/cast-iron riser unisolated from wood framing inside vertical utility chase
+	Unverified Hypothesis (NYV)
+	6.0 AIRBORNE NOISE OBSERVATIONS
+Airborne noise encompasses sound energy transmitted through air that excites demising walls, floors, ceilings, or door assemblies.
+
+
+* Low-Frequency Sound (<250 Hz): Audible bass rumbles, heavy subwoofer resonance, and low engine idling from exterior roadways or adjacent tenant sound systems. Characterized by long wavelengths that easily bypass standard drywall assemblies and resonate within room cavity dimensions.
+* Mid-Band Sound (250 Hz – 2000 Hz): Intelligible human speech, television dialogue, ringtones, and vocalizations. Perceived as leaking through partition wall voids, hollow doors, back-to-back electrical boxes, or unsealed perimeter trim.
+* High-Frequency Sound (>2000 Hz): Whistling airflow, kitchen utensil clatter, high-pitched mechanical squeals, and small pet activity. Readily attenuated by basic mass but prone to penetrating direct air gaps (perimeter cracks, door sweeps, plumbing sleeves).
+* Directionality & Differentiation: Observers must distinguish direct auditory perception ([SENS-OBS]) from assumed structural boundary leakage ([SUSP-PATH]). Directional auditory logging identifies whether sound energy appears omnidirectional (diffuse reverberation) or distinctly localized to a specific partition or fixture.
+7.0 IMPACT NOISE OBSERVATIONS
+Structure-borne impact sound originates from direct mechanical excitation of the building structure (e.g., floors, joists, structural walls).
+
+
+* Footfall and Heel Strikes: Characterized by heavy low-frequency impulse thuds generated by pedestrian movement on floor surfaces above. In lightweight wood-frame Type V construction, heel strikes induce floor diaphragm deflection, radiating low-frequency thumps directly downward into the ceiling assembly below.
+* Dropped Objects and Sharp Impulses: High-energy transient events exhibiting instantaneous rise times (e.g., dropped hard objects, weights, pet jumping, slamming doors, hard cabinet closures).
+* Dragging and Scrubbing: Sustained frictional structure-borne excitation caused by sliding furniture, heavy vacuum cleaners, or rolling items across uncarpeted, hard-surface subfloors.
+* Acoustic vs. Structural Classification: All perceived thuds are logged as direct sensory perceptions ([SENS-OBS]). The structural attribution to missing underlayment, defective acoustic mats, or lack of ceiling resilient channels (RC-1) is classified strictly as an unconfirmed engineering hypothesis ([SUSP-PATH]).
+8.0 MECHANICAL EQUIPMENT NOISE (BUILDING / CENTRAL SYSTEMS)
+Mechanical noise encompasses steady-state or cycling sound generated by centralized, shared, or neighboring tenant building infrastructure.
+
+
+* Central Roof/Ground Condensers & Chillers: Low-frequency tonal hums (typically 60 Hz fundamental electrical hum and 120 Hz compressor harmonics) transmitted via structural framing or exterior window envelopes.
+* Hydronic Booster Pumps & Domestic Water Risers: High-velocity water flow hiss, turbulence, and pipe rattle occurring when neighboring units operate faucets or showers. Water hammer shock waves occur during sudden valve closures.
+* Elevator Hoist Machinery & Shaft Guide Rails: Transient mechanical whines, relay clicks, and low-frequency rumble transmitted down concrete shafts or structural steel framing during car acceleration and deceleration.
+* Ventilation Exhaust Shafts: Continuous broadband rushing noise or tonal blade-pass whistling induced by central rooftop exhaust blowers or shared ventilation shafts.
+* Boundary Rule: All reported mechanical hums are classified as sensory observations ([SENS-OBS]). The operational state or physical defect of building-level equipment is labeled [SUSP-PATH] unless direct physical access and verification ([VER-COND]) is established.
+9.0 STRUCTURAL VIBRATION OBSERVATIONS
+Structural vibration involves perceptible physical motion or oscillating displacement of interior surfaces, floor assemblies, and household furnishings.
+
+
+* Tactile Human Perception: Oscillations felt physically through the soles of feet while standing on finished flooring, through seating cushions, or directly across desk surfaces and bed headboards during resting periods ([SENS-OBS]).
+* Secondary Visual and Acoustic Indicators:
+   * Fluid Resonance: Observable concentric ripples on the surface of water contained in a clean glass resting on a desk or nightstand.
+   * Acoustic Rattle: Sympathetic vibration of loose glassware, cabinet doors, pendant light fixtures, or wall-hung artwork vibrating against drywall surfaces.
+   * Structural Buzz: Low-frequency tactile buzzing in gypsum wallboard assemblies excited by rigidly coupled plumbing pipes or mechanical compressor lines.
+* Correlation Tracking: Observers must record whether tactile vibrations correlate strictly with discrete external impact events (e.g., footsteps overhead) or persist continuously in synchronization with cyclic mechanical machinery (e.g., central HVAC compressor runtime).
+10.0 IN-UNIT APPLIANCE NOISE & VIBRATION BASELINE
+10.1 In-Unit Appliance Inventory & Operational Baseline
+This baseline documents all appliances located inside Unit [NYV] to distinguish internal operational sounds from exterior or structural building intrusions.
+
+
+Appliance ID
+	Equipment Type & Location
+	Ownership
+	Operational State During Baseline
+	Observed Airborne & Vibration Profile ([SENS-OBS])
+	Indicative Reading ([IND-MEAS — Not Certified])
+	Operational Assessment
+	Related Deficiency ID
+	APP-01
+	Refrigerator / Compressor (RM-03 Kitchen)
+	Landlord-Supplied
+	Active Cooling Cycle
+	Continuous mid-frequency compressor hum; minor vibration at unit frame
+	[NYV] dBA
+	Normal Baseline [NYV]
+	DEF-[NYV]
+	APP-02
+	HVAC Air Handler / Furnace (RM-06 Closet)
+	Landlord-Supplied
+	Blower Fan Active
+	Broadband air rush at return grille; mechanical casing vibration
+	[NYV] dBA
+	Normal Baseline [NYV]
+	DEF-[NYV]
+	APP-03
+	Clothes Washer (RM-06 Closet)
+	Landlord-Supplied
+	Spin Cycle (High RPM)
+	Heavy cyclical vibration; rotational motor whine
+	[NYV] dBA
+	Normal Baseline [NYV]
+	DEF-[NYV]
+	APP-04
+	Clothes Dryer (RM-06 Closet)
+	Landlord-Supplied
+	Active Tumble Cycle
+	Drum rotation thump; airflow rush; potential floor duct backpressure [NYV]
+	[NYV] dBA
+	Normal Baseline [NYV]
+	DEF-[NYV]
+	APP-05
+	Dishwasher (RM-03 Kitchen)
+	Landlord-Supplied
+	Wash / Pump Cycle
+	Water jet wash impact against tub; drain pump hum
+	[NYV] dBA
+	Normal Baseline [NYV]
+	DEF-[NYV]
+	APP-06
+	Bathroom Exhaust Fan (RM-05 Bathroom)
+	Landlord-Supplied
+	Active Continuous
+	High-frequency aerodynamic fan rush; housing vibration
+	[NYV] dBA
+	Normal Baseline [NYV]
+	DEF-[NYV]
+	APP-07
+	Electric Water Heater (RM-06 Closet)
+	Landlord-Supplied
+	Heating Element Active
+	Silent; minor thermal expansion clicks
+	[NYV] dBA
+	Normal Baseline [NYV]
+	DEF-[NYV]
+	10.2 Mandatory Appliance Isolation Protocol
+Prior to recording or logging any perceived external noise or vibration incident in Section 12.0, Tenant Observer Jaime A. Hernandez must verify the operational state of all in-unit appliances:
+
+
+1. Verify whether in-unit HVAC thermostat is actively calling for heating/cooling. If active, log appliance state.
+2. Confirm in-unit refrigerator compressor status (idle vs. running).
+3. Ensure in-unit clothes washer, dryer, and dishwasher are turned completely OFF during logging of subtle external events.
+4. If an external event occurs while an in-unit appliance is operating, document the specific operational status in Column 14 of the Master Register to prevent erroneous misattribution.
+11.0 FREQUENCY AND DURATION ANALYSIS
+11.1 Temporal Distribution Categories
+* Daytime Operational Hours (07:00 – 22:00 EST): Standard daytime activity window. Ambient urban background levels are elevated. Intrusive noise during this period primarily impacts concentration, professional remote work, and basic living comfort.
+* Columbus City Code Nighttime / Quiet Hours (22:00 – 07:00 EST): Regulated nocturnal rest period under municipal noise standards. Ambient background noise falls significantly, increasing the relative audibility, signal-to-noise ratio, and sleep-disruptive potential of mechanical cycles, airborne noise, and overhead impact thuds.
+11.2 Event Duration Classifications
+* Impulsive (< 1 Second): Sudden transient shock events (e.g., dropped objects, hard heel strikes, door slams, mechanical relay snaps). High peak-to-average ratio.
+* Intermittent Bursts (1 Second to 5 Minutes): Sequences of repeated footsteps, brief elevated human conversation, toilet flushing / pipe drainage rush, or short pet running episodes.
+* Cyclic / Periodic (5 Minutes to 45 Minutes): Predictable operational cycles associated with mechanical equipment, such as condenser runtimes, laundry wash cycles, or HVAC fan intervals.
+* Continuous / Steady-State (> 45 Minutes to Continuous): Constant low-frequency hums, continuous exhaust fan operations, or steady highway traffic rumble.
+11.3 Subjective Spectral Profile Characteristics
+* Low-Frequency Thud / Rumble (< 100 Hz): Felt as physical pressure or chest sensation; highly persistent through drywall partitions; subject to severe phone microphone roll-off.
+* Broadband Rushing / White Noise (100 Hz – 2000 Hz): Diffuse air rushing, steady plumbing flow, or highway tire friction.
+* Tonal Whine / Pure Tone (> 500 Hz): Sharp, narrow-band acoustic emissions from failing mechanical bearings, motor slip frequencies, or high-velocity duct whistling.
+12.0 MASTER NOISE & VIBRATION OBSERVATION REGISTER
+All template rows are initialized for baseline observation entry. Zero fabricated numbers or synthetic events are recorded.
+
+
+Obs ID
+	Date
+	Start / End Time
+	Duration
+	Obs Loc
+	Noise Type
+	Suspected Source
+	Verification Status
+	Sev (1-5)
+	Measured Level
+	Measuring Device
+	Measurement Limitations
+	Vibration Description
+	In-Unit Activity / Appliance State
+	Evidence ID
+	OBS-001
+	[NYV]
+	[NYV]
+	[NYV]
+	OBS-LOC-[NYV]
+	[Air / Imp / Mech / Vib]
+	[SUSP-PATH] [NYV]
+	☐ VER ☐ SUSP ☐ NYV
+	[1-5]
+	[NYV] dBA
+	[Device NYV]
+	Uncalibrated consumer MEMS; not ANSI S1.4 compliant; uncert. ref. only
+	[Tactile / Rattle / None]
+	[Activity NYV]; In-unit HVAC/appliances OFF
+	AUD-[NYV] / VID-[NYV]
+	OBS-002
+	[NYV]
+	[NYV]
+	[NYV]
+	OBS-LOC-[NYV]
+	[Air / Imp / Mech / Vib]
+	[SUSP-PATH] [NYV]
+	☐ VER ☐ SUSP ☐ NYV
+	[1-5]
+	[NYV] dBA
+	[Device NYV]
+	Uncalibrated consumer MEMS; not ANSI S1.4 compliant; uncert. ref. only
+	[Tactile / Rattle / None]
+	[Activity NYV]; In-unit HVAC/appliances OFF
+	AUD-[NYV] / VID-[NYV]
+	OBS-003
+	[NYV]
+	[NYV]
+	[NYV]
+	OBS-LOC-[NYV]
+	[Air / Imp / Mech / Vib]
+	[SUSP-PATH] [NYV]
+	☐ VER ☐ SUSP ☐ NYV
+	[1-5]
+	[NYV] dBA
+	[Device NYV]
+	Uncalibrated consumer MEMS; not ANSI S1.4 compliant; uncert. ref. only
+	[Tactile / Rattle / None]
+	[Activity NYV]; In-unit HVAC/appliances OFF
+	AUD-[NYV] / VID-[NYV]
+	OBS-004
+	[NYV]
+	[NYV]
+	[NYV]
+	OBS-LOC-[NYV]
+	[Air / Imp / Mech / Vib]
+	[SUSP-PATH] [NYV]
+	☐ VER ☐ SUSP ☐ NYV
+	[1-5]
+	[NYV] dBA
+	[Device NYV]
+	Uncalibrated consumer MEMS; not ANSI S1.4 compliant; uncert. ref. only
+	[Tactile / Rattle / None]
+	[Activity NYV]; In-unit HVAC/appliances OFF
+	AUD-[NYV] / VID-[NYV]
+	OBS-005
+	[NYV]
+	[NYV]
+	[NYV]
+	OBS-LOC-[NYV]
+	[Air / Imp / Mech / Vib]
+	[SUSP-PATH] [NYV]
+	☐ VER ☐ SUSP ☐ NYV
+	[1-5]
+	[NYV] dBA
+	[Device NYV]
+	Uncalibrated consumer MEMS; not ANSI S1.4 compliant; uncert. ref. only
+	[Tactile / Rattle / None]
+	[Activity NYV]; In-unit HVAC/appliances OFF
+	AUD-[NYV] / VID-[NYV]
+	OBS-006
+	[NYV]
+	[NYV]
+	[NYV]
+	OBS-LOC-[NYV]
+	[Air / Imp / Mech / Vib]
+	[SUSP-PATH] [NYV]
+	☐ VER ☐ SUSP ☐ NYV
+	[1-5]
+	[NYV] dBA
+	[Device NYV]
+	Uncalibrated consumer MEMS; not ANSI S1.4 compliant; uncert. ref. only
+	[Tactile / Rattle / None]
+	[Activity NYV]; In-unit HVAC/appliances OFF
+	AUD-[NYV] / VID-[NYV]
+	OBS-007
+	[NYV]
+	[NYV]
+	[NYV]
+	OBS-LOC-[NYV]
+	[Air / Imp / Mech / Vib]
+	[SUSP-PATH] [NYV]
+	☐ VER ☐ SUSP ☐ NYV
+	[1-5]
+	[NYV] dBA
+	[Device NYV]
+	Uncalibrated consumer MEMS; not ANSI S1.4 compliant; uncert. ref. only
+	[Tactile / Rattle / None]
+	[Activity NYV]; In-unit HVAC/appliances OFF
+	AUD-[NYV] / VID-[NYV]
+	OBS-008
+	[NYV]
+	[NYV]
+	[NYV]
+	OBS-LOC-[NYV]
+	[Air / Imp / Mech / Vib]
+	[SUSP-PATH] [NYV]
+	☐ VER ☐ SUSP ☐ NYV
+	[1-5]
+	[NYV] dBA
+	[Device NYV]
+	Uncalibrated consumer MEMS; not ANSI S1.4 compliant; uncert. ref. only
+	[Tactile / Rattle / None]
+	[Activity NYV]; In-unit HVAC/appliances OFF
+	AUD-[NYV] / VID-[NYV]
+	OBS-009
+	[NYV]
+	[NYV]
+	[NYV]
+	OBS-LOC-[NYV]
+	[Air / Imp / Mech / Vib]
+	[SUSP-PATH] [NYV]
+	☐ VER ☐ SUSP ☐ NYV
+	[1-5]
+	[NYV] dBA
+	[Device NYV]
+	Uncalibrated consumer MEMS; not ANSI S1.4 compliant; uncert. ref. only
+	[Tactile / Rattle / None]
+	[Activity NYV]; In-unit HVAC/appliances OFF
+	AUD-[NYV] / VID-[NYV]
+	OBS-010
+	[NYV]
+	[NYV]
+	[NYV]
+	OBS-LOC-[NYV]
+	[Air / Imp / Mech / Vib]
+	[SUSP-PATH] [NYV]
+	☐ VER ☐ SUSP ☐ NYV
+	[1-5]
+	[NYV] dBA
+	[Device NYV]
+	Uncalibrated consumer MEMS; not ANSI S1.4 compliant; uncert. ref. only
+	[Tactile / Rattle / None]
+	[Activity NYV]; In-unit HVAC/appliances OFF
+	AUD-[NYV] / VID-[NYV]
+	
+
+Severity Rating Scale Definition:
+
+
+* 1 — Barely Perceptible: Audible or tactilely detectable only when listening intently in a completely silent room.
+* 2 — Noticeable / Mild: Readily detected above ambient baseline; does not interrupt conversation, concentration, or sleep.
+* 3 — Moderate / Distracting: Clearly intrusive; requires increased vocal volume or audio volume; causes distraction during quiet work.
+* 4 — Severe / Disruptive: Causes acute sleep arousal, forces relocation to another room, or interrupts telephone/video communications.
+* 5 — Extreme / Uninhabitable: Overwhelming acoustic intrusion or physical vibration rendering room normal occupancy untenable.
+13.0 EFFECTS ON NORMAL APARTMENT USE
+This matrix records purely functional and physical interferences with ordinary residential habitability ([SENS-OBS]) without medical characterization.
+
+
+Functional Life Domain
+	Specific Nature of Documented Interference
+	Primary Room Affected
+	Frequency of Occurrence
+	Evidentiary Tag
+	Sleep / Rest Cycles
+	Acute nocturnal awakening, difficulty initiating sleep due to low-frequency thumping or cyclic hum
+	RM-04 Primary Bedroom
+	[NYV — Episodes/Week]
+	[SENS-OBS]
+	Remote Work / Study
+	Loss of concentration during analytical desk work; intrusion audible on professional microphone
+	RM-04 Bedroom / RM-02 Living Area
+	[NYV — Days/Week]
+	[SENS-OBS]
+	Normal Communication
+	Need to elevate television or spoken voice level above intrusive sound during peak hours
+	RM-02 Living / Dining Area
+	[NYV — Hours/Day]
+	[SENS-OBS]
+	Tactile Physical Rest
+	Physical perception of framing vibration through mattress headboard, desk, or living room floor
+	RM-04 Bedroom / RM-02 Living Area
+	[NYV — Periodic]
+	[SENS-OBS]
+	14.0 SUPPORTING RECORDINGS & DIGITAL EVIDENCE MANIFEST
+Consumer smartphone audio and video recordings document temporal patterns, intermittent occurrences, and qualitative acoustic presence only; they do not establish calibrated decibel sound pressure compliance under legal or municipal standards.
+
+
+Recording ID
+	Timestamp [NYV]
+	Media Format
+	Recording Hardware & App
+	Archive File Path
+	Cryptographic SHA-256 Hash
+	Evidentiary Purpose
+	AUD-001
+	[NYV — YYYY-MM-DD HH:MM]
+	.M4A / .WAV
+	iPhone MEMS [App NYV]
+	/AMLEP-OH-COL-001/05_AUDIO/AUD-001.wav
+	[Pending File Generation Hash NYV]
+	Qualitative audio log
+	AUD-002
+	[NYV — YYYY-MM-DD HH:MM]
+	.M4A / .WAV
+	iPhone MEMS [App NYV]
+	/AMLEP-OH-COL-001/05_AUDIO/AUD-002.wav
+	[Pending File Generation Hash NYV]
+	Qualitative audio log
+	AUD-003
+	[NYV — YYYY-MM-DD HH:MM]
+	.M4A / .WAV
+	iPhone MEMS [App NYV]
+	/AMLEP-OH-COL-001/05_AUDIO/AUD-003.wav
+	[Pending File Generation Hash NYV]
+	Qualitative audio log
+	VID-001
+	[NYV — YYYY-MM-DD HH:MM]
+	.MOV (4K/60)
+	iPhone Camera Primary
+	/AMLEP-OH-COL-001/05_AUDIO/VID-001.mov
+	[Pending File Generation Hash NYV]
+	Physical rattle / fluid ripple
+	VID-002
+	[NYV — YYYY-MM-DD HH:MM]
+	.MOV (4K/60)
+	iPhone Camera Primary
+	/AMLEP-OH-COL-001/05_AUDIO/VID-002.mov
+	[Pending File Generation Hash NYV]
+	Physical rattle / fluid ripple
+	15.0 MANAGEMENT NOTIFICATION HISTORY
+Cross-references communication records logged in the Management Communication Register (MCR-OH-COL-001) and Apartment Maintenance Incident Timeline (AMIT-OH-COL-001).
+
+
+Communication ID
+	Date Logged [NYV]
+	Channel / Method
+	Specific Acoustic / Vibration Defect Reported
+	Landlord / Management Response [NYV]
+	Current Status
+	COMM-01
+	[NYV]
+	Written Email / Portal
+	Notice of recurring overhead impact thumping and partition wall acoustic flanking
+	[Response Pending / NYV]
+	Open
+	COMM-02
+	[NYV]
+	Written Email / Portal
+	Notice of steady mechanical humming and framing vibration
+	[Response Pending / NYV]
+	Open
+	COMM-03
+	[NYV]
+	Written Email / Portal
+	Follow-up requesting physical inspection of mechanical mounts and plumbing chases
+	[Response Pending / NYV]
+	Open
+	16.0 RECOMMENDED INVESTIGATION & DIAGNOSTIC NEXT STEPS
+To establish an objective, certified engineering assessment of the acoustic and vibration conditions within the Subject Property, the following sequential actions are recommended:
+
+
+1. Multi-Week Baseline Logging: Complete the 10-incident observation log in Section 12.0, applying the In-Unit Appliance Isolation Protocol (Section 10.2) to systematically rule out tenant-generated interior sound.
+2. Visual Flanking Path Inspection: Perform a systematic non-destructive inspection of all accessible plumbing penetrations under sinks, perimeter baseboards, electrical outlet plates, HVAC closet penetrations, and exterior window weatherstripping. Log observed physical defects in the Master Deficiency Register (MDR-OH-COL-001).
+3. Formal Written Request for Mechanical Inspection: Submit formal written notice via certified mail or tracked portal communication (MCR-OH-COL-001) requesting property management inspect rooftop/ground HVAC compressor isolation spring mounts, vertical plumbing expansion loops, and building ventilation dampers.
+4. Retention of an INCE-USA Board-Certified Acoustical Consultant: Retain a certified independent acoustical engineering firm to execute formal diagnostic testing under professional standards:
+   * Apparent Sound Transmission Class (ASTC): In-situ measurement of party wall airborne partition insulation pursuant to ASTM E336.
+   * Apparent Impact Insulation Class (AIIC): Field evaluation of floor-ceiling impact transmission utilizing a calibrated standard tapping machine pursuant to ASTM E1007.
+   * Triaxial Vibration Acceleration Monitoring: Continuous calibrated root-mean-square (RMS) and peak particle velocity (PPV) accelerometer logging to evaluate mechanical vibration compliance with ANSI/ASA standards.
+5. Municipal Administrative Referral: If management fails to investigate mechanical equipment structural vibration or if uninsulated penetrations violate fire/building separation requirements, transmit a formal request for inspection to the City of Columbus Department of Building and Zoning Services (BZS) Code Enforcement Division and Columbus Public Health.
+17.0 OBSERVER ATTESTATION & INSTRUMENTATION INTEGRITY SIGN-OFF
+I, Jaime A. Hernandez, primary tenant and observer, hereby attest under penalty of misrepresentation that the observations, temporal stamps, functional impact descriptions, and physical conditions documented in this report (NVOR-OH-COL-001) represent true, accurate, and contemporaneously recorded sensory perceptions. I explicitly declare and affirm that:
+
+
+1. No synthetic, simulated, or fabricated decibel values or physical events have been entered into this document.
+2. All suspected transmission routes, architectural cavities, and external source attributions are designated strictly as unverified hypotheses ([SUSP-PATH]) and are carefully segregated from directly verified physical defects ([VER-COND]) and tenant sensory observations ([SENS-OBS]).
+3. All decibel readings obtained from consumer mobile devices are acknowledged to be non-certified, indicative field reference metrics ([IND-MEAS]) lacking ANSI S1.4 / IEC 61672 Type 1/2 acoustic calibration, and are not represented as certified laboratory sound level measurements.
+4. The in-unit appliance operational baseline (Section 10.0) has been established to ensure internal self-generated noise is accounted for during external noise evaluation.
+
+
+Primary Observer & Tenant Signature:
+
+
+Signature: Person
+Name: Jaime A. Hernandez
+Date: Date
+Jurisdiction: Columbus, Franklin County, State of Ohio
+
+
+Document ID: NVOR-OH-COL-001 | Rev. 0.1 | Technical Noise & Vibration Observation Report — Tenant Record | Jaime A. Hernandez — Columbus, OH

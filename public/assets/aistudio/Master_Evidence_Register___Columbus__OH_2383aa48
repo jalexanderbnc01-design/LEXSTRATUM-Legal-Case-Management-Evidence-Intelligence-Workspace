@@ -1,0 +1,364 @@
+﻿MASTER EVIDENCE REGISTER — CHAIN-OF-CUSTODY & ARCHIVAL INVENTORY
+Multi-Format Digital & Physical Evidence Catalog, Provenance Ledger, and Preservation Protocol
+DOCUMENT CONTROL & REPOSITORY METADATA
+* Document ID: MER-OH-COL-001
+* Revision Number: Rev. 0.1 (Initial Baseline Inventory — Zero Fabricated Files or Incidents)
+* Parent Portfolio Reference: Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001)
+* Companion Cross-References: APCA-OH-COL-001 | MDR-OH-COL-001 | PER-OH-COL-001 | AECD-OH-COL-001 | MCR-OH-COL-001 | AMIT-OH-COL-001 | MRA-OH-COL-001 | NVOR-OH-COL-001 | RHSOR-OH-COL-001 | LCAT-OH-COL-001 | HCCRA-OH-COL-001 | FWN-OH-COL-001 | FDER-OH-COL-001 | QOLIR-OH-COL-001 | VWSF-OH-COL-001
+* Creation Date: December 7, 2026
+* Last Updated Date: December 7, 2026
+* Jurisdiction: City of Columbus, Franklin County, State of Ohio, United States
+* Evidence Custodian Name: Jaime A. Hernandez
+* Property Address / Unit: Place
+
+
+MANDATORY CHAIN-OF-CUSTODY & ORIGINAL-FILE ISOLATION NOTICE: This Master Evidence Register (MER-OH-COL-001) serves as the authoritative index for all digital and physical evidence within Portfolio AMLEP-OH-COL-001. In strict compliance with evidentiary authentication rules: (1) Original native files ([ORIG]) MUST be preserved untouched in a read-only vault (/01_ORIGINALS_READ_ONLY/) with intact EXIF/creation metadata and SHA-256 cryptographic hashes; (2) Any annotated, cropped, redaction-masked, compressed, or exported working copies ([DERIV]) MUST be stored separately in (/02_DERIVATIVES_WORKING/) under a distinct Evidence ID linked back to the parent Original ID; and (3) Zero evidence items, filenames, dates, or hashes have been fabricated—all baseline entries are initialized cleanly as [NYV] pending file ingestion.
+SECTION 1.0 — EVIDENCE TAXONOMY & DIRECTORY ISOLATION ARCHITECTURE
+1.1 Supported Evidence Type Taxonomy
+The repository accommodates twelve distinct digital and physical evidence classes. Each class is governed by specific format intake constraints and statutory considerations:
+
+
+1. Photographs (EVD-PHO-###): Native camera captures (.HEIC, .JPG, .DNG, .PNG) retaining unaltered EXIF timestamps, GPS coordinates, camera hardware serials, and lens configurations.
+2. Videos (EVD-VID-###): Native unedited video captures (.MOV, .MP4) documenting active plumbing leaks, HVAC failures, structural collapses, or dynamic environmental conditions.
+3. Audio recordings (EVD-AUD-###): Native acoustic/voice recordings (.M4A, .WAV) documenting mechanical noise levels, tenant-landlord conferences, or phone calls. Recorded in compliance with Ohio one-party consent law under Ohio Revised Code (O.R.C.) § 2933.52.
+4. Emails (EVD-EML-###): Native internet message archives (.EML, .MSG) containing complete, unedited RFC 5322 transit/SMTP headers, coupled with secondary PDF visual renderings showing exact recipient and transmission metadata.
+5. Text messages (EVD-SMS-###): Full-thread SMS/MMS conversation exports (.XML, .CSV, .PDF) and uncropped mobile screen captures displaying verified contact telephone numbers and absolute chronological timestamps.
+6. Maintenance tickets (EVD-TKT-###): Native tenant portal transaction exports, maintenance ticketing receipts, automated confirmation emails, and internal resolution status updates.
+7. Lease documents (EVD-LSE-###): Fully executed residential lease agreements, community rules and regulations addenda, lead-based paint disclosures, move-in/move-out condition checklists, and formal renewal/rent increase instruments.
+8. Receipts (EVD-RCT-###): Itemized point-of-sale merchant receipts, licensed contractor invoices, space-heater/dehumidifier acquisition receipts, temporary lodging bills, and utility statements cross-referenced to FDER-OH-COL-001.
+9. Inspection reports (EVD-INS-###): Official municipal notices of code violation from the Columbus Department of Building and Zoning Services (BZS), Columbus Division of Fire, Columbus Public Health, or independent certified environmental/indoor air quality (IAQ) hygienists.
+10. Architectural drawings (EVD-ARC-###): Dimensional floor plans, architectural space diagrams, ceiling moisture-mapping overlays, and structural schematic sheets cross-referenced to AECD-OH-COL-001.
+11. Witness statements (EVD-WST-###): Formal sworn or unsworn declarations, signed Voluntary Witness Statement Forms (VWSF-OH-COL-001 / WST-###), and third-party neighbor/contractor affidavits.
+12. Formal notices (EVD-NTC-###): Formal statutory notices to remedy under O.R.C. § 5321.07 (FWN-OH-COL-001), accompanied by USPS Certified Mail receipts, electronic tracking delivery histories, and green return cards.
+1.2 Mandatory Directory Structure & Original vs. Derivative Isolation
+To prevent claims of spoliation or digital alteration, the storage volume strictly isolates read-only source files from processed derivatives using the following hierarchy:
+
+
+* /AMLEP-OH-COL-001_ARCHIVE/
+   * /01_ORIGINALS_READ_ONLY/ (Read-only master vault; strictly write-protected; no internal renames or re-encodings)
+      * /01_PHO/ — Native camera photographs
+      * /02_VID/ — Native video footage
+      * /03_AUD/ — Native audio recordings
+      * /04_EML/ — Raw .eml/.msg source files
+      * /05_SMS/ — Raw text message database extracts and native device screenshots
+      * /06_TKT/ — Raw portal confirmation PDFs and system records
+      * /07_LSE/ — Executed lease contracts and signed addenda
+      * /08_RCT/ — Native merchant receipts and billing PDFs
+      * /09_INS/ — Municipal and third-party inspection certifications
+      * /10_ARC/ — As-built drawings and architectural vector files
+      * /11_WST/ — Signed witness statements and sworn declarations
+      * /12_NTC/ — Formal legal notices and postal return cards
+   * /02_DERIVATIVES_WORKING/ (Working repository for crop-zooms, redactions, brightness adjustments, court exhibit assembly, and trial binders)
+   * /03_HASH_MANIFESTS/ (Cryptographic digest manifests containing SHA-256 baseline hashes and intake verification timestamps)
+1.3 Confidentiality Classification Tiers
+Every evidence record is assigned a confidentiality designation to protect personal data and maintain legal privilege:
+
+
+* [CONF-PUB] Public / Shareable Record: Unrestricted evidentiary material suitable for unredacted disclosure to municipal code enforcement inspectors, housing court dockets, or adverse parties.
+* [CONF-REST] Restricted — Personal Identifying Information (PII): Contains sensitive private details (personal phone numbers, private personal email addresses, lease account IDs). Requires redaction before public dissemination or docket upload.
+* [CONF-PRIV] Strictly Confidential — Financial / Medical / Attorney-Client Privileged: Contains banking records, credit card account numbers, personal medical history, or protected legal strategy work-product. Disclosure is strictly barred absent specific legal advice or protective order.
+SECTION 2.0 — MASTER EVIDENCE REGISTER TABLE
+Evidence ID
+	Evidence Type
+	Title
+	Description
+	Date Created
+	Date Collected
+	Original Filename
+	Original Source
+	File Location
+	Related Deficiency ID
+	Related Incident ID
+	Related Maint. Request
+	Copy Type
+	File Mod. History
+	Verification Status
+	Confidentiality
+	EVD-PHO-001
+	Photographs
+	Primary Condition Capture [NYV]
+	Native digital camera image documenting localized maintenance deficiency.
+	[NYV — YYYY-MM-DD HH:MM]
+	[NYV — YYYY-MM-DD]
+	[NYV — Native Filename.ext]
+	[NYV — Primary Device Model]
+	/01_ORIGINALS_READ_ONLY/01_PHO/
+	[MDR-OH-COL-001 ID — NYV]
+	[AMIT-OH-COL-001 INC-### — NYV]
+	[MCR-OH-COL-001 ID — NYV]
+	[ORIG] Native Original
+	[SHA-256: NYV | Read-Only Locked; Zero Edits]
+	☐ Unverified [NYV]
+	☐ [CONF-PUB]
+	EVD-PHO-001-D01
+	Photographs
+	Primary Condition Capture (Annotated) [NYV]
+	Derivative working copy of EVD-PHO-001 featuring dimensional callout overlays and defect indicators.
+	[NYV — YYYY-MM-DD HH:MM]
+	[NYV — YYYY-MM-DD]
+	EVD-PHO-001_Annotated.png
+	Derived from EVD-PHO-001
+	/02_DERIVATIVES_WORKING/01_PHO/
+	[MDR-OH-COL-001 ID — NYV]
+	[AMIT-OH-COL-001 INC-### — NYV]
+	[MCR-OH-COL-001 ID — NYV]
+	[DERIV of EVD-PHO-001] Annotated Copy
+	[Derived from EVD-PHO-001 on YYYY-MM-DD: Added dimension callouts]
+	☐ Unverified [NYV]
+	☐ [CONF-PUB]
+	EVD-VID-001
+	Videos
+	Dynamic Active Defect Capture [NYV]
+	Native unedited digital video recording showing continuous active defect or malfunction.
+	[NYV — YYYY-MM-DD HH:MM]
+	[NYV — YYYY-MM-DD]
+	[NYV — Native Filename.ext]
+	[NYV — Primary Device Model]
+	/01_ORIGINALS_READ_ONLY/02_VID/
+	[MDR-OH-COL-001 ID — NYV]
+	[AMIT-OH-COL-001 INC-### — NYV]
+	[MCR-OH-COL-001 ID — NYV]
+	[ORIG] Native Original
+	[SHA-256: NYV | Read-Only Locked; Zero Edits]
+	☐ Unverified [NYV]
+	☐ [CONF-PUB]
+	EVD-AUD-001
+	Audio Recordings
+	Environmental / Acoustic Capture [NYV]
+	Native audio recording documenting ambient decibel levels, mechanical chatter, or verbal discussion (O.R.C. § 2933.52).
+	[NYV — YYYY-MM-DD HH:MM]
+	[NYV — YYYY-MM-DD]
+	[NYV — Native Filename.ext]
+	[NYV — Voice Recorder / Mobile App]
+	/01_ORIGINALS_READ_ONLY/03_AUD/
+	[MDR-OH-COL-001 ID — NYV]
+	[AMIT-OH-COL-001 INC-### — NYV]
+	[MCR-OH-COL-001 ID — NYV]
+	[ORIG] Native Original
+	[SHA-256: NYV | Read-Only Locked; Zero Edits]
+	☐ Unverified [NYV]
+	☐ [CONF-REST]
+	EVD-EML-001
+	Emails
+	Written Notice / Transmission [NYV]
+	Native email message archive with RFC 5322 header metadata preserved for evidentiary routing.
+	[NYV — YYYY-MM-DD HH:MM]
+	[NYV — YYYY-MM-DD]
+	[NYV — Message_Export.eml]
+	[NYV — Native Mail Client]
+	/01_ORIGINALS_READ_ONLY/04_EML/
+	[MDR-OH-COL-001 ID — NYV]
+	[AMIT-OH-COL-001 INC-### — NYV]
+	[MCR-OH-COL-001 ID — NYV]
+	[ORIG] Native Original
+	[SHA-256: NYV | Read-Only Locked; Zero Edits]
+	☐ Unverified [NYV]
+	☐ [CONF-REST]
+	EVD-SMS-001
+	Text Messages
+	Incident Communication Thread [NYV]
+	Full-thread SMS/MMS exchange record displaying recipient numbers and explicit delivery timestamps.
+	[NYV — YYYY-MM-DD HH:MM]
+	[NYV — YYYY-MM-DD]
+	[NYV — Thread_Export.xml]
+	[NYV — Mobile Operating System]
+	/01_ORIGINALS_READ_ONLY/05_SMS/
+	[MDR-OH-COL-001 ID — NYV]
+	[AMIT-OH-COL-001 INC-### — NYV]
+	[MCR-OH-COL-001 ID — NYV]
+	[ORIG] Native Original
+	[SHA-256: NYV | Read-Only Locked; Zero Edits]
+	☐ Unverified [NYV]
+	☐ [CONF-REST]
+	EVD-TKT-001
+	Maintenance Tickets
+	Portal Work Order Submission [NYV]
+	Electronic service request confirmation generated by landlord portal management software.
+	[NYV — YYYY-MM-DD HH:MM]
+	[NYV — YYYY-MM-DD]
+	[NYV — Portal_Ticket.pdf]
+	[NYV — Property Portal System]
+	/01_ORIGINALS_READ_ONLY/06_TKT/
+	[MDR-OH-COL-001 ID — NYV]
+	[AMIT-OH-COL-001 INC-### — NYV]
+	[MCR-OH-COL-001 ID — NYV]
+	[ORIG] Native Original
+	[SHA-256: NYV | Read-Only Locked; Zero Edits]
+	☐ Unverified [NYV]
+	☐ [CONF-PUB]
+	EVD-LSE-001
+	Lease Documents
+	Executed Residential Lease Contract [NYV]
+	Fully countersigned residential lease agreement, incorporating all statutory addenda and tenant covenants.
+	[NYV — YYYY-MM-DD HH:MM]
+	[NYV — YYYY-MM-DD]
+	[NYV — Executed_Lease.pdf]
+	[NYV — Landlord Electronic Portal]
+	/01_ORIGINALS_READ_ONLY/07_LSE/
+	[MDR-OH-COL-001 ID — NYV]
+	[AMIT-OH-COL-001 INC-### — NYV]
+	[MCR-OH-COL-001 ID — NYV]
+	[ORIG] Native Original
+	[SHA-256: NYV | Read-Only Locked; Zero Edits]
+	☐ Unverified [NYV]
+	☐ [CONF-REST]
+	EVD-RCT-001
+	Receipts
+	Out-of-Pocket Expense Proof [NYV]
+	Itemized invoice and point-of-sale receipt verifying financial mitigation expense under FDER-OH-COL-001.
+	[NYV — YYYY-MM-DD HH:MM]
+	[NYV — YYYY-MM-DD]
+	[NYV — Merchant_Invoice.pdf]
+	[NYV — Retail Merchant / Contractor]
+	/01_ORIGINALS_READ_ONLY/08_RCT/
+	[MDR-OH-COL-001 ID — NYV]
+	[AMIT-OH-COL-001 INC-### — NYV]
+	[MCR-OH-COL-001 ID — NYV]
+	[ORIG] Native Original
+	[SHA-256: NYV | Read-Only Locked; Zero Edits]
+	☐ Unverified [NYV]
+	☐ [CONF-REST]
+	EVD-INS-001
+	Inspection Reports
+	Code Enforcement Inspection Report [NYV]
+	Official municipal notice of housing code violation or independent certified physical inspection audit.
+	[NYV — YYYY-MM-DD HH:MM]
+	[NYV — YYYY-MM-DD]
+	[NYV — Official_Report.pdf]
+	[NYV — Municipal Agency / Inspector]
+	/01_ORIGINALS_READ_ONLY/09_INS/
+	[MDR-OH-COL-001 ID — NYV]
+	[AMIT-OH-COL-001 INC-### — NYV]
+	[MCR-OH-COL-001 ID — NYV]
+	[ORIG] Native Original
+	[SHA-256: NYV | Read-Only Locked; Zero Edits]
+	☐ Unverified [NYV]
+	☐ [CONF-PUB]
+	EVD-ARC-001
+	Architectural Drawings
+	As-Built Layout & Defect Mapping [NYV]
+	Scaled dimensional floor plan showing location, spatial extent, and spread of physical defects.
+	[NYV — YYYY-MM-DD HH:MM]
+	[NYV — YYYY-MM-DD]
+	[NYV — FloorPlan_AECD.pdf]
+	[AECD-OH-COL-001 Drafting]
+	/01_ORIGINALS_READ_ONLY/10_ARC/
+	[MDR-OH-COL-001 ID — NYV]
+	[AMIT-OH-COL-001 INC-### — NYV]
+	[MCR-OH-COL-001 ID — NYV]
+	[ORIG] Native Original
+	[SHA-256: NYV | Read-Only Locked; Zero Edits]
+	☐ Unverified [NYV]
+	☐ [CONF-PUB]
+	EVD-WST-001
+	Witness Statements
+	Voluntary Witness Statement Form [NYV]
+	Executed declaration from third-party neighbor, visitor, or tradesperson detailing sensory observations.
+	[NYV — YYYY-MM-DD HH:MM]
+	[NYV — YYYY-MM-DD]
+	[NYV — Statement_Signed.pdf]
+	[VWSF-OH-COL-001 Witness]
+	/01_ORIGINALS_READ_ONLY/11_WST/
+	[MDR-OH-COL-001 ID — NYV]
+	[AMIT-OH-COL-001 INC-### — NYV]
+	[MCR-OH-COL-001 ID — NYV]
+	[ORIG] Native Original
+	[SHA-256: NYV | Read-Only Locked; Zero Edits]
+	☐ Unverified [NYV]
+	☐ [CONF-REST]
+	EVD-NTC-001
+	Formal Notices
+	Statutory Notice to Remedy Conditions [NYV]
+	Formal written notice issued pursuant to O.R.C. § 5321.07 along with certified mail return receipt.
+	[NYV — YYYY-MM-DD HH:MM]
+	[NYV — YYYY-MM-DD]
+	[NYV — Legal_Notice_FWN.pdf]
+	[FWN-OH-COL-001 Delivery]
+	/01_ORIGINALS_READ_ONLY/12_NTC/
+	[MDR-OH-COL-001 ID — NYV]
+	[AMIT-OH-COL-001 INC-### — NYV]
+	[MCR-OH-COL-001 ID — NYV]
+	[ORIG] Native Original
+	[SHA-256: NYV | Read-Only Locked; Zero Edits]
+	☐ Unverified [NYV]
+	☐ [CONF-PUB]
+	SECTION 3.0 — EVIDENCE PRESERVATION INSTRUCTIONS & CHAIN-OF-CUSTODY SOP
+3.1 Immediate Capture & Native Export Rules
+* Bypass Social-Media Compression: Never transfer raw photographic or videographic evidence through consumer messaging applications (such as standard SMS, MMS, or instant messengers) that strip Exchangeable Image File Format (EXIF) metadata or re-encode media. Evidence must be transferred directly from capture devices via direct physical USB cabling, Apple AirDrop (unconverted), or lossless cloud transfers.
+* Preserve Camera Native Properties: Never edit, rotate, crop, or apply post-processing color adjustments directly to a camera original. The file's native file system timestamp, EXIF hardware parameters, and embedded GPS tags must remain unmodified.
+* Lossless Email Archival: When cataloging email transmissions, export the native file format directly from the mail client (.eml or .msg) to capture all underlying server hops, routing IP addresses, and authentic timestamps. Generate an unedited visual PDF capture as a secondary working document.
+3.2 Cryptographic Hashing & Read-Only Locking
+* Hash Digest Ingestion: Promptly upon transferring any raw digital asset into the primary archive vault (/01_ORIGINALS_READ_ONLY/), the Evidence Custodian must generate a 256-bit cryptographic checksum.
+   * Windows PowerShell: Get-FileHash -Algorithm SHA256 "path\to\filename.ext"
+   * macOS / Linux Terminal: shasum -a 256 /path/to/filename.ext
+* Ledger Registration: The resulting 64-character hexadecimal string must be logged immediately in /03_HASH_MANIFESTS/evidence_manifest.sha256 and recorded in Column 14 of Section 2.0.
+* Write Protection: Once ingested and hashed, the custodian must configure the operating system file permissions to read-only (attrib +r on Windows or chmod 444 on Unix/macOS) to prevent accidental modification or file deletion.
+3.3 Derivative Creation Workflow
+* Mandatory Cloned Origin: When creating trial exhibits, court packets, or annotated images highlighting specific defects, the user must duplicate the native file into /02_DERIVATIVES_WORKING/. The original master file must never be opened in an editing tool.
+* Identifier Standardization: The derivative item must receive a progressive suffix tied to its parent ID (e.g., EVD-PHO-001-D01).
+* Transformation Logging: Every modification applied to the derivative copy (such as digital arrows, scale bars, contrast adjustments, personal data redactions, or page reductions) must be cataloged in Column 14 of this register along with the processing date and purpose.
+3.4 Physical Evidence Preservation
+* Archival Enclosure: Tangible physical records—such as USPS Certified Mail receipts, postal green cards, printed municipal correction orders, and physical material specimens—must be stored in moisture-resistant archival protective sleeves.
+* Physical-to-Digital Indexing: Each protective sleeve must be labeled with its assigned Evidence ID (e.g., EVD-NTC-001 or EVD-RCT-001). Physical specimens must be photographed in native resolution with a dimensional scale ruler prior to long-term storage or disposal.
+SECTION 4.0 — 3-2-1 REDUNDANT BACKUP PROCEDURES & VERIFICATION SCHEDULE
+To maintain legal defensibility and prevent data loss, the evidence portfolio implements a strict 3-2-1 backup architecture: three complete copies of all data, stored across two different media types, with at least one copy maintained off-site.
+
+
+* Tier 1 (Primary Local Workstation Archive): Dedicated local workstation directory (E:\slate\AMLEP-OH-COL-001_ARCHIVE\ or local system drive) configured with write-protection enabled on the master vault /01_ORIGINALS_READ_ONLY/.
+* Tier 2 (Offline External Media Copy): Dedicated hardware-encrypted external solid-state drive (SSD) or USB volume, kept disconnected from networked machines and stored in an on-site, fire-resistant lockbox. Synced every seven calendar days or immediately following major evidence intake.
+* Tier 3 (Encrypted Cloud Repository): Secure, client-side encrypted cloud volume (Google Drive or enterprise object storage) with version control enforcement and multi-factor authentication, providing disaster recovery capability.
+Backup Verification & Cryptographic Audit Log
+Verification ID
+	Audit Date
+	Target Backup Tier
+	File Count
+	Cryptographic Match
+	Auditor Notes
+	Custodian Initials
+	BKP-001
+	2026-12-07
+	Tier 1 (Primary Local)
+	0 Active Files
+	Pass (Baseline Initialized)
+	Master directory tree initialized; read-only access confirmed.
+	JAH
+	BKP-002
+	[NYV — Date]
+	Tier 2 (Offline External)
+	[NYV]
+	☐ Pass | ☐ Fail
+	Pending primary file intake and offline drive synchronization.
+	[NYV]
+	BKP-003
+	[NYV — Date]
+	Tier 3 (Encrypted Cloud)
+	[NYV]
+	☐ Pass | ☐ Fail
+	Pending encrypted remote container push.
+	[NYV]
+	BKP-004
+	[NYV — Date]
+	Tier 1 / Tier 2 Full Audit
+	[NYV]
+	☐ Pass | ☐ Fail
+	Scheduled bi-weekly recursive SHA-256 integrity verification.
+	[NYV]
+	SECTION 5.0 — EVIDENCE CUSTODIAN ATTESTATION & INTEGRITY SIGN-OFF
+I, Jaime A. Hernandez, acting in the capacity of Evidence Custodian for the Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001), do hereby attest, certify, and affirm under penalty of perjury under the laws of the State of Ohio and the United States of America that:
+
+
+1. Separation of Originals and Working Copies: All original native digital files ([ORIG]) deposited into this archival system are maintained completely untouched in the write-protected directory /01_ORIGINALS_READ_ONLY/. Any working copies, annotations, redactions, or visual highlights ([DERIV]) are stored separately in /02_DERIVATIVES_WORKING/ under unique identifier codes, preserving the evidentiary integrity of the source files.
+2. Cryptographic Validation: SHA-256 cryptographic hashes and chronological audit histories recorded in this register reflect the authentic file digests calculated at intake, guaranteeing that no spoliation, silent file corruption, or digital manipulation has occurred.
+3. Zero Fabrication Baseline: No files, dates, incident details, or cryptographic digests have been fabricated or presumed. All entries within this initial baseline register (Rev. 0.1) are accurately logged as Not Yet Verified ([NYV]) pending formal file ingestion and verification.
+
+
+Evidence Custodian: Jaime A. Hernandez
+
+
+Signature: Person
+
+
+Attestation Date: December 7, 2026
+
+
+Revision Affirmed: Rev. 0.1 (Baseline Inventory)

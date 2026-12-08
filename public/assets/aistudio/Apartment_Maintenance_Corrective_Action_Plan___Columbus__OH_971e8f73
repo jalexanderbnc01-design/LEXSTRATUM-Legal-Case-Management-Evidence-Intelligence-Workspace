@@ -1,0 +1,236 @@
+﻿APARTMENT MAINTENANCE CORRECTIVE ACTION PLAN
+Phased Remediation Framework, Diagnostic-First Protocol, and Verification Ledger
+DOCUMENT CONTROL BLOCK
+Control Field
+	Baseline Value
+	Control Field
+	Baseline Value
+	Document ID
+	CAP-OH-COL-001
+	Revision Number
+	Rev. 0.1 (Initialized Baseline Framework)
+	Review Status
+	Draft (Initialized Baseline)
+	Parent Portfolio
+	AMLEP-OH-COL-001
+	Creation Date
+	December 7, 2026
+	Last Modified Date
+	December 7, 2026
+	Lead Custodian
+	Jaime A. Hernandez
+	Jurisdiction
+	Columbus, Franklin County, State of Ohio
+	Property / Unit
+	[Blank / Not Yet Verified]
+	Prescription Rule
+	Zero Unauthorized Trade Prescriptions
+	
+
+Companion Cross-References: DCR-OH-COL-001 | MDR-OH-COL-001 | IIR-OH-COL-001 | MER-OH-COL-001 | MCR-OH-COL-001 | AMIT-OH-COL-001 | MRA-OH-COL-001 | HCCRA-OH-COL-001 | LCAT-OH-COL-001 | FWN-OH-COL-001 | RHSOR-OH-COL-001 | NVOR-OH-COL-001 | APCA-OH-COL-001 | AECD-OH-COL-001
+
+
+MANDATORY GOVERNANCE, DIAGNOSTIC-FIRST & AGREEMENT SEPARATION NOTICE:
+This Apartment Maintenance Corrective Action Plan (CAP-OH-COL-001) establishes a structured, phased remediation workflow for deficiencies cataloged in MDR-OH-COL-001. In strict compliance with Portfolio AMLEP-OH-COL-001 governance rules: (1) Zero specialized repairs (plumbing, electrical, HVAC, structural, or environmental remediation) are prescribed herein prior to formal diagnostic evaluation by an appropriately licensed Ohio tradesperson, municipal code inspector, or Registered Professional Engineer (P.E.) logged in IIR-OH-COL-001; (2) Tenant-requested corrective actions ([TENANT-REQ]) are strictly separated from corrective actions formally agreed to by property management ([MGMT-AGREED])—management agreement is never presumed without written confirmation logged in MCR-OH-COL-001; and (3) Zero deficiency entries, repair dates, or closure statuses have been fabricated.
+1.0 PHASED REMEDIATION TIERS & AGREEMENT GOVERNANCE
+1.1 Three-Tier Action Classification
+* Tier 1 — Immediate Safety & Habitability Stabilization Actions (CAP-IMM-### | Priority: P1 — Critical / Immediate): Focuses on active life-safety hazards, uncontained water intrusion, electrical shock or fire hazards, total loss of heating capacity below statutory minimums (pursuant to Ohio Revised Code § 5321.04 and Columbus City Code Title 45), raw sewage/sanitary backups, and physical egress obstructions. These items require emergency physical stabilization, containment, and immediate diagnostic dispatch within 24 to 72 hours.
+* Tier 2 — Short-Term Maintenance & Diagnostic Actions (CAP-SHT-### | Priority: P2 — High / Short-Term): Focuses on formal, qualified diagnostic evaluations (plumbing pressure tests, electrical circuit diagnostics, HVAC static pressure/duct inspections, acoustic isolation measurements, and building envelope moisture mapping), temporary protective isolation, and interim functional restoration within statutory cure notice windows (pursuant to O.R.C. § 5321.07).
+* Tier 3 — Long-Term Structural & Systemic Corrective Actions (CAP-LNG-### | Priority: P3 — Medium-High / Long-Term Capital): Focuses on permanent, permitted, code-compliant remediation, engineered structural repairs, whole-system mechanical replacements, permanent building envelope waterproofing, and post-remediation clearance verification archived in IIR-OH-COL-001.
+1.2 Mandatory Separation of Tenant-Requested vs. Management-Agreed Actions
+To maintain objective evidentiary integrity within Portfolio AMLEP-OH-COL-001, corrective scopes are demarcated by authorization status:
+
+
+* [TENANT-REQ] Tenant-Requested Action: Formal corrective demand or scope submitted by the tenant via written notice, maintenance portal entry, or statutory notice (MCR-OH-COL-001 or FWN-OH-COL-001). Reflects tenant-identified deficiencies requiring cure under lease terms or municipal/state law.
+* [MGMT-AGREED] Management-Agreed Action: Scope explicitly acknowledged, confirmed, and scheduled in writing by property management, ownership, or authorized legal counsel. Must cite verifiable written correspondence archived in MCR-OH-COL-001. Agreement is never inferred from silence, ticket closures without repair, or unconfirmed verbal statements.
+* [MGMT-DISPUTED / NO-RESP] Unagreed / Pending Management Response: Corrective scopes where management has actively disputed responsibility, deferred action indefinitely, or failed to respond within statutory timeframes.
+1.3 Diagnostic-First Engineering & Trade Rule
+No corrective repair scope involving regulated building trades (electrical, hydronic, refrigerant HVAC, structural load-bearing components, or hazardous materials abatement) shall be defined as final or self-executed by unqualified parties. All entries within this document mandate prior professional diagnostic evaluation (Proposed investigation) conducted by licensed specialists (Required professional involvement) before specialized repairs (Proposed repair) are finalized and executed.
+2.0 MASTER CORRECTIVE ACTION PLAN TABLE
+Action ID
+	Deficiency Ref
+	Existing Condition
+	Requested Corrective Action
+	Responsible Party
+	Priority
+	Proposed Investigation
+	Proposed Repair
+	Required Professional
+	Agreement Status
+	Target Date
+	Actual Date
+	Verification Method
+	Repair Effectiveness
+	Remaining Concerns
+	Final Closure Status
+	CAP-IMM-001
+	MDR-OH-COL-001 DEF-001 [NYV]
+	Active water penetration / plumbing leak affecting living space [NYV]
+	[TENANT-REQ: Immediate leak isolation, source shutoff, and physical water extraction]
+	Landlord / Property Management [NYV]
+	P1 — Immediate Safety
+	Manometer pressure testing and acoustic/thermal imaging to isolate pipe rupture origin
+	PENDING QUALIFIED EVALUATION — Scope to be defined solely by licensed specialist
+	OCILB-Licensed Plumbing Contractor
+	☐ Tenant-Requested Only [TENANT-REQ]
+	[NYV — Immediate / 24-hr]
+	[NYV — Uncompleted]
+	Moisture meter mapping and visual inspection logged in IIR-OH-COL-001
+	☐ Not Yet Repaired [NYV]
+	Potential hidden framing rot or subfloor saturation [NYV]
+	☐ Open — Pending Investigation
+	CAP-IMM-002
+	MDR-OH-COL-001 DEF-002 [NYV]
+	Heating system failure / ambient temperature below statutory minimum [NYV]
+	[TENANT-REQ: Immediate auxiliary heat provision and mechanical diagnostic dispatch]
+	Landlord / Property Management [NYV]
+	P1 — Immediate Safety
+	Diagnostic evaluation of ignition sequence, heat exchanger integrity, and thermostat circuit
+	PENDING QUALIFIED EVALUATION — Scope to be defined solely by licensed specialist
+	OCILB-Licensed HVAC Contractor
+	☐ Tenant-Requested Only [TENANT-REQ]
+	[NYV — Immediate / 24-hr]
+	[NYV — Uncompleted]
+	Calibrated data logger temperature monitoring logged in MER-OH-COL-001
+	☐ Not Yet Repaired [NYV]
+	Systemic heat delivery failure during freezing conditions [NYV]
+	☐ Open — Pending Investigation
+	CAP-SHT-001
+	MDR-OH-COL-001 DEF-003 [NYV]
+	Compromised electrical branch circuit / breaker tripping under standard load [NYV]
+	[TENANT-REQ: Comprehensive electrical circuit diagnostic and safe power restoration]
+	Landlord / Property Management [NYV]
+	P2 — Short-Term Maintenance
+	Megohmmeter insulation testing and panel branch circuit load analysis
+	PENDING QUALIFIED EVALUATION — Scope to be defined solely by licensed specialist
+	OCILB-Licensed Electrical Contractor
+	☐ Tenant-Requested Only [TENANT-REQ]
+	[NYV — O.R.C. § 5321.07 Notice Window]
+	[NYV — Uncompleted]
+	Circuit load testing and City of Columbus electrical permit sign-off
+	☐ Not Yet Repaired [NYV]
+	Unverified shared neutrals or undersized feed conductor [NYV]
+	☐ Open — Pending Management Agreement
+	CAP-SHT-002
+	MDR-OH-COL-001 DEF-004 [NYV]
+	Window envelope draft, failed seals, and latch mechanism failure [NYV]
+	[TENANT-REQ: Seal restoration, hardware replacement, and weather-stripping reconditioning]
+	Landlord / Property Management [NYV]
+	P2 — Short-Term Maintenance
+	Glazing seal inspection, thermal camera heat-loss mapping, and latch tolerance check
+	PENDING QUALIFIED EVALUATION — Scope to be defined solely by licensed specialist
+	Glazing & Fenestration Specialist / Certified Inspector
+	☐ Tenant-Requested Only [TENANT-REQ]
+	[NYV — O.R.C. § 5321.07 Notice Window]
+	[NYV — Uncompleted]
+	Calibrated anemometer draft readings and high-res photography in PER-OH-COL-001
+	☐ Not Yet Repaired [NYV]
+	Potential sash frame racking preventing complete air sealing [NYV]
+	☐ Open — Pending Management Agreement
+	CAP-LNG-001
+	MDR-OH-COL-001 DEF-005 [NYV]
+	Persistent subfloor deflection and structural settlement vibration [NYV]
+	[TENANT-REQ: Comprehensive structural load assessment and joist stabilization]
+	Landlord / Property Management [NYV]
+	P3 — Long-Term Corrective
+	Laser level deflection survey, crawlspace/joist framing inspection, and load path analysis
+	PENDING QUALIFIED EVALUATION — Scope to be defined solely by licensed specialist
+	Ohio Registered Professional Engineer (P.E. - Structural)
+	☐ Tenant-Requested Only [TENANT-REQ]
+	[NYV — Capital Schedule]
+	[NYV — Uncompleted]
+	Stamped engineering inspection report logged in IIR-OH-COL-001
+	☐ Not Yet Repaired [NYV]
+	Chronic bearing-wall settlement or compromised floor joists [NYV]
+	☐ Open — Pending Investigation
+	CAP-LNG-002
+	MDR-OH-COL-001 DEF-006 [NYV]
+	Systemic acoustic transfer and mechanical vibration exceeding code limits [NYV]
+	[TENANT-REQ: Acoustic diagnostic investigation and structural sound-isolation retrofit]
+	Landlord / Property Management [NYV]
+	P3 — Long-Term Corrective
+	Calibrated sound-level meter testing, STC/IIC pathway assessment, and vibration logging
+	PENDING QUALIFIED EVALUATION — Scope to be defined solely by licensed specialist
+	INCE Board-Certified Acoustic Consultant / Ohio P.E.
+	☐ Tenant-Requested Only [TENANT-REQ]
+	[NYV — Capital Schedule]
+	[NYV — Uncompleted]
+	Calibrated decibel verification and third-party acoustic report in NVOR-OH-COL-001
+	☐ Not Yet Repaired [NYV]
+	Inadequate mechanical isolation dampers or unmitigated flanking paths [NYV]
+	☐ Open — Pending Investigation
+	3.0 TENANT-REQUESTED VS. MANAGEMENT-AGREED RECONCILIATION MATRIX
+Corrective Action ID
+	Tenant-Requested Scope & Statutory Basis ([TENANT-REQ])
+	Management-Agreed Scope & Written Proof ([MGMT-AGREED])
+	Variance / Unresolved Gap
+	CAP-IMM-001
+	Immediate plumbing leak isolation, moisture extraction, and licensed repair under O.R.C. § 5321.04(A)(1)-(2) and C.C.C. § 4525.01; cross-ref FWN-OH-COL-001.
+	[NYV — No Written Agreement Logged in MCR-OH-COL-001]
+	Complete variance: Urgent containment requested; management has logged zero binding written commitments to date.
+	CAP-IMM-002
+	Restoration of main heating capacity to maintain at least 68°F per C.C.C. § 4527.03; auxiliary space heating pending repair; cross-ref HCCRA-OH-COL-001.
+	[NYV — No Written Agreement Logged in MCR-OH-COL-001]
+	Complete variance: Life-safety heating deficiency unconfirmed by management in writing.
+	CAP-SHT-001
+	Full diagnostic evaluation of tripping circuit breaker and safe restoration of electrical supply per National Electrical Code (NEC) & O.R.C. § 5321.04(A)(4).
+	[NYV — No Written Agreement Logged in MCR-OH-COL-001]
+	Management has not authorized trade evaluation; circuit remains in unverified, potentially hazardous operational state.
+	CAP-SHT-002
+	Air infiltration sealing, glass replacement, and positive locking hardware repair per C.C.C. § 4525.08 and § 4525.13.
+	[NYV — No Written Agreement Logged in MCR-OH-COL-001]
+	Variance: No written commitment received to evaluate thermal envelope integrity or replace worn hardware.
+	CAP-LNG-001
+	Ohio P.E. structural framing evaluation and engineered repair of floor deflection per O.R.C. § 5321.04(A)(1).
+	[NYV — No Written Agreement Logged in MCR-OH-COL-001]
+	Substantial variance: Landlord has provided no structural engineering assessment or scope of repair.
+	CAP-LNG-002
+	Acoustic field diagnostic and structural mechanical vibration dampening pursuant to implied covenant of quiet enjoyment and local noise standards.
+	[NYV — No Written Agreement Logged in MCR-OH-COL-001]
+	Complete variance: Management has deferred acoustic complaints without formal instrumented evaluation.
+	4.0 POST-REPAIR VERIFICATION & CLOSURE GATEKEEPING PROTOCOL
+No Corrective Action ID logged in this plan shall be transitioned to Closed — Verified Resolved status until each phase of the following gatekeeping verification sequence has been completed and cross-indexed in the master portfolio.
+
+
++-----------------------------------------------------------------------------------+
+|               POST-REPAIR VERIFICATION & CLOSURE GATEKEEPING WORKFLOW             |
++-----------------------------------------------------------------------------------+
+|  [PHASE 1: TRADE SIGN-OFF]                                                        |
+|  * Verified Itemized Invoice / Municipal Permit Closed (MER-OH-COL-001)           |
+|  * Formal Qualified Tradesperson Diagnostic Report (IIR-OH-COL-001)               |
+|                                       v                                           |
+|  [PHASE 2: INSTRUMENTED & VISUAL VERIFICATION]                                   |
+|  * Calibrated Sensor Readings / Thermal / Acoustic Data (NVOR / APCA)              |
+|  * Timestamped Macro & Context Photographs Logged (PER-OH-COL-001)                |
+|                                       v                                           |
+|  [PHASE 3: ROOT-CAUSE AUDIT]                                                      |
+|  * Verification that Root Source (Not Just Surface Symptom) Was Remedied          |
+|  * Secondary Collateral Damage Cleared & Re-Inspected                             |
+|                                       v                                           |
+|  [PHASE 4: MASTER REGISTER SYNCHRONIZATION]                                       |
+|  * Reconcile Status with Master Deficiency Register (MDR-OH-COL-001)              |
+|  * Update Action Item Tracker (AMIT) & Document Register (DCR)                    |
++-----------------------------------------------------------------------------------+
+4.1 Four-Step Mandatory Closure Checklist
+1. Qualified Trade Sign-Off & Documentation Gate: The landlord or contractor must provide a completed, legible repair invoice, scope of work narrative, or City of Columbus Department of Building and Zoning Services (BZS) permit final sign-off. This document must be archived in MER-OH-COL-001 and cross-referenced in IIR-OH-COL-001. Self-serving landlord portal notes stating "completed" without itemized technician notes are insufficient.
+2. Visual & Instrumented Verification Gate: The portfolio custodian must perform post-repair verification logging:
+   * Standardized, high-resolution photographic evidence demonstrating completion of repair, archived with checksum in PER-OH-COL-001.
+   * For mechanical, environmental, or electrical items: Calibrated instrument measurements (e.g., pinless moisture readings, thermographic scan, decibel log, or multimeter voltage reading) demonstrating return to code-compliant baselines (NVOR-OH-COL-001 / APCA-OH-COL-001).
+3. Root-Cause & Secondary Damage Audit Gate: Confirmation that the underlying physical driver of the deficiency was fully remediated rather than cosmetically concealed (e.g., confirming plumbing supply line replacement rather than patching wet drywall; confirming structural header sistering rather than caulking cracks). Secondary damage (mold, ceiling staining, damaged underlayment) must be documented as fully resolved.
+4. Master Portfolio Ledger Synchronization Gate: Upon satisfying steps 1 through 3, the Custodian shall concurrently update:
+   * MDR-OH-COL-001 (Master Deficiency Register) — Change status to Closed.
+   * AMIT-OH-COL-001 (Action Item Tracker) — Log closure timestamp and verification evidence ID.
+   * DCR-OH-COL-001 (Document Control Register) — Record completed verification artifact.
+CUSTODIAN BASELINE SIGN-OFF
+Sign-Off Field
+	Detail / Custodian Commitment
+	Lead Portfolio Custodian
+	Jaime A. Hernandez
+	Document Identification
+	CAP-OH-COL-001 (Rev. 0.1)
+	Baseline Initialization Date
+	December 7, 2026
+	Custodian Attestation
+	I hereby attest that this Corrective Action Plan reflects an initialized baseline framework. No specialized repairs have been arbitrarily prescribed without qualified diagnostic trade evaluation, tenant requests are strictly separated from confirmed landlord agreements, and zero closure statuses have been granted without objective evidentiary verification.
+	Signature
+	Jaime A. Hernandez

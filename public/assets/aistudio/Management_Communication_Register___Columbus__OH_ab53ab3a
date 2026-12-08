@@ -1,0 +1,573 @@
+﻿MANAGEMENT COMMUNICATION REGISTER — TENANT, PROPERTY MANAGEMENT, MAINTENANCE & OWNERSHIP INTERACTION LOG
+Chronological Correspondence Index, Verbatim Statement Record, and Commitment Tracking Ledger
+Metadata Field
+	Specification & Document Control Detail
+	Document Identification
+	MCR-OH-COL-001
+	Revision Number & Status
+	Rev. 0.1 (Initial Baseline Register)
+	Parent Portfolio Reference
+	Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001)
+	Companion Technical Cross-References
+	APCA-OH-COL-001 (Condition Assessment) | MDR-OH-COL-001 (Deficiency Register) | PER-OH-COL-001 (Photo Evidence) | AECD-OH-COL-001 (Architectural Existing Conditions)
+	Baseline Creation Date
+	December 7, 2026
+	Last Administrative Update
+	December 7, 2026
+	Jurisdictional Venue
+	City of Columbus, Franklin County, State of Ohio, United States
+	Tenant / Custodian of Record
+	Jaime A. Hernandez
+	Subject Property Address
+	[Not Yet Verified]
+	Subject Unit Identification
+	[Not Yet Verified]
+	Property Management Entity
+	[Not Yet Verified]
+	Property Ownership / Landlord Entity
+	[Not Yet Verified]
+	
+
+Document ID: MCR-OH-COL-001 | Rev. 0.1 | Management Communication Register — Tenant Record | Jaime A. Hernandez — Columbus, OH
+1.0 EVIDENTIARY GOVERNANCE & CORRESPONDENCE PRESERVATION INSTRUCTIONS
+1.1 Mandatory Evidentiary Tiers
+To preserve legal integrity and administrative credibility, all communications documented within this register must be strictly classified into one of the following evidentiary categories:
+
+
+* [DOC] Documented Communication (Verified Primary Record): Supported by native electronic or tangible physical records containing unaltered timestamps, originating identifiers, and transmission receipts. Qualifying records include native .EML or .MSG files with complete Internet RFC 5322 / SMTP headers; resident management portal exports (PDF format) exhibiting ticket reference IDs, timestamps, and server confirmation; mobile carrier SMS/MMS export threads accompanied by uncropped screenshots showing phone numbers and transmission status; postal receipts, including USPS Certified Mail Green Cards (Form 3811) and Electronic Delivery Confirmations; and physical written correspondence executed, stamped, or signed by management agents.
+* [REC] Personal Recollection (Contemporaneous Tenant Note — Uncorroborated): Summarizes an unrecorded oral interaction (telephone call, impromptu hallway encounter, or in-person conversation) derived solely from the tenant’s contemporaneous written notes. Under no circumstances may personal recollections be styled or formatted as verbatim transcripts. Statements logged under [REC] must be corroborated within 24 hours by transmitting a written summary ("Confirming our conversation today on [Date] at [Time] regarding...") via email or resident portal, thereby generating a subsequent [DOC] record.
+* [UA / NYV] Unverified Assumption / Not Yet Verified: Designates communications or claims where critical procedural details—such as proof of landlord delivery, the legal agency authority of an onsite maintenance worker, or management claims of work completion—remain unconfirmed.
+1.2 Instructions for Preserving Original Correspondence & Metadata (SOP-COMM-001)
+All entries logged in this register must be secured pursuant to Standard Operating Procedure SOP-COMM-001, adhering to the following evidentiary handling protocols:
+
+
+* Electronic Mail (.EML / .MSG): Native message files must be exported directly from the mail client without modification, forwarding, or header truncation. Files must be archived in a dedicated, read-only electronic directory (/AMLEP-OH-COL-001/04_CORRESPONDENCE_MASTERS/). A rendered PDF version showing all transmission headers must be cross-indexed to the entry.
+* Resident Management Portals: Landlord-managed software portals are subject to administrative alteration, ticket deletion, or access revocation upon lease termination. Tenants must generate full-page PDF exports and capture full-screen, uncropped desktop screenshots displaying the system URL, ticket ID, and operational timestamp immediately upon ticket submission, upon each change of ticket status, and upon receipt of any management reply.
+* Text Messages (Short Message Service / MMS): Retain native message threads directly on the primary mobile device without pruning or deleting messages. Threads must be backed up using specialized extraction utilities to preserve metadata (UTC timestamps, phone numbers, delivery statuses), accompanied by chronological, uncropped mobile screenshots exhibiting overlapping context.
+* Telephone Calls & Oral Communications: Log exact start and stop timestamps, total call duration, dialed numbers, and all stated participant names/titles immediately upon termination of the call. Preserve mobile carrier call billing records reflecting connection duration. Under Ohio Revised Code § 2933.52 (Ohio Wiretap Act), Ohio operates as a one-party consent jurisdiction for audio recording oral communications to which a person is an active party. Notwithstanding legal recording authority, contemporaneous written confirmation transmitted within 24 hours remains the foundational standard for residential tenancy governance.
+* Physical Written Notices & Certified Mailings: Maintain the original paper notice or a duplicate original. For tenant notices served under Ohio Revised Code § 5321.07, send via USPS Certified Mail with Return Receipt Requested (PS Form 3811). Affix the postmarked sender receipt (PS Form 3800), signed green card, and printed USPS electronic tracking report to the physical file folder.
+* Maintenance Entry & Onsite Contractor Visits: Document the arrival and departure times of all service personnel, legal entity or corporate employer names, technician badges, and advance notice compliance under Ohio Revised Code § 5321.04(A)(8) (statutory 24-hour notice of intent to enter). All physical work slips or signature receipts must be preserved, and physical conditions documented via Before/After photographs pursuant to Photographic Evidence Report PER-OH-COL-001.
+2.0 COMMUNICATION CATEGORIES & TAXONOMY DEFINITIONS
+Category Code
+	Communication Channel
+	Evidentiary Default
+	Technical Preservation Format
+	Statutory / Procedural Rule
+	CAT-EML
+	Electronic Mail
+	[DOC] Documented Communication
+	Native .EML / .MSG file + full SMTP headers + rendered PDF printout
+	Retain unaltered in primary digital repository; verify integrity via SHA-256 hash.
+	CAT-TEL
+	Telephone Call
+	[REC] Personal Recollection
+	Carrier call detail log + contemporaneous tenant handwritten/digital notes
+	O.R.C. § 2933.52 (One-party consent). Corroborate via written confirmation within 24 hours.
+	CAT-SMS
+	Mobile Text Message (SMS/MMS)
+	[DOC] Documented Communication
+	Carrier billing records + uncropped sequential mobile screenshots + JSON/CSV extract
+	Capture full sender/recipient contact numbers, delivery timestamps, and complete conversational context.
+	CAT-PRT
+	Resident Management Portal
+	[DOC] Documented Communication
+	Full-page PDF export + high-resolution browser screenshot showing ticket ID & URL
+	Capture immediately upon submission and every subsequent status update. Portals are landlord-controlled.
+	CAT-INP
+	In-Person Conversation
+	[REC] Personal Recollection
+	Detailed contemporaneous memorandum of conversation logged immediately post-interaction
+	Transmit formal confirmation email or portal message within 24 hours to transition from [REC] to [DOC].
+	CAT-NOT
+	Formal Written Notice
+	[DOC] Documented Communication
+	Signed physical original / scanned PDF + USPS Certified Mail receipt (PS Form 3811)
+	Governed by O.R.C. § 5321.07 service standards. Track delivery confirmation and green card signature.
+	CAT-MNT
+	Maintenance Visit & Entry
+	[REC / DOC] Hybrid Record
+	Technician work order slip + physical entry/exit log + Before/After photos (PER-OH-COL-001)
+	O.R.C. § 5321.04(A)(8) (Mandatory 24-hour entry notice except in emergency). Cross-reference to MDR-OH-COL-001.
+	3.0 CHRONOLOGICAL COMMUNICATION INDEX
+Comm ID
+	Date & Time (EST)
+	Category / Channel
+	Evidentiary Status
+	Sender → Recipient
+	Subject / Topic Summary
+	Deficiency ID
+	Resolution Status
+	COMM-001
+	[NYV]
+	CAT-EML (Email)
+	☐ [DOC]   ☐ [REC]
+	[Not Yet Verified] → [Not Yet Verified]
+	[Not Yet Verified]
+	DEF-[###]
+	☐ Open   ☐ Awaiting Response   ☐ Scheduled   ☐ Closed   ☒ NYV
+	COMM-002
+	[NYV]
+	CAT-TEL (Telephone)
+	☐ [DOC]   ☒ [REC]
+	[Not Yet Verified] → [Not Yet Verified]
+	[Not Yet Verified]
+	DEF-[###]
+	☐ Open   ☐ Awaiting Response   ☐ Scheduled   ☐ Closed   ☒ NYV
+	COMM-003
+	[NYV]
+	CAT-SMS (Text Message)
+	☐ [DOC]   ☐ [REC]
+	[Not Yet Verified] → [Not Yet Verified]
+	[Not Yet Verified]
+	DEF-[###]
+	☐ Open   ☐ Awaiting Response   ☐ Scheduled   ☐ Closed   ☒ NYV
+	COMM-004
+	[NYV]
+	CAT-PRT (Portal Message)
+	☐ [DOC]   ☐ [REC]
+	[Not Yet Verified] → [Not Yet Verified]
+	[Not Yet Verified]
+	DEF-[###]
+	☐ Open   ☐ Awaiting Response   ☐ Scheduled   ☐ Closed   ☒ NYV
+	COMM-005
+	[NYV]
+	CAT-INP (In-Person)
+	☐ [DOC]   ☒ [REC]
+	[Not Yet Verified] → [Not Yet Verified]
+	[Not Yet Verified]
+	DEF-[###]
+	☐ Open   ☐ Awaiting Response   ☐ Scheduled   ☐ Closed   ☒ NYV
+	COMM-006
+	[NYV]
+	CAT-NOT (Written Notice)
+	☐ [DOC]   ☐ [REC]
+	[Not Yet Verified] → [Not Yet Verified]
+	[Not Yet Verified]
+	DEF-[###]
+	☐ Open   ☐ Awaiting Response   ☐ Scheduled   ☐ Closed   ☒ NYV
+	COMM-007
+	[NYV]
+	CAT-MNT (Maintenance)
+	☐ [DOC]   ☒ [REC]
+	[Not Yet Verified] → [Not Yet Verified]
+	[Not Yet Verified]
+	DEF-[###]
+	☐ Open   ☐ Awaiting Response   ☐ Scheduled   ☐ Closed   ☒ NYV
+	COMM-008
+	[NYV]
+	[Not Yet Verified]
+	☐ [DOC]   ☐ [REC]
+	[Not Yet Verified] → [Not Yet Verified]
+	[Not Yet Verified]
+	DEF-[###]
+	☐ Open   ☐ Awaiting Response   ☐ Scheduled   ☐ Closed   ☒ NYV
+	COMM-009
+	[NYV]
+	[Not Yet Verified]
+	☐ [DOC]   ☐ [REC]
+	[Not Yet Verified] → [Not Yet Verified]
+	[Not Yet Verified]
+	DEF-[###]
+	☐ Open   ☐ Awaiting Response   ☐ Scheduled   ☐ Closed   ☒ NYV
+	COMM-010
+	[NYV]
+	[Not Yet Verified]
+	☐ [DOC]   ☐ [REC]
+	[Not Yet Verified] → [Not Yet Verified]
+	[Not Yet Verified]
+	DEF-[###]
+	☐ Open   ☐ Awaiting Response   ☐ Scheduled   ☐ Closed   ☒ NYV
+	4.0 DETAILED COMMUNICATION RECORD SHEETS
+4.1 Communication Record Block — COMM-001 (Category: CAT-EML)
+Item
+	Communication Field
+	Field Data & Verification Attributes
+	1
+	Communication ID
+	COMM-001
+	2
+	Date & Time
+	[Blank / Not Yet Verified — YYYY-MM-DD HH:MM EST]
+	3
+	Communication Method
+	☒ Email (CAT-EML) | ☐ Telephone | ☐ Text | ☐ Portal | ☐ In-Person | ☐ Notice | ☐ Maintenance
+	4
+	Evidentiary Status Banner
+	☒ [DOC] Documented Communication — Primary Record Preserved☐ [REC] Personal Recollection — Uncorroborated Tenant Note☐ [REC → DOC] Oral Interaction Confirmed in Writing on Date: [Not Yet Verified]
+	5
+	Participants
+	Tenant Jaime A. Hernandez; Recipient / Management Agent: [Not Yet Verified — Full Name & Title]
+	6
+	Sender
+	[Blank / Not Yet Verified — Email Address]
+	7
+	Recipient
+	[Blank / Not Yet Verified — Email Address]
+	8
+	Subject Line
+	[Blank / Not Yet Verified — Transmission Subject]
+	9
+	Objective Summary
+	[Factual, neutral narrative of email contents. Document specific deficiency conditions, requests for service, or responses transmitted. Maintain separation between documented assertions and personal observations.]
+	10
+	Exact Statements (Verbatim)
+	"[Insert exact verbatim text extracted directly from native email body. Retain exact syntax and quotation marks.]" — Source: Native .EML message body.
+	11
+	Commitments Made
+	[Specific repair actions, scheduled inspection dates, or operational remedies promised by management, or "None Made / Not Yet Verified"]
+	12
+	Promised Completion Date
+	[Blank / Not Yet Verified — YYYY-MM-DD, or "No Date Provided"]
+	13
+	Follow-Up Required
+	☐ Send 24-Hr Written Confirmation | ☐ Escalate via Certified Notice | ☐ Verify Work Order Completion | ☒ None / Pending ResponseAction Details: [Not Yet Verified]
+	14
+	Related Deficiency ID
+	DEF-[###] (Cross-reference to Master Deficiency Register MDR-OH-COL-001 & APCA-OH-COL-001)
+	15
+	Supporting Evidence Link
+	File: COMM-001_EmailExport.eml | PDF: COMM-001_EmailRendered.pdf | Archive Path: /AMLEP-OH-COL-001/04_CORRESPONDENCE_MASTERS/ | SHA-256: [Not Yet Verified]
+	16
+	Current Resolution Status
+	☒ Open / Sent | ☐ Awaiting Response | ☐ Commitment Pending | ☐ Fulfilled & Verified | ☐ Broken Commitment / Overdue | ☐ NYV
+	4.2 Communication Record Block — COMM-002 (Category: CAT-TEL)
+Item
+	Communication Field
+	Field Data & Verification Attributes
+	1
+	Communication ID
+	COMM-002
+	2
+	Date & Time
+	[Blank / Not Yet Verified — YYYY-MM-DD HH:MM EST] (Duration: [NYV] Minutes)
+	3
+	Communication Method
+	☐ Email | ☒ Telephone Call (CAT-TEL) | ☐ Text | ☐ Portal | ☐ In-Person | ☐ Notice | ☐ Maintenance
+	4
+	Evidentiary Status Banner
+	☐ [DOC] Documented Communication — Primary Record Preserved☒ [REC] Personal Recollection — Contemporaneous Tenant Note (Uncorroborated)☐ [REC → DOC] Oral Interaction Confirmed in Writing on Date: [Not Yet Verified]
+	5
+	Participants
+	Tenant Jaime A. Hernandez; Management Representative: [Not Yet Verified — Name, Title, Entity]
+	6
+	Caller / Originator
+	[Blank / Not Yet Verified — Originating Phone Number]
+	7
+	Call Recipient
+	[Blank / Not Yet Verified — Receiving Phone Number]
+	8
+	Call Subject
+	[Blank / Not Yet Verified — Topic of Discussion]
+	9
+	Objective Summary
+	[Neutral summary of telephone exchange compiled immediately post-call. Logged strictly as tenant recollection without verbatim claims unless legally recorded under O.R.C. § 2933.52.]
+	10
+	Exact Statements (Verbatim)
+	N/A — Oral Interaction Logged as Personal Recollection [REC]; No Verbatim Transcript. (No audio recording available; content represents tenant's contemporaneous recollection).
+	11
+	Commitments Made
+	[Oral promises made by property management agent regarding scheduling, repairs, or inspections, or "None Made / Not Yet Verified"]
+	12
+	Promised Completion Date
+	[Blank / Not Yet Verified — YYYY-MM-DD, or "No Date Provided"]
+	13
+	Follow-Up Required
+	☒ Send 24-Hr Written Confirmation Email/Portal | ☐ Escalate via Certified Notice | ☐ Verify Work Order Completion | ☐ NoneAction Details: Transmit confirmation email within 24 hours citing oral statements made during call.
+	14
+	Related Deficiency ID
+	DEF-[###] (Cross-reference to Master Deficiency Register MDR-OH-COL-001 & APCA-OH-COL-001)
+	15
+	Supporting Evidence Link
+	File: COMM-002_CarrierCallLog.pdf | Archive Path: /AMLEP-OH-COL-001/04_CORRESPONDENCE_MASTERS/ | Note Status: Contemporaneous Tenant Memo
+	16
+	Current Resolution Status
+	☐ Open / Sent | ☒ Awaiting Response / Confirmation | ☐ Commitment Pending | ☐ Fulfilled & Verified | ☐ Broken Commitment / Overdue | ☐ NYV
+	4.3 Communication Record Block — COMM-003 (Category: CAT-SMS)
+Item
+	Communication Field
+	Field Data & Verification Attributes
+	1
+	Communication ID
+	COMM-003
+	2
+	Date & Time
+	[Blank / Not Yet Verified — YYYY-MM-DD HH:MM EST]
+	3
+	Communication Method
+	☐ Email | ☐ Telephone | ☒ Mobile Text Message (SMS/MMS) (CAT-SMS) | ☐ Portal | ☐ In-Person | ☐ Notice | ☐ Maintenance
+	4
+	Evidentiary Status Banner
+	☒ [DOC] Documented Communication — Primary Record Preserved☐ [REC] Personal Recollection — Uncorroborated Tenant Note☐ [REC → DOC] Oral Interaction Confirmed in Writing on Date: [Not Yet Verified]
+	5
+	Participants
+	Tenant Jaime A. Hernandez; Maintenance / Property Agent: [Not Yet Verified — Name & Role]
+	6
+	Sender
+	[Blank / Not Yet Verified — Originating Cellular Phone Number]
+	7
+	Recipient
+	[Blank / Not Yet Verified — Destination Cellular Phone Number]
+	8
+	Message Subject / Thread
+	[Blank / Not Yet Verified — Text Thread Topic]
+	9
+	Objective Summary
+	[Factual, chronological summary of text thread messages transmitted and received. Document exact context regarding access notices, dispatch updates, or tenant notifications.]
+	10
+	Exact Statements (Verbatim)
+	"[Insert verbatim text messages exactly as displayed on device screen, preserving original capitalization and punctuation.]" — Source: Mobile thread capture.
+	11
+	Commitments Made
+	[Action items, technician dispatch windows, or repairs explicitly committed in SMS text, or "None Made / Not Yet Verified"]
+	12
+	Promised Completion Date
+	[Blank / Not Yet Verified — YYYY-MM-DD, or "No Date Provided"]
+	13
+	Follow-Up Required
+	☐ Send 24-Hr Written Confirmation | ☐ Escalate via Certified Notice | ☒ Verify Work Order Completion | ☐ NoneAction Details: Cross-reference dispatch window with physical arrival log.
+	14
+	Related Deficiency ID
+	DEF-[###] (Cross-reference to Master Deficiency Register MDR-OH-COL-001 & APCA-OH-COL-001)
+	15
+	Supporting Evidence Link
+	Files: COMM-003_SMS_Screenshot_01.png to 02.png | Native Archive: COMM-003_SMS_Export.json | SHA-256: [Not Yet Verified]
+	16
+	Current Resolution Status
+	☐ Open / Sent | ☐ Awaiting Response | ☒ Commitment Pending | ☐ Fulfilled & Verified | ☐ Broken Commitment / Overdue | ☐ NYV
+	4.4 Communication Record Block — COMM-004 (Category: CAT-PRT)
+Item
+	Communication Field
+	Field Data & Verification Attributes
+	1
+	Communication ID
+	COMM-004
+	2
+	Date & Time
+	[Blank / Not Yet Verified — YYYY-MM-DD HH:MM EST]
+	3
+	Communication Method
+	☐ Email | ☐ Telephone | ☐ Text | ☒ Resident Portal Message / Ticket (CAT-PRT) | ☐ In-Person | ☐ Notice | ☐ Maintenance
+	4
+	Evidentiary Status Banner
+	☒ [DOC] Documented Communication — Primary Record Preserved☐ [REC] Personal Recollection — Uncorroborated Tenant Note☐ [REC → DOC] Oral Interaction Confirmed in Writing on Date: [Not Yet Verified]
+	5
+	Participants
+	Tenant Jaime A. Hernandez; Portal System Administrator / Management Staff: [Not Yet Verified]
+	6
+	Portal User / Submitter
+	Jaime A. Hernandez (Tenant Account ID: [Not Yet Verified])
+	7
+	Assigned Entity / Department
+	Property Management Maintenance Department (Ticket ID: [Not Yet Verified — Ticket #])
+	8
+	Ticket Title / Subject
+	[Blank / Not Yet Verified — Portal Work Order Title]
+	9
+	Objective Summary
+	[Factual description of work order or resident service portal message submitted. Record exact categories selected, priority assigned by system, and landlord automated responses.]
+	10
+	Exact Statements (Verbatim)
+	"[Insert verbatim text submitted via portal text form and verbatim system/management responses received.]" — Source: Portal work order export.
+	11
+	Commitments Made
+	[Automated response SLAs, management assignment confirmations, or technician dispatch promises recorded in portal audit trail]
+	12
+	Promised Completion Date
+	[Blank / Not Yet Verified — YYYY-MM-DD, or "No Date Provided"]
+	13
+	Follow-Up Required
+	☐ Send 24-Hr Written Confirmation | ☐ Escalate via Certified Notice | ☒ Verify Work Order Completion | ☐ NoneAction Details: Monitor portal ticket status for unauthorized administrative closing or status changes.
+	14
+	Related Deficiency ID
+	DEF-[###] (Cross-reference to Master Deficiency Register MDR-OH-COL-001 & APCA-OH-COL-001)
+	15
+	Supporting Evidence Link
+	Files: COMM-004_PortalExport.pdf | Screenshot: COMM-004_PortalScreenCapture.png | Portal Ticket #: [NYV] | SHA-256: [Not Yet Verified]
+	16
+	Current Resolution Status
+	☒ Open / Sent | ☐ Awaiting Response | ☐ Commitment Pending | ☐ Fulfilled & Verified | ☐ Broken Commitment / Overdue | ☐ NYV
+	4.5 Communication Record Block — COMM-005 (Category: CAT-INP)
+Item
+	Communication Field
+	Field Data & Verification Attributes
+	1
+	Communication ID
+	COMM-005
+	2
+	Date & Time
+	[Blank / Not Yet Verified — YYYY-MM-DD HH:MM EST] (Location: [Blank / Not Yet Verified])
+	3
+	Communication Method
+	☐ Email | ☐ Telephone | ☐ Text | ☐ Portal | ☒ In-Person Conversation (CAT-INP) | ☐ Notice | ☐ Maintenance
+	4
+	Evidentiary Status Banner
+	☐ [DOC] Documented Communication — Primary Record Preserved☒ [REC] Personal Recollection — Contemporaneous Tenant Note (Uncorroborated)☐ [REC → DOC] Oral Interaction Confirmed in Writing on Date: [Not Yet Verified]
+	5
+	Participants
+	Tenant Jaime A. Hernandez; Conversant: [Not Yet Verified — Full Name, Title/Role, Employer]
+	6
+	Initiator of Contact
+	[Blank / Not Yet Verified — Tenant or Landlord Staff]
+	7
+	Recipient / Interlocutor
+	[Blank / Not Yet Verified — Interacting Individual]
+	8
+	Context / Discussion Topic
+	[Blank / Not Yet Verified — Meeting Context: e.g., Onsite Leasing Office, Hallway, Unit Threshold]
+	9
+	Objective Summary
+	[Contemporaneous factual recap of dialogue written immediately after encounter. Maintain objective, factual tone. Separate observed physical demeanors from spoken remarks.]
+	10
+	Exact Statements (Verbatim)
+	N/A — Oral Interaction Logged as Personal Recollection [REC]; No Verbatim Transcript. (Spoken interaction summarized from contemporaneous tenant notes; not verbatim).
+	11
+	Commitments Made
+	[Verbal commitments made by staff member, including promised dates of inspection, contractor visits, or lease adjustments, or "None Made / Not Yet Verified"]
+	12
+	Promised Completion Date
+	[Blank / Not Yet Verified — YYYY-MM-DD, or "No Date Provided"]
+	13
+	Follow-Up Required
+	☒ Send 24-Hr Written Confirmation Email/Portal | ☐ Escalate via Certified Notice | ☐ Verify Work Order Completion | ☐ NoneAction Details: Transmit written confirmation to leasing office summarizing in-person discussion.
+	14
+	Related Deficiency ID
+	DEF-[###] (Cross-reference to Master Deficiency Register MDR-OH-COL-001 & APCA-OH-COL-001)
+	15
+	Supporting Evidence Link
+	Document: COMM-005_ContemporaneousNote.pdf | Archive Path: /AMLEP-OH-COL-001/04_CORRESPONDENCE_MASTERS/ | Note Status: Tenant Note
+	16
+	Current Resolution Status
+	☐ Open / Sent | ☒ Awaiting Response / Confirmation | ☐ Commitment Pending | ☐ Fulfilled & Verified | ☐ Broken Commitment / Overdue | ☐ NYV
+	4.6 Communication Record Block — COMM-006 (Category: CAT-NOT)
+Item
+	Communication Field
+	Field Data & Verification Attributes
+	1
+	Communication ID
+	COMM-006
+	2
+	Date & Time
+	[Blank / Not Yet Verified — Notice Date: YYYY-MM-DD | Service Date: YYYY-MM-DD HH:MM EST]
+	3
+	Communication Method
+	☐ Email | ☐ Telephone | ☐ Text | ☐ Portal | ☐ In-Person | ☒ Written Notice / Certified Mail (CAT-NOT) | ☐ Maintenance
+	4
+	Evidentiary Status Banner
+	☒ [DOC] Documented Communication — Primary Record Preserved☐ [REC] Personal Recollection — Uncorroborated Tenant Note☐ [REC → DOC] Oral Interaction Confirmed in Writing on Date: [Not Yet Verified]
+	5
+	Participants / Signatories
+	Sender: Jaime A. Hernandez; Recipient Entity: [Not Yet Verified — Landlord / Management Statutory Agent of Record]
+	6
+	Issuing Party / Sender
+	Jaime A. Hernandez (Tenant)
+	7
+	Recipient / Addressee
+	[Blank / Not Yet Verified — Statutory Agent / Management Office Address]
+	8
+	Legal Notice Title
+	Notice of Landlord Breach and Request for Remedy Pursuant to Ohio Revised Code § 5321.07
+	9
+	Objective Summary
+	[Factual summary of formal legal notice served. Enumerate specific code violations, failure to maintain standards under O.R.C. § 5321.04, and statutory cure deadlines established.]
+	10
+	Exact Statements (Verbatim)
+	"[Insert verbatim operative text of the written notice as executed and served.]" — Source: Physical legal notice duplicate original.
+	11
+	Commitments / Demands
+	Mandatory statutory correction of cited deficiencies within thirty (30) days pursuant to O.R.C. § 5321.07, or escrow/lease termination remedies invoked.
+	12
+	Mandatory Cure Deadline
+	[Blank / Not Yet Verified — YYYY-MM-DD (Calculated 30 calendar days from verified delivery)]
+	13
+	Follow-Up Required
+	☐ Send 24-Hr Written Confirmation | ☒ Monitor Certified Mail Delivery & Tracking | ☒ Prepare Rent Escrow Application | ☐ NoneAction Details: Track USPS Certified Mail tracking number daily; verify delivery signature.
+	14
+	Related Deficiency ID
+	DEF-[###] (Cross-reference to Master Deficiency Register MDR-OH-COL-001 & APCA-OH-COL-001)
+	15
+	Supporting Evidence Link
+	Notice Scan: COMM-006_NoticeDuplicateOriginal.pdf | USPS Slip: COMM-006_PSForm3800.pdf | Green Card: COMM-006_PSForm3811.pdf | Tracking #: [NYV]
+	16
+	Current Resolution Status
+	☒ Open / Sent | ☐ Awaiting Response | ☐ Commitment Pending | ☐ Fulfilled & Verified | ☐ Broken Commitment / Overdue | ☐ NYV
+	4.7 Communication Record Block — COMM-007 (Category: CAT-MNT)
+Item
+	Communication Field
+	Field Data & Verification Attributes
+	1
+	Communication ID
+	COMM-007
+	2
+	Date & Time
+	Entry: [Blank / Not Yet Verified — YYYY-MM-DD HH:MM] | Exit: [YYYY-MM-DD HH:MM EST]
+	3
+	Communication Method
+	☐ Email | ☐ Telephone | ☐ Text | ☐ Portal | ☐ In-Person | ☐ Notice | ☒ Maintenance Visit / Onsite Physical Entry (CAT-MNT)
+	4
+	Evidentiary Status Banner
+	☐ [DOC] Documented Communication — Primary Record Preserved☐ [REC] Personal Recollection — Uncorroborated Tenant Note☒ [REC / DOC] Hybrid Record (Entry Log [REC] corroborated by Work Order Slip / Photo Records [DOC])
+	5
+	Personnel Present
+	Tenant Jaime A. Hernandez; Maintenance Technician(s): [Not Yet Verified — Full Name(s), Employer Entity, Badge #]
+	6
+	Entering Party / Staff
+	[Blank / Not Yet Verified — Technician Name / Contracting Company]
+	7
+	Accompanying Occupants
+	Jaime A. Hernandez (Tenant)
+	8
+	Scope of Stated Entry
+	[Blank / Not Yet Verified — Stated Purpose of Entry / Work Order Subject]
+	9
+	Objective Summary
+	[Factual narrative of onsite entry: verify whether statutory 24-hour advance notice was provided per O.R.C. § 5321.04(A)(8); record physical areas accessed, tools deployed, materials installed, tests conducted, and clean-up performed.]
+	10
+	Exact Spoken Statements
+	N/A — Oral Statements Logged as Personal Recollection [REC]; No Verbatim Transcript. Statements regarding completion status logged as tenant observation.
+	11
+	Work Slip Documentation
+	Technician Work Order Copy Received: ☐ Yes   ☒ No   ☐ Refused by TechWritten Statements on Slip: "[Insert exact text written by technician on paper work slip, if provided.]"
+	12
+	Follow-Up Work Promised
+	[Subsequent trade appointments, parts ordering, or further testing promised by technician, or "None Promised / Claimed Complete"]
+	13
+	Promised Return Date
+	[Blank / Not Yet Verified — YYYY-MM-DD, or "No Date Provided"]
+	14
+	Follow-Up Required
+	☒ Conduct Physical Verification Inspection | ☒ Transmit Portal Confirmation | ☐ Escalate Notice | ☐ NoneAction Details: Perform physical inspection and Before/After photographic documentation per PER-OH-COL-001.
+	15
+	Related Deficiency ID
+	DEF-[###] (Cross-reference to Master Deficiency Register MDR-OH-COL-001 & APCA-OH-COL-001)
+	16
+	Supporting Evidence Link
+	Slip: COMM-007_WorkSlipScan.pdf | Photos: PER-OH-COL-001 Photo IDs: [P-001 to P-005] | Audio/Video Entry Note: [NYV]
+	17
+	Current Resolution Status
+	☐ Open / Sent | ☐ Awaiting Response | ☒ Commitment Pending | ☐ Fulfilled & Verified | ☐ Broken Commitment / Overdue | ☐ NYV
+	5.0 CUSTODIAN ATTESTATION & CORRESPONDENCE INTEGRITY SIGN-OFF
+5.1 Evidentiary Compliance Statement
+I, Jaime A. Hernandez, under penalty of perjury and pursuant to the laws of the State of Ohio and the United States of America, hereby attest and affirm as follows:
+
+
+1. I am the tenant of record and the designated custodian for this Management Communication Register (Document ID: MCR-OH-COL-001).
+2. Every communication logged herein under the evidentiary classification [DOC] (Documented Communication) reflects an authentic, unaltered primary record preserved in its native electronic format (including complete, unedited metadata, transmission timestamps, and routing headers) or as an intact physical document.
+3. Every communication logged herein under the evidentiary classification [REC] (Personal Recollection) reflects an honest, contemporaneous recording of my personal recollections. No oral communication has been fabricated, embellished, or improperly represented as a verbatim transcript.
+4. Any operational, technical, or legal parameter not yet verified by empirical documentation or authenticated correspondence has been explicitly designated as "Not Yet Verified" [NYV] or [Blank], avoiding assumptions or speculation.
+5. This register serves as an administrative companion document to the Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001), the Master Deficiency Register (MDR-OH-COL-001), the Tenant Apartment Property Condition Assessment (APCA-OH-COL-001), and the Photographic Evidence Report (PER-OH-COL-001).
+5.2 Formal Attestation & Execution Block
+Signatory Role
+	Full Legal Name
+	Formal Attestation Signature
+	Date Executed
+	Document Revision Verified
+	Tenant / Custodian of Record
+	Jaime A. Hernandez
+	____________________________
+	Date
+	Rev. 0.1 (Baseline Register)
+	Legal Reviewer / Witness (Optional)
+	Person
+	____________________________
+	Date
+	Rev. 0.1 (Baseline Register)

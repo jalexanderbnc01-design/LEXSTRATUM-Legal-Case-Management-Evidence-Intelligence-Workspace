@@ -1,0 +1,26 @@
+,,,,,,,,,,,
+,MASTER DEFICIENCY REGISTER — SUMMARY DASHBOARD,,,,,,,,,,
+,"Apartment Maintenance & Legal Evidence Portfolio | Columbus, Ohio (Tenant: Jaime A. Hernandez)",,,,,,,,,,
+,,,,,,,,,,,
+,DOCUMENT CONTROL & JURISDICTIONAL BENCHMARKS (AMLEP-OH-COL-001),,,,,,,,,,
+,Document ID:,MDR-OH-COL-001,,,Tenant Name:,Jaime A. Hernandez,,,Statutory Notice Benchmark:,30 Calendar Days (ORC § 5321.07),
+,Parent Portfolio:,AMLEP-OH-COL-001,,,Jurisdiction:,"Columbus, Franklin Cty, Ohio",,,Urgent Notice Benchmark:,14 Calendar Days (Internal SLA),
+,Companion ID:,APCA-OH-COL-001,,,Evidentiary Standard:,"3-Tier: [VF], [PO], [UA/NYV]",,,Register Active Capacity:,50 Template Rows (DEF-001–DEF-050),
+,Legal Disclaimer:,Non-Certified Tenant Record — Maintained for evidentiary documentation and maintenance tracking pursuant to tenant rights. Not a certified municipal building inspection report.,,,,,,,,,
+,,,,,,,,,,,
+,TOTAL OPEN DEFICIENCIES,,,,UNRESOLVED SAFETY CONCERNS,,,,OVERDUE (>30 DAYS),PENDING NOTICE (>14 DAYS),
+,0,,,,0,,,,0,0,
+,,,,,,,,,,,
+,"Status <> ""Resolved"" & ID Assigned",,,,"Safety Concern = ""Yes"" & Unresolved",,,,Columbus Statutory Benchmark,Approaching Statutory Limit,
+,,,,,,,,,,,
+,OPEN DEFICIENCIES BY SEVERITY,,,,DEFICIENCIES BY RESOLUTION STATUS,,,,CAUSE VERIFICATION STATUS SUMMARY,,
+,Severity Level,Open Count,% Share,,Resolution Status,Count,Stage,,Evidentiary Standard,Count,Standard Tier
+,Critical,0,0.0%,,Identified,0,Open,,Verified Fact [VF],0,Tier 1 (Direct)
+,High,0,0.0%,,Investigating,0,Open,,Personal Observation [PO],0,Tier 2 (Witness)
+,Moderate,0,0.0%,,Reported,0,Open,,Unverified Assumption [UA],0,Tier 3A (Hypothesis)
+,Low,0,0.0%,,Awaiting response,0,Open,,Not Yet Verified [NYV],50,Tier 3B (Baseline)
+,Cosmetic,0,0.0%,,Scheduled,0,Open,,Combined [UA / NYV],50,Tier 3 Group
+,Total Open,0,0.0%,,Repair attempted,0,Open,,Total Logged & Categorized,50,All Tiers
+,,,,,Unresolved,0,Open,,,,
+,,,,,Resolved,0,Closed,,,,
+,,,,,Total Logged Statuses,0,8 Stages,,,,

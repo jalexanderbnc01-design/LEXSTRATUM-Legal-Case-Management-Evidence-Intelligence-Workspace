@@ -1,0 +1,725 @@
+﻿ARCHITECTURAL EXISTING CONDITIONS DOCUMENTATION PACKAGE — RESIDENTIAL APARTMENT
+CAD / Architectural Sheet Index, Standardized Observation Symbology, and Sheet-by-Sheet Technical Production Specification
+MANDATORY EVIDENTIARY DISCLAIMER:
+Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment.
+Document Control Block
+* Document Identification: AECD-OH-COL-001
+* Revision Status: Rev. 0.1 (Initial Drawing Set Specification)
+* Parent Portfolio Reference: Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001)
+* Companion Cross-References: APCA-OH-COL-001 (Condition Assessment) | MDR-OH-COL-001 (Deficiency Register) | PER-OH-COL-001 (Photo Report)
+|---|Date:** December 7, 2026
+* Last Updated: December 7, 2026
+* Jurisdiction: City of Columbus, Franklin County, State of Ohio, United States
+* Author / Drafter: Jaime A. Hernandez (Tenant Record — Non-Certified Architectural Documentation)
+* Property Identification: Property Address / Unit / Management: Place
+
+
+Running Footer Parameter: Document ID: AECD-OH-COL-001 | Rev. 0.1 | Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment. | Jaime A. Hernandez — Columbus, OH
+1.0 DRAFTING STANDARDS, NON-FABRICATION RULES, AND EVIDENTIARY GOVERNANCE
+1.1 Mandatory Disclaimer & Scope Boundary
+Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment.
+This technical documentation package, including all associated Computer-Aided Design (CAD) drawings, dimensioned plans, reflected ceiling layouts, elevations, sections, details, schedules, and technical annotations, has been prepared by tenant Jaime A. Hernandez exclusively for empirical documentation and factual recording purposes.
+
+
+This work does not constitute a certified architectural survey, a registered structural engineering report, an official building code compliance review, or a licensed trade inspection. Drafting conventions adhere strictly to non-invasive, surface-level field measurements, optical recordings, and non-destructive observational protocols.
+1.2 Non-Fabrication & Concealed Assembly Rule
+To preserve pristine chain-of-custody validity and uncompromised evidentiary integrity before administrative, arbitration, or judicial venues in Franklin County and the State of Ohio, drafters must never extrapolate, approximate, fabricate, or reconstruct concealed conditions.
+
+
+   * Dimensional Fidelity: No unmeasured dimension may be scaled or estimated. Any field dimension lacking laser meter verification or dual-tape manual check must be annotated as NOT YET VERIFIED (NYV).
+   * Concealed Construction Assemblies: Wall framing stud spacing, wall framing species, structural header dimensions, subfloor composition, floor joist depth and pacing, ceiling suspension assemblies, insulation types or R-values, fire-rated assemblies, and waterproofing membranes must not be inferred. All unexposed assemblies must be explicitly designated across drawings and details as CONCEALED ASSEMBLY — NOT INSPECTED.
+   * Concealed MEP Infrastructure: Hidden mechanical ducts, internal plumbing risers, concealed drainage slopes, in-slab conduits, and concealed junction enclosures shall not be graphically routed as verified paths. Concealed runs must be rendered with standardized speculative dash patterns and designated CONCEALED MEP — ROUTING UNVERIFIED (NYV).
+1.3 Evidentiary Tagging Convention
+Every architectural callout, dimensional string, and field annotation throughout this package must be prefixed with one of three evidentiary status tags:
+
+
+   * [VF] — Verified Fact: Direct, empirical measurements collected via precision laser distance meter (±1/16") or manual steel tape; visual data confirmed via unaltered nameplates, serial tags, physical manufacturer labels, or direct physical contact.
+   * [PO] — Personal Observation: Direct sensory observations recorded by the tenant (e.g., audible sound transmission, localized structural vibration, tactile drafts, observable moisture dampness, discoloration, odor) without licensed diagnostic instrument calibration.
+   * [UA / NYV] — Unverified Assumption / Not Yet Verified: Suspected routing, hidden void conditions, or systemic infrastructure interactions requiring destructive testing, specialized instrumentation, or certified third-party evaluation by a licensed professional engineer, architect, or municipal inspector.
+2.0 STANDARDIZED ARCHITECTURAL & OBSERVATION SYMBOLOGY LEGEND
+The symbology below governs CAD drafting layers, vector styles, and callout structures across all sheets to guarantee consistent architectural syntax and evidentiary rigor.
+
+
+Category
+	Graphic Symbol Representation
+	Symbol Code
+	Layer Name
+	Lineweight / Color
+	Tag Format
+	Drafting & Evidentiary Usage Rule
+	Visible Damage
+	[ △! ] Dashed Triangle with Hatch Boundary
+	SYM-DMG-###
+	A-ANNO-DMG
+	0.50 mm / #C53030 (Crimson Red)
+	DMG-[RM]-[###]
+	Delineates spalling, cracked drywall, sheared fasteners, torn finishes, or mechanical impact damage. Boundary must trace physical defect perimeter.
+	Water Intrusion
+	[ 💧~ ] Inverted Teardrop with Wave Contour
+	SYM-WTR-###
+	A-ANNO-WTR
+	0.50 mm / #2B6CB0 (Slate Blue)
+	WTR-[RM]-[###]
+	Identifies active leaks, water staining, efflorescence, peeling paint from moisture, or damp drywall surfaces. Boundary delineates extent of moisture tide mark.
+	Noise Observations
+	[ ((●)) ] Concentric Acoustic Arcs / Speaker Marker
+	SYM-NOI-###
+	A-ANNO-NOI
+	0.35 mm / #805AD5 (Deep Purple)
+	NOI-[RM]-[###]
+	Marks localized acoustic emergence, airborne noise breakthrough, mechanical hums, or impact sound transmission points. Annotate frequency / subjective dB.
+	Vibration Observations
+	[ ∿∿⚡ ] Oscillating Sine-Wave / Double Chevron
+	SYM-VIB-###
+	A-ANNO-VIB
+	0.35 mm / #DD6B20 (Dark Amber)
+	VIB-[RM]-[###]
+	Identifies structural or resonance vibration in floors, partition walls, glazing, or architectural fixtures. Requires reference to adjacent mechanical sources.
+	Maintenance Deficiencies
+	[ ⬡# ] Hexagonal Callout Tag
+	SYM-DEF-###
+	A-ANNO-DEF
+	0.50 mm / #C53030 (Crimson Red)
+	DEF-###
+	Mandatory master index callout. Links architectural drawing elements directly to Master Deficiency Register (MDR-OH-COL-001). Unique sequential IDs.
+	Photograph Locations
+	[ ◉▷ ] Camera Circle with Directional Cone
+	SYM-PHO-###
+	A-ANNO-PHO
+	0.25 mm / #319795 (Muted Cyan)
+	PHOTO-PRE/POST-###
+	Positions the exact physical station point and lens orientation of documented evidentiary photographs. Links directly to Photographic Evidence Report (PER-OH-COL-001).
+	Inspection Locations
+	[ ⌖◇ ] Target Crosshair within Diamond Node
+	SYM-INS-###
+	A-ANNO-INS
+	0.35 mm / #4A5568 (Neutral Slate)
+	INS-[RM]-[###]
+	Designates specific physical points subjected to non-destructive testing, moisture probe checks, level/plumb verification, or third-party visual review.
+	3.0 MASTER DRAWING SHEET INDEX
+The 14 drawing sheets listed below form the core technical graphics package for document AECD-OH-COL-001.
+
+
+Sheet Number
+	Sheet Title
+	Discipline
+	Primary Scale / Format
+	Current Revision
+	Status
+	G001
+	Cover Sheet
+	General
+	N.T.S. (24" x 36" Sheet D)
+	Rev. 0.1
+	☒ Drafted
+	G002
+	Drawing Index
+	General
+	N.T.S. (24" x 36" Sheet D)
+	Rev. 0.1
+	☒ Drafted
+	G003
+	Existing Conditions Summary
+	General
+	N.T.S. (24" x 36" Sheet D)
+	Rev. 0.1
+	☒ Drafted
+	A101
+	Existing Floor Plan
+	Architectural
+	1/4" = 1'-0"
+	Rev. 0.1
+	☐ Field Measure Pending
+	A102
+	Deficiency Location Plan
+	Architectural
+	1/4" = 1'-0"
+	Rev. 0.1
+	☐ Field Measure Pending
+	A103
+	Noise Transmission Observation Plan
+	Architectural
+	1/4" = 1'-0"
+	Rev. 0.1
+	☐ Field Measure Pending
+	A104
+	Vibration Observation Plan
+	Architectural
+	1/4" = 1'-0"
+	Rev. 0.1
+	☐ Field Measure Pending
+	A201
+	Interior Elevations
+	Architectural
+	1/2" = 1'-0"
+	Rev. 0.1
+	☐ Field Measure Pending
+	A301
+	Existing Conditions Details
+	Architectural
+	1" = 1'-0" / 1-1/2" = 1'-0"
+	Rev. 0.1
+	☐ Field Measure Pending
+	M101
+	Mechanical Observations
+	Mechanical
+	1/4" = 1'-0"
+	Rev. 0.1
+	☐ Field Measure Pending
+	P101
+	Plumbing Observations
+	Plumbing
+	1/4" = 1'-0"
+	Rev. 0.1
+	☐ Field Measure Pending
+	E101
+	Electrical Observations
+	Electrical
+	1/4" = 1'-0"
+	Rev. 0.1
+	☐ Field Measure Pending
+	R001
+	Photographic Evidence
+	Reference
+	N.T.S. / Photo Plates
+	Rev. 0.1
+	☐ Field Measure Pending
+	R002
+	Deficiency Schedule
+	Reference
+	Tabular Schedule Format
+	Rev. 0.1
+	☒ Drafted
+	4.0 SHEET-BY-SHEET TECHNICAL SPECIFICATIONS (G001 THROUGH R002)
+4.1 Sheet G001 — Cover Sheet
+   1. Sheet Number: G001
+   2. Sheet Title: Cover Sheet
+   3. Drawing Purpose: Establishes package identity, project data, evidentiary governance disclaimers, jurisdiction parameters, and formal portfolio relationships.
+   4. Drawing Requirements:
+   * Prominent Title Block and Project Metadata Panel.
+   * Jurisdiction block citing City of Columbus Building Code enforcement and Franklin County context.
+   * Key Map / Vicinity Map indicating general geographical placement within Columbus, OH without assuming unverified parcel boundary coordinates.
+   * Verbatim Evidentiary Disclaimer in high-contrast border box.
+   5. Required Annotations:
+   * Verbatim Disclaimer: "Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment."
+   * Master Portfolio Reference: AMLEP-OH-COL-001
+   * Evidentiary classification keynotes defining [VF], [PO], and [UA / NYV].
+   6. Evidence References: Cross-reference to Master Portfolio Index AMLEP-OH-COL-001-SEC-01.
+   7. Revision History:
+
+
+Revision
+	Date
+	Description
+	Status
+	Rev. 0.1
+	December 7, 2026
+	Initial Drawing Set Specification & Layout Definition
+	Drafted
+	Rev. 0.2
+	Date
+	Person
+	Pending
+	
+
+   8. Completion Checklist:
+   * ☒ Field measurement rules established
+   * ☒ Mandatory disclaimer placed prominently
+   * ☒ Drawing block formatting verified
+   * ☒ Portfolio cross-references tagged
+   * ☒ Author / Drafter attestation linked
+4.2 Sheet G002 — Drawing Index
+   1. Sheet Number: G002
+   2. Sheet Title: Drawing Index
+   3. Drawing Purpose: Details complete drawing set composition, discipline partitioning, CAD sheet conventions, and graphic symbol lookup tables.
+   4. Drawing Requirements:
+   * Complete Sheet Index table displaying sheet codes, titles, scale benchmarks, and revision status.
+   * Comprehensive CAD Legend rendering all 7 observation symbols with lineweight and layer assignments.
+   * Abbreviations schedule defining standard architectural and condition abbreviations.
+   5. Required Annotations:
+   * Verbatim Disclaimer: "Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment."
+   * Layer governance tags: A-ANNO-DMG, A-ANNO-WTR, A-ANNO-NOI, A-ANNO-VIB, A-ANNO-DEF, A-ANNO-PHO, A-ANNO-INS.
+   6. Evidence References: Companion documents APCA-OH-COL-001, MDR-OH-COL-001, and PER-OH-COL-001.
+   7. Revision History:
+
+
+Revision
+	Date
+	Description
+	Status
+	Rev. 0.1
+	December 7, 2026
+	Standardized Index & CAD Symbology Setup
+	Drafted
+	Rev. 0.2
+	Date
+	Person
+	Pending
+	
+
+   8. Completion Checklist:
+   * ☒ All 14 sheets registered
+   * ☒ Symbology legend standardized
+   * ☒ Layer standards confirmed
+   * ☒ Abbreviations aligned with Ohio legal evidence portfolio
+   * ☒ Verbatim disclaimer embedded
+4.3 Sheet G003 — Existing Conditions Summary
+   1. Sheet Number: G003
+   2. Sheet Title: Existing Conditions Summary
+   3. Drawing Purpose: Synthesizes overall apartment architectural condition, spatial layout overview, total deficiency density by room, and environmental observation summaries.
+   4. Drawing Requirements:
+   * Overall unit schematic block plan displaying room partitions and assigned room identification codes (RM-01 through RM-##).
+   * Tabular matrix listing each room, square footage ([VF] or [NYV]), primary deficiency count, and dominant environmental issues.
+   * Prohibition: No structural framing, bearing wall capacities, or party-wall fire ratings may be assumed.
+   5. Required Annotations:
+   * Verbatim Disclaimer: "Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment."
+   * Room tags: RM-01 (Living), RM-02 (Kitchen), RM-03 (Primary Bath), RM-04 (Bedroom), etc.
+   * Summary notes tagged with [VF] (tape/laser dimensions) and [PO] (environmental conditions).
+   6. Evidence References: Master Deficiency Register MDR-OH-COL-001 Section 2.0 (Executive Deficiencies Summary).
+   7. Revision History:
+
+
+Revision
+	Date
+	Description
+	Status
+	Rev. 0.1
+	December 7, 2026
+	Initial Layout and Room Identification Framework
+	Drafted
+	Rev. 0.2
+	Date
+	Person
+	Pending
+	
+
+   8. Completion Checklist:
+   * ☒ Room numbering nomenclature standardized
+   * ☐ Laser measurements completed for all rooms
+   * ☒ Matrix framework integrated with MDR-OH-COL-001
+   * ☒ Non-fabrication boundary annotations inserted
+   * ☒ Mandatory disclaimer validated
+4.4 Sheet A101 — Existing Floor Plan
+   1. Sheet Number: A101
+   2. Sheet Title: Existing Floor Plan
+   3. Drawing Purpose: Establishes measured architectural as-built geometry of the unit, including partitions, door swings, window openings, casework, and fixed architectural equipment.
+   4. Drawing Requirements:
+   * Scale: 1/4" = 1'-0". Plan orientation with True North / Project North arrow.
+   * Continuous interior dimension strings verifying room clearances, door rough openings, and wall thicknesses.
+   * Absolute rule: Unmeasured wall cavities must be drawn with generic double lines and annotated CONCEALED ASSEMBLY — NOT INSPECTED.
+   5. Required Annotations:
+   * Verbatim Disclaimer: "Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment."
+   * Component IDs: Doors DR-##, Windows WIN-##, Walls WAL-##.
+   * Clear evidentiary prefixes: [VF] on all laser/tape verified dimensional strings; [UA / NYV] on inaccessible partition offsets.
+   6. Evidence References: APCA-OH-COL-001 Section 3.0 (Architectural Component Survey).
+   7. Revision History:
+
+
+Revision
+	Date
+	Description
+	Status
+	Rev. 0.1
+	December 7, 2026
+	Architectural Boundary & Grid Specification Setup
+	Drafted
+	Rev. 0.2
+	Date
+	Person
+	Pending
+	
+
+   8. Completion Checklist:
+   * ☐ Field laser measuring protocol executed
+   * ☐ Wall thickness verified at jambs without assuming interior stud assembly
+   * ☐ Window and door schedules cross-referenced
+   * ☐ All unmeasured dimensions labeled [NYV]
+   * ☒ Mandatory disclaimer placed
+4.5 Sheet A102 — Deficiency Location Plan
+   1. Sheet Number: A102
+   2. Sheet Title: Deficiency Location Plan
+   3. Drawing Purpose: Overlays every documented physical maintenance defect, damaged finish, and structural irregularity directly onto the measured floor plan geometry.
+   4. Drawing Requirements:
+   * Scale: 1/4" = 1'-0".
+   * Exact physical location callouts for every deficiency item using symbol SYM-DEF-### and damage hatch boundary SYM-DMG-###.
+   * Water staining boundaries mapped with SYM-WTR-###.
+   * Clear graphic separation between verified physical damage and subjective observations.
+   5. Required Annotations:
+   * Verbatim Disclaimer: "Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment."
+   * Explicit callouts: DEF-### corresponding directly to items in MDR-OH-COL-001.
+   * Evidentiary markers: [VF] for visible fractures/cracks; [PO] for tactile dampness or active minor drips.
+   6. Evidence References: MDR-OH-COL-001 (Deficiency items DEF-001 through DEF-999) and PER-OH-COL-001 photo links.
+   7. Revision History:
+
+
+Revision
+	Date
+	Description
+	Status
+	Rev. 0.1
+	December 7, 2026
+	Deficiency Callout Overlay System Specification
+	Drafted
+	Rev. 0.2
+	Date
+	Person
+	Pending
+	
+
+   8. Completion Checklist:
+   * ☐ Direct field mapping of all MDR deficiencies
+   * ☐ Damage polygon boundaries scaled to physical field defect
+   * ☐ Tag integrity cross-checked against MDR-OH-COL-001
+   * ☐ Prohibition against uninspected hidden rot adhered to
+   * ☒ Verbatim disclaimer placed
+4.6 Sheet A103 — Noise Transmission Observation Plan
+   1. Sheet Number: A103
+   2. Sheet Title: Noise Transmission Observation Plan
+   3. Drawing Purpose: Maps points of observable acoustic intrusion, mechanical noise generation, flanking transmission paths, and airborne sound penetration through common assemblies.
+   4. Drawing Requirements:
+   * Scale: 1/4" = 1'-0".
+   * Concentric acoustic symbol callouts (SYM-NOI-###) located at specific penetration points (demising walls, utility chases, exterior windows, ceiling assemblies).
+   * Directional arrows indicating perceived sound path.
+   * Absolute rule: Do not calculate or assert Sound Transmission Class (STC) ratings. Label assemblies STC RATING — NOT TESTED / UNVERIFIED.
+   5. Required Annotations:
+   * Verbatim Disclaimer: "Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment."
+   * Annotation format: NOI-[RM]-[###] - [PO] Perceived low-frequency mechanical drone / airborne voice transfer.
+   * Identification of boundary condition: DEMISING WALL — CONCEALED INTERNAL CAVITY NOT INSPECTED.
+   6. Evidence References: APCA-OH-COL-001 Section 7.0 (Acoustic Observations) and tenant communications COMM-###.
+   7. Revision History:
+
+
+Revision
+	Date
+	Description
+	Status
+	Rev. 0.1
+	December 7, 2026
+	Acoustic Observation Mapping Protocol Specification
+	Drafted
+	Rev. 0.2
+	Date
+	Person
+	Pending
+	
+
+   8. Completion Checklist:
+   * ☐ Auditory observation points physically marked
+   * ☐ No certified STC/IIC metrics asserted without laboratory testing
+   * ☐ Penetration points correlated with mechanical chases
+   * ☐ All personal observations tagged [PO]
+   * ☒ Verbatim disclaimer placed
+4.7 Sheet A104 — Vibration Observation Plan
+   1. Sheet Number: A104
+   2. Sheet Title: Vibration Observation Plan
+   3. Drawing Purpose: Documents locations of observable structural resonance, floor deflection oscillations, rattling fixtures, and mechanical vibration transference.
+   4. Drawing Requirements:
+   * Scale: 1/4" = 1'-0".
+   * Vibration markers (SYM-VIB-###) identifying physical planes and architectural fixtures subject to perceptible movement.
+   * Highlight mechanical adjacency (compressors, air handlers, laundry equipment, exterior transit).
+   * Absolute rule: Structural deflection metrics must not be calculated; label assemblies DEFLECTION / FREQUENCY NOT CERTIFIED [PO].
+   5. Required Annotations:
+   * Verbatim Disclaimer: "Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment."
+   * Annotation format: VIB-[RM]-[###] - [PO] Tactile floor vibration during HVAC mechanical cycling.
+   * Structural note: FLOOR JOIST SYSTEM — CONCEALED ASSEMBLY NOT INSPECTED.
+   6. Evidence References: MDR-OH-COL-001 mechanical deficiency records; PER-OH-COL-001 video/audio records.
+   7. Revision History:
+
+
+Revision
+	Date
+	Description
+	Status
+	Rev. 0.1
+	December 7, 2026
+	Structural Vibration Observation Standards
+	Drafted
+	Rev. 0.2
+	Date
+	Person
+	Pending
+	
+
+   8. Completion Checklist:
+   * ☐ Tactile vibration locations mapped
+   * ☐ Correlation with mechanical operational cycles verified
+   * ☐ Structural load-bearing conclusions prohibited
+   * ☐ Tagging conventions verified as [PO]
+   * ☒ Verbatim disclaimer placed
+4.8 Sheet A201 — Interior Elevations
+   1. Sheet Number: A201
+   2. Sheet Title: Interior Elevations
+   3. Drawing Purpose: Provides vertical planar views of key affected partition walls, documenting vertical crack propagation, water stain vertical drop, door frame out-of-squareness, and cabinet separation.
+   4. Drawing Requirements:
+   * Scale: 1/2" = 1'-0".
+   * Architectural vertical projections of significant partition planes (Living Room demising wall, Bathroom plumbing wet wall, Kitchen casework wall).
+   * Dimension strings showing finish ceiling height, defect height above finished floor (AFF), and horizontal offsets.
+   5. Required Annotations:
+   * Verbatim Disclaimer: "Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment."
+   * Elevation callouts: EL-[RM]-[CARDINAL DIRECTION].
+   * Defect tags: DEF-### [VF] with vertical and horizontal dimensions.
+   * Note: CONCEALED WALL CAVITY / FRAMING NOT INSPECTED.
+   6. Evidence References: MDR-OH-COL-001, PER-OH-COL-001 (Orthogonal vertical photographs).
+   7. Revision History:
+
+
+Revision
+	Date
+	Description
+	Status
+	Rev. 0.1
+	December 7, 2026
+	Vertical Plane Elevation Standards Setup
+	Drafted
+	Rev. 0.2
+	Date
+	Person
+	Pending
+	
+
+   8. Completion Checklist:
+   * ☐ Vertical laser heights measured AFF
+   * ☐ Crack propagation trajectories drafted to scale
+   * ☐ Wall plumbness checked via spirit level without structural inference
+   * ☐ Concealed framing disclaimer appended
+   * ☒ Verbatim disclaimer placed
+4.9 Sheet A301 — Existing Conditions Details
+   1. Sheet Number: A301
+   2. Sheet Title: Existing Conditions Details
+   3. Drawing Purpose: Large-scale technical architectural sections illustrating specific localized physical failures, joint separations, deteriorated seals, window frame gaps, and water penetration thresholds.
+   4. Drawing Requirements:
+   * Scale: 1" = 1'-0" or 1-1/2" = 1'-0".
+   * Detailed section callouts through window sills, baseboards, threshold transitions, and door casings.
+   * Clear graphic distinction between observable exposed materials (plaster, gypsum board, trim) and unobserved sub-layers (CONCEALED SUBSTRATE — NOT INSPECTED).
+   5. Required Annotations:
+   * Verbatim Disclaimer: "Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment."
+   * Detail identification bubbles keyed to sheets A101, A102, and A201.
+   * Physical clearance gap annotations in 1/16" increments tagged [VF].
+   6. Evidence References: PER-OH-COL-001 macro/detail photographs; MDR-OH-COL-001.
+   7. Revision History:
+
+
+Revision
+	Date
+	Description
+	Status
+	Rev. 0.1
+	December 7, 2026
+	Large-Scale Detail Callout Framework
+	Drafted
+	Rev. 0.2
+	Date
+	Person
+	Pending
+	
+
+   8. Completion Checklist:
+   * ☐ Caliper / precision scale field measurements taken
+   * ☐ Concealed substrate layers barred from speculative drafting
+   * ☐ Cross-reference bubbles coordinated across plans and elevations
+   * ☐ Detail evidentiary tags validated
+   * ☒ Verbatim disclaimer placed
+4.10 Sheet M101 — Mechanical Observations
+   1. Sheet Number: M101
+   2. Sheet Title: Mechanical Observations
+   3. Drawing Purpose: Records visible heating, ventilation, and air-conditioning (HVAC) components, supply/return registers, local thermostat controls, observable ducting, and visible unit nameplate data.
+   4. Drawing Requirements:
+   * Scale: 1/4" = 1'-0".
+   * Graphic symbols indicating supply diffusers, return grilles, exhaust fans, and heating units.
+   * Nameplate transcription block: Manufacturer, Model Number, Serial Number, Manufactured Date (if exposed).
+   * Absolute rule: Concealed duct runs must be designated CONCEALED DUCTWORK — ROUTING UNVERIFIED [UA / NYV].
+   5. Required Annotations:
+   * Verbatim Disclaimer: "Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment."
+   * Component tags: HVAC-UNIT-01 [VF], MECH-REG-[RM]-[##] [VF].
+   * Operational notes: AIRFLOW PRESENT / DEFICIENT [PO], UNUSUAL AUDIBLE CYCLING NOISE [PO].
+   6. Evidence References: APCA-OH-COL-001 Section 5.0 (Mechanical Systems Survey); MDR-OH-COL-001.
+   7. Revision History:
+
+
+Revision
+	Date
+	Description
+	Status
+	Rev. 0.1
+	December 7, 2026
+	Mechanical Systems Observation Mapping
+	Drafted
+	Rev. 0.2
+	Date
+	Person
+	Pending
+	
+
+   8. Completion Checklist:
+   * ☐ Visible register locations dimensioned
+   * ☐ Equipment data plate photographed and transcribed [VF]
+   * ☐ Concealed supply/return routing labeled unverified
+   * ☐ Filter compartment visible condition documented
+   * ☒ Verbatim disclaimer placed
+4.11 Sheet P101 — Plumbing Observations
+   1. Sheet Number: P101
+   2. Sheet Title: Plumbing Observations
+   3. Drawing Purpose: Illustrates exposed plumbing fixtures, supply stops, waste traps, visible hot water supply equipment, observable corrosion, drainage abnormalities, and active leak zones.
+   4. Drawing Requirements:
+   * Scale: 1/4" = 1'-0".
+   * Plan mapping of water closets, lavatories, kitchen sinks, bathtubs, exposed valves, and clear shut-off points.
+   * Water staining/leak indicators using SYM-WTR-###.
+   * Absolute rule: Concealed in-wall supply lines, vent stacks, and subfloor waste piping must be marked CONCEALED PLUMBING RISER / RUN — NOT INSPECTED.
+   5. Required Annotations:
+   * Verbatim Disclaimer: "Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment."
+   * Fixture IDs: PLUMB-FIX-[RM]-[##] [VF].
+   * Condition tags: SLOW DRAINAGE [PO], CORROSION AT VALVE STEM [VF], WATER INTRUSION AT BASE [VF].
+   6. Evidence References: APCA-OH-COL-001 Section 4.0 (Plumbing Systems Assessment); MDR-OH-COL-001.
+   7. Revision History:
+
+
+Revision
+	Date
+	Description
+	Status
+	Rev. 0.1
+	December 7, 2026
+	Plumbing Fixture Observation Standard
+	Drafted
+	Rev. 0.2
+	Date
+	Person
+	Pending
+	
+
+   8. Completion Checklist:
+   * ☐ All exposed fixtures located and dimensioned
+   * ☐ Under-sink trap assemblies inspected visually
+   * ☐ In-wall risers labeled concealed and uninspected
+   * ☐ Water intrusion points cross-linked to MDR items
+   * ☒ Verbatim disclaimer placed
+4.12 Sheet E101 — Electrical Observations
+   1. Sheet Number: E101
+   2. Sheet Title: Electrical Observations
+   3. Drawing Purpose: Maps exposed electrical outlets, switches, lighting fixtures, service distribution panels, visible GFCI devices, and observable exterior damage to device faceplates.
+   4. Drawing Requirements:
+   * Scale: 1/4" = 1'-0".
+   * Floor plan layout indicating exposed device locations, heights AFF, and distribution panel location.
+   * Panel Schedule transcription: Transcribe visible circuit directory as handwritten/typed in the panel, tagged AS-FOUND PANEL DIRECTORY [VF].
+   * Absolute rule: Concealed branch circuit conduit and Romex wiring in walls/ceilings must be labeled CONCEALED ELECTRICAL CONDUIT / WIRING — UNVERIFIED [UA / NYV]. Do not remove panel dead-front covers.
+   5. Required Annotations:
+   * Verbatim Disclaimer: "Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment."
+   * Device IDs: ELEC-REC-[RM]-[##] [VF], ELEC-SW-[RM]-[##] [VF], ELEC-PNL-01 [VF].
+   * Observation notes: LOOSE OUTLET BOX [VF], UNGROUNDED 3-PRONG TESTER READING [PO].
+   6. Evidence References: APCA-OH-COL-001 Section 6.0 (Electrical Observations); MDR-OH-COL-001.
+   7. Revision History:
+
+
+Revision
+	Date
+	Description
+	Status
+	Rev. 0.1
+	December 7, 2026
+	Electrical Device Mapping Specification
+	Drafted
+	Rev. 0.2
+	Date
+	Person
+	Pending
+	
+
+   8. Completion Checklist:
+   * ☐ Device count and planar coordinates drafted
+   * ☐ Panel exterior nameplate and directory documented
+   * ☐ Panel dead-front cover maintained intact (no invasive access)
+   * ☐ Concealed wiring routing disclaimed
+   * ☒ Verbatim disclaimer placed
+4.13 Sheet R001 — Photographic Evidence
+   1. Sheet Number: R001
+   2. Sheet Title: Photographic Evidence
+   3. Drawing Purpose: Establishes a synchronized reference sheet aligning CAD camera position cones (SYM-PHO-###) with high-resolution photographic evidence plates.
+   4. Drawing Requirements:
+   * Matrix format featuring thumbnail photographic plates alongside formal evidentiary metadata blocks.
+   * True north orientation of camera field-of-view matching the camera cone on sheets A101 and A102.
+   * Camera data: Exact image file hash (SHA-256), capture timestamp, camera model, focal length, and drafter standing location.
+   5. Required Annotations:
+   * Verbatim Disclaimer: "Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment."
+   * Callouts: PHOTO-PRE-### or PHOTO-POST-###.
+   * Cross-reference tags linking directly to DEF-### and RM-##.
+   6. Evidence References: Photographic Evidence Report PER-OH-COL-001; Master Portfolio AMLEP-OH-COL-001.
+   7. Revision History:
+
+
+Revision
+	Date
+	Description
+	Status
+	Rev. 0.1
+	December 7, 2026
+	Photographic Evidence Correlation Sheet Setup
+	Drafted
+	Rev. 0.2
+	Date
+	Person
+	Pending
+	
+
+   8. Completion Checklist:
+   * ☐ Station point camera cones plotted on A101/A102
+   * ☐ Image hashes and timestamps verified
+   * ☐ Directional vectors coordinated
+   * ☐ Cross-referenced with PER-OH-COL-001
+   * ☒ Verbatim disclaimer placed
+4.14 Sheet R002 — Deficiency Schedule
+   1. Sheet Number: R002
+   2. Sheet Title: Deficiency Schedule
+   3. Drawing Purpose: Provides an exhaustive tabular compilation of every documented deficiency, integrating drawing callouts, room designations, MDR codes, and Ohio revised code / municipal ordinance categories.
+   4. Drawing Requirements:
+   * High-density schedule grid format.
+   * Multi-column structure: Deficiency ID (DEF-###), Room ID (RM-##), Component (CMP-##), Plan Reference Sheet (e.g., A102), Description of Physical Condition ([VF] / [PO]), Date First Observed, Date Reported to Management, Current Status.
+   * Strict adherence to factual descriptions without speculative legal argument in the table body.
+   5. Required Annotations:
+   * Verbatim Disclaimer: "Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment."
+   * Evidentiary tags embedded in description cells ([VF] vs [PO]).
+   * Reference pointer: REFER TO MASTER DEFICIENCY REGISTER MDR-OH-COL-001 FOR FULL PROCEDURAL LOG.
+   6. Evidence References: Master Deficiency Register MDR-OH-COL-001; Property Assessment APCA-OH-COL-001.
+   7. Revision History:
+
+
+Revision
+	Date
+	Description
+	Status
+	Rev. 0.1
+	December 7, 2026
+	Master Deficiency Architectural Schedule Setup
+	Drafted
+	Rev. 0.2
+	Date
+	Person
+	Pending
+	
+
+   8. Completion Checklist:
+   * ☒ Schedule table columns configured
+   * ☐ All active MDR-OH-COL-001 items populated
+   * ☒ Drawing cross-reference links validated
+   * ☒ Non-invasive observation boundaries established
+   * ☒ Verbatim disclaimer placed
+5.0 PACKAGE ATTESTATION & DRAFTER SIGN-OFF
+5.1 Evidentiary Reiteration
+Tenant Existing Conditions Documentation — Not a Certified Inspection or Engineering Assessment.
+
+
+The undersigned drafter hereby attests that the specifications, symbologies, drawing indexes, and sheet protocols compiled within this Architectural Existing Conditions Documentation Package (AECD-OH-COL-001, Rev. 0.1) have been developed to establish a strictly factual, non-invasive, objective record of existing residential apartment conditions. No destructive testing was conducted, no unmeasured dimensions were fabricated, and no concealed mechanical, electrical, plumbing, or structural assemblies were assumed or certified.
+5.2 Formal Sign-Off
+Primary Drafter / Tenant:
+Jaime A. Hernandez
+Tenant Record Drafter (Non-Certified Architectural Documentation)
+Signature: _________________________________________
+Date Signed: December 7, 2026
+Package Document ID: AECD-OH-COL-001
+Revision: Rev. 0.1
+
+
+Optional Independent Witness / Reviewer:
+Name: Person
+Title / Relationship: Person
+Signature: _________________________________________
+Date Signed: Date

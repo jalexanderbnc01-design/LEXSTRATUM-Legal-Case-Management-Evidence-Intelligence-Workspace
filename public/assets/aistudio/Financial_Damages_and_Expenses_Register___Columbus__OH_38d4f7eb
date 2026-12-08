@@ -1,0 +1,664 @@
+﻿FINANCIAL DAMAGES AND EXPENSES REGISTER — TENANT COST & REIMBURSEMENT LEDGER
+Categorized Out-of-Pocket Expense Log, Causation Provenance Matrix, and Reimbursement Tracking Summary
+Metadata Control Field
+	Document Control Specification
+	Document Identification
+	FDER-OH-COL-001
+	Revision Number
+	Rev. 0.1 (Initial Baseline Register — Zero Fabricated Expenses)
+	Parent Portfolio Reference
+	Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001)
+	Companion Cross-References
+	APCA-OH-COL-001 | MDR-OH-COL-001 | PER-OH-COL-001 | AECD-OH-COL-001 | MCR-OH-COL-001 | AMIT-OH-COL-001 | MRA-OH-COL-001 | NVOR-OH-COL-001 | RHSOR-OH-COL-001 | LCAT-OH-COL-001 | HCCRA-OH-COL-001 | FWN-OH-COL-001
+	Creation Date
+	December 7, 2026
+	Last Updated Date
+	December 7, 2026
+	Jurisdiction
+	City of Columbus, Franklin County, State of Ohio, United States
+	Tenant / Custodian Name
+	Jaime A. Hernandez
+	Property Address / Unit
+	[Blank / Not Yet Verified]
+	
+
+MANDATORY EVIDENTIARY & LEGAL RECOVERABILITY NOTICE: This register tracks actual and estimated out-of-pocket costs incurred by Tenant Jaime A. Hernandez potentially connected to documented apartment maintenance deficiencies. In strict compliance with evidentiary integrity standards: (1) Recording an expense in this ledger DOES NOT establish or assume that the expense is legally recoverable from the landlord or management company; (2) Legal recoverability, causation sufficiency, mitigation duties, and statutory damages under Ohio Revised Code Chapter 5321 (including O.R.C. §§ 5321.04, 5321.07, and 5321.12) and the executed lease agreement must be evaluated by a licensed Ohio attorney or determined by a court of competent jurisdiction; and (3) Zero expenses, dollar amounts, receipts, or incidents have been fabricated—all entries are initialized cleanly as $0.00 / [NYV] pending verified documentation.
+1.0 ACCOUNTING GOVERNANCE, CAUSATION & RECOVERABILITY STANDARDS
+1.1 Evidentiary Provenance Rules
+To preserve chain-of-custody validity and withstand civil judicial scrutiny, every financial entry is categorized under one of two mutually exclusive evidentiary states:
+
+
+* Verified Expense [VER-EXP]: Supported concurrently by (a) an itemized, third-party vendor invoice or merchant sales receipt (RCT-### or INV-###) detailing items, dates, and unit costs, AND (b) verified payment transaction records (PAY-### via cancelled check, bank transaction confirmation, or merchant paid receipt).
+* Estimated / Projected Expense [EST-EXP]: Supported by a formal written trade estimate, certified replacement valuation, or comparative utility baseline projection (EST-###). Segregated from actual disbursements.
+* Missing Values Rule: Values lacking primary documentary substantiation are designated as $0.00 [NYV] (Not Yet Verified). No speculative or arbitrary values are inserted.
+1.2 Causation Verification Status Tiers
+* [CAUS-DOC] Direct Documentary Link: Physical, chronological, or mechanical causation corroborated directly by photographic evidence (PER-OH-COL-001), contemporaneous written notice (MCR-OH-COL-001 / FWN-OH-COL-001), or municipal/trade inspection findings tying the expense to a verified deficiency (MDR-OH-COL-001).
+* [CAUS-CIRC] Circumstantial / Temporal Correlation: Incurred during an active, unresolved deficiency interval with logical operational relevance, pending formal legal or engineering review.
+* [CAUS-UNVER] Unverified / Pending Review: Plausible association with an environmental or physical defect that has not yet attained verified legal causation.
+1.3 Reimbursement & Recoverability Status Classifications
+* [REIMB-REQ]: Formally demanded via management correspondence (MCR-OH-COL-001), awaiting disposition.
+* [REIMB-APP]: Approved, credited, or paid by property management or ownership.
+* [REIMB-DEN]: Formally denied or disputed by property management.
+* [REIMB-NOT-REQ]: Retained for civil escrow proceedings, legal counsel review, or municipal rent deposit.
+* [RECOV-ATY]: Recoverability remains unassumed pending formal Ohio legal evaluation.
+2.0 MASTER FINANCIAL SUMMARY & CATEGORY TOTALS DASHBOARD
+Category Code & Name
+	Verified Expenses Total [VER-EXP]
+	Estimated Expenses Total [EST-EXP]
+	Combined Gross Recorded Amount
+	Reimbursed / Credited to Date [REIMB-APP]
+	Outstanding Reimbursement Requests [REIMB-REQ]
+	Unrequested / Held for Legal Review [REIMB-NOT-REQ]
+	CAT-01: Damaged Personal Property
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	CAT-02: Cleaning Expenses
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	CAT-03: Replacement Expenses
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	CAT-04: Temporary Accommodations
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	CAT-05: Professional Inspections
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	CAT-06: Equipment Purchases
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	CAT-07: Increased Utility Expenses
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	CAT-08: Transportation Expenses
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	CAT-09: Lost Income
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	CAT-10: Other Documented Expenses
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	GRAND TOTALS
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	$0.00
+	3.0 CATEGORIZED EXPENSE LEDGERS
+3.1 Category 01: Damaged Personal Property (EXP-PROP-###)
+Evidentiary & Legal Notice: Governed by fair market value (actual cash value depreciated) rather than full replacement cost under Ohio civil practice. Requires baseline photographic evidence of item condition (PER-OH-COL-001), proof of purchase or professional appraisal, and formal documentation of any renter's insurance claim subrogation.
+
+
+Expense ID
+	Date
+	Description
+	Related Deficiency ID
+	Amount
+	Receipt or Invoice
+	Payment Confirmation
+	Explanation of Connection to Deficiency
+	Causation Verification Status
+	Reimbursement Status
+	Additional Notes
+	EXP-PROP-001
+	[NYV — YYYY-MM-DD]
+	[Itemized Description — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[RCT-PROP-001 — NYV]
+	[PAY-PROP-001 — NYV]
+	Direct water/moisture or mechanical intrusion impact
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Depreciated ACV valuation; insurance claim status pending; [RECOV-ATY]
+	EXP-PROP-002
+	[NYV — YYYY-MM-DD]
+	[Itemized Description — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[RCT-PROP-002 — NYV]
+	[PAY-PROP-002 — NYV]
+	Moisture damage or environmental contamination
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Salvage value assessment required; [RECOV-ATY]
+	SUBTOTAL
+	—
+	Category 01 Subtotals
+	—
+	$0.00
+	—
+	—
+	Verified: $0.00 | Estimated: $0.00
+	—
+	Outstanding Requests: $0.00
+	—
+	3.2 Category 02: Cleaning Expenses (EXP-CLN-###)
+Evidentiary & Legal Notice: Pertains to remediation cleaning made necessary by chronic moisture, sewage back-up, pest intrusion, or particulate accumulation. Tenant possesses an affirmative duty under Ohio common law to mitigate damages without incurring commercially disproportionate costs.
+
+
+Expense ID
+	Date
+	Description
+	Related Deficiency ID
+	Amount
+	Receipt or Invoice
+	Payment Confirmation
+	Explanation of Connection to Deficiency
+	Causation Verification Status
+	Reimbursement Status
+	Additional Notes
+	EXP-CLN-001
+	[NYV — YYYY-MM-DD]
+	[Cleaning Service / Supplies — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[INV-CLN-001 — NYV]
+	[PAY-CLN-001 — NYV]
+	Sanitation required following environmental or fluid intrusion
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Mitigation logs cross-referenced; invoice line-items retained; [RECOV-ATY]
+	EXP-CLN-002
+	[NYV — YYYY-MM-DD]
+	[Specialized Laundering — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[RCT-CLN-002 — NYV]
+	[PAY-CLN-002 — NYV]
+	Laundering of contaminated soft goods
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Merchant itemization required; [RECOV-ATY]
+	SUBTOTAL
+	—
+	Category 02 Subtotals
+	—
+	$0.00
+	—
+	—
+	Verified: $0.00 | Estimated: $0.00
+	—
+	Outstanding Requests: $0.00
+	—
+	3.3 Category 03: Replacement Expenses (EXP-RPL-###)
+Evidentiary & Legal Notice: Encompasses immediate consumable or essential perishable losses (e.g., food spoilage due to mechanical refrigeration failure). Must be supported by comprehensive photographs of spoiled inventory prior to disposal (PER-OH-COL-001) and grocery purchase receipts.
+
+
+Expense ID
+	Date
+	Description
+	Related Deficiency ID
+	Amount
+	Receipt or Invoice
+	Payment Confirmation
+	Explanation of Connection to Deficiency
+	Causation Verification Status
+	Reimbursement Status
+	Additional Notes
+	EXP-RPL-001
+	[NYV — YYYY-MM-DD]
+	[Perishable Food / Supplies — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[RCT-RPL-001 — NYV]
+	[PAY-RPL-001 — NYV]
+	Spoilage directly resulting from primary appliance failure
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Photographic inventory of spoiled goods retained in PER; [RECOV-ATY]
+	EXP-RPL-002
+	[NYV — YYYY-MM-DD]
+	[Essential Household Consumables — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[RCT-RPL-002 — NYV]
+	[PAY-RPL-002 — NYV]
+	Consumables destroyed or rendered unhygienic
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Essential consumable items; [RECOV-ATY]
+	SUBTOTAL
+	—
+	Category 03 Subtotals
+	—
+	$0.00
+	—
+	—
+	Verified: $0.00 | Estimated: $0.00
+	—
+	Outstanding Requests: $0.00
+	—
+	3.4 Category 04: Temporary Accommodations (EXP-ACC-###)
+Evidentiary & Legal Notice: Lodging expenses incurred during complete habitability failure (e.g., lack of heat in winter under Columbus City Codes, uncontained sewage, or severe structural compromise). Lodging costs are subject to strict legal scrutiny regarding necessity, reasonableness, and proximity.
+
+
+Expense ID
+	Date
+	Description
+	Related Deficiency ID
+	Amount
+	Receipt or Invoice
+	Payment Confirmation
+	Explanation of Connection to Deficiency
+	Causation Verification Status
+	Reimbursement Status
+	Additional Notes
+	EXP-ACC-001
+	[NYV — YYYY-MM-DD]
+	[Hotel / Temporary Lodging — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[INV-ACC-001 — NYV]
+	[PAY-ACC-001 — NYV]
+	Unit uninhabitable due to severe environmental/utility loss
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Itemized hotel folio required; nightly rates must reflect standard commercial norms; [RECOV-ATY]
+	EXP-ACC-002
+	[NYV — YYYY-MM-DD]
+	[Extended Lodging / Parking — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[INV-ACC-002 — NYV]
+	[PAY-ACC-002 — NYV]
+	Displacement caused by ongoing repairs or unabated defect
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Cross-referenced to AMIT timeline; [RECOV-ATY]
+	SUBTOTAL
+	—
+	Category 04 Subtotals
+	—
+	$0.00
+	—
+	—
+	Verified: $0.00 | Estimated: $0.00
+	—
+	Outstanding Requests: $0.00
+	—
+	3.5 Category 05: Professional Inspections (EXP-INSP-###)
+Evidentiary & Legal Notice: Covers fees paid to independent licensed contractors (HVAC, plumbing, electrical) or certified environmental specialists (AIHA industrial hygienists). Evaluated as consequential damages or litigation preparation expenses; recoverability depends upon lease terms and court discretion.
+
+
+Expense ID
+	Date
+	Description
+	Related Deficiency ID
+	Amount
+	Receipt or Invoice
+	Payment Confirmation
+	Explanation of Connection to Deficiency
+	Causation Verification Status
+	Reimbursement Status
+	Additional Notes
+	EXP-INSP-001
+	[NYV — YYYY-MM-DD]
+	[Trade Inspection Report — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[INV-INSP-001 — NYV]
+	[PAY-INSP-001 — NYV]
+	Professional assessment to establish defect severity and cause
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Licensed Ohio contractor or certified hygienist report attached; [RECOV-ATY]
+	EXP-INSP-002
+	[NYV — YYYY-MM-DD]
+	[Environmental Sampling Fee — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[INV-INSP-002 — NYV]
+	[PAY-INSP-002 — NYV]
+	Laboratory testing fees for suspected contamination
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Chain-of-custody laboratory report cross-referenced; [RECOV-ATY]
+	SUBTOTAL
+	—
+	Category 05 Subtotals
+	—
+	$0.00
+	—
+	—
+	Verified: $0.00 | Estimated: $0.00
+	—
+	Outstanding Requests: $0.00
+	—
+	3.6 Category 06: Equipment Purchases (EXP-EQP-###)
+Evidentiary & Legal Notice: Purchases of physical devices (e.g., dehumidifiers, air purifiers, hygrometers, space heaters) deployed to mitigate habitability risks. Courts typically deduct the residual/salvage value of equipment retained by the tenant upon lease termination.
+
+
+Expense ID
+	Date
+	Description
+	Related Deficiency ID
+	Amount
+	Receipt or Invoice
+	Payment Confirmation
+	Explanation of Connection to Deficiency
+	Causation Verification Status
+	Reimbursement Status
+	Additional Notes
+	EXP-EQP-001
+	[NYV — YYYY-MM-DD]
+	[Monitoring / Mitigation Device — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[RCT-EQP-001 — NYV]
+	[PAY-EQP-001 — NYV]
+	Equipment procured to mitigate moisture or monitor parameters
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Device serial number, calibration specs, and salvage value recorded; [RECOV-ATY]
+	EXP-EQP-002
+	[NYV — YYYY-MM-DD]
+	[Supplementary Climate Unit — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[RCT-EQP-002 — NYV]
+	[PAY-EQP-002 — NYV]
+	Procured to maintain minimum habitable temperatures
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Notice provided to landlord prior to operation; [RECOV-ATY]
+	SUBTOTAL
+	—
+	Category 06 Subtotals
+	—
+	$0.00
+	—
+	—
+	Verified: $0.00 | Estimated: $0.00
+	—
+	Outstanding Requests: $0.00
+	—
+	3.7 Category 07: Increased Utility Expenses (EXP-UTL-###)
+Evidentiary & Legal Notice: Incremental electric or gas charges caused by continuous operation of tenant mitigation equipment or malfunctioning landlord-maintained building systems. Requires comparative utility billing records demonstrating historical baseline vs. active deficiency billing periods.
+
+
+Expense ID
+	Date
+	Description
+	Related Deficiency ID
+	Amount
+	Receipt or Invoice
+	Payment Confirmation
+	Explanation of Connection to Deficiency
+	Causation Verification Status
+	Reimbursement Status
+	Additional Notes
+	EXP-UTL-001
+	[NYV — YYYY-MM-DD]
+	[Excess Electric Utility Cost — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[INV-UTL-001 — NYV]
+	[PAY-UTL-001 — NYV]
+	Continuous draw from auxiliary dehumidification or failing mechanicals
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Mathematical baseline delta calculated against preceding billing cycles; [RECOV-ATY]
+	EXP-UTL-002
+	[NYV — YYYY-MM-DD]
+	[Excess Gas / Fuel Charge — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[INV-UTL-002 — NYV]
+	[PAY-UTL-002 — NYV]
+	Excessive heating requirements caused by building envelope breaches
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Historical heating degree day comparisons attached; [RECOV-ATY]
+	SUBTOTAL
+	—
+	Category 07 Subtotals
+	—
+	$0.00
+	—
+	—
+	Verified: $0.00 | Estimated: $0.00
+	—
+	Outstanding Requests: $0.00
+	—
+	3.8 Category 08: Transportation Expenses (EXP-TRN-###)
+Evidentiary & Legal Notice: Mileage and transit fares incurred solely due to maintenance failures (e.g., off-site laundry travel during plumbing outages, transit to temporary lodging, or document deliveries to municipal housing agencies). Mileage must adhere to standard IRS business rates.
+
+
+Expense ID
+	Date
+	Description
+	Related Deficiency ID
+	Amount
+	Receipt or Invoice
+	Payment Confirmation
+	Explanation of Connection to Deficiency
+	Causation Verification Status
+	Reimbursement Status
+	Additional Notes
+	EXP-TRN-001
+	[NYV — YYYY-MM-DD]
+	[Mileage / Transit Log — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[RCT-TRN-001 — NYV]
+	[PAY-TRN-001 — NYV]
+	Travel forced by inoperable in-unit facilities or displacement
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Mileage log with odometer start/stop, dates, and destinations maintained; [RECOV-ATY]
+	EXP-TRN-002
+	[NYV — YYYY-MM-DD]
+	[Transit to Municipal Agencies — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[RCT-TRN-002 — NYV]
+	[PAY-TRN-002 — NYV]
+	Transit to Franklin County Municipal Court or code offices
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Transit receipts or parking tickets attached; [RECOV-ATY]
+	SUBTOTAL
+	—
+	Category 08 Subtotals
+	—
+	$0.00
+	—
+	—
+	Verified: $0.00 | Estimated: $0.00
+	—
+	Outstanding Requests: $0.00
+	—
+	3.9 Category 09: Lost Income (EXP-INC-###)
+Evidentiary & Legal Notice: Uncompensated hours missed from employment strictly to provide mandatory unit access for emergency repairs, housing code inspections, or legal escrow proceedings. Subject to an elevated legal burden of proof under Ohio law; requires formal employer wage verification and pay stubs.
+
+
+Expense ID
+	Date
+	Description
+	Related Deficiency ID
+	Amount
+	Receipt or Invoice
+	Payment Confirmation
+	Explanation of Connection to Deficiency
+	Causation Verification Status
+	Reimbursement Status
+	Additional Notes
+	EXP-INC-001
+	[NYV — YYYY-MM-DD]
+	[Documented Lost Wages — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[INV-INC-001 — NYV]
+	[PAY-INC-001 — NYV]
+	Mandatory presence required for scheduled municipal or repair access
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Employer hourly rate verification, shift schedule, and pay stub required; [RECOV-ATY]
+	EXP-INC-002
+	[NYV — YYYY-MM-DD]
+	[Uncompensated Access Time — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[INV-INC-002 — NYV]
+	[PAY-INC-002 — NYV]
+	Unscheduled emergency maintenance attendance during work hours
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Requires written entry notification from management; [RECOV-ATY]
+	SUBTOTAL
+	—
+	Category 09 Subtotals
+	—
+	$0.00
+	—
+	—
+	Verified: $0.00 | Estimated: $0.00
+	—
+	Outstanding Requests: $0.00
+	—
+	3.10 Category 10: Other Documented Expenses (EXP-OTH-###)
+Evidentiary & Legal Notice: Administrative, communications, and legal preservation costs directly arising from maintenance enforcement, including certified mailings under O.R.C. § 5321.07 (FWN-OH-COL-001), document printing/binding, and statutory escrow application fees.
+
+
+Expense ID
+	Date
+	Description
+	Related Deficiency ID
+	Amount
+	Receipt or Invoice
+	Payment Confirmation
+	Explanation of Connection to Deficiency
+	Causation Verification Status
+	Reimbursement Status
+	Additional Notes
+	EXP-OTH-001
+	[NYV — YYYY-MM-DD]
+	[USPS Certified Mail / Return Receipt — VER-EXP / EST-EXP]
+	[FWN-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[RCT-OTH-001 — NYV]
+	[PAY-OTH-001 — NYV]
+	Statutory notice service fees pursuant to O.R.C. § 5321.07
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	USPS tracking number, green card return receipt, and postal slip attached; [RECOV-ATY]
+	EXP-OTH-002
+	[NYV — YYYY-MM-DD]
+	[Portfolio Printing / Court Copies — VER-EXP / EST-EXP]
+	[MDR-OH-COL-001 ID — NYV]
+	$0.00 [NYV]
+	[RCT-OTH-002 — NYV]
+	[PAY-OTH-002 — NYV]
+	Archival evidence reproduction for municipal code or escrow filing
+	☐ Direct [CAUS-DOC]☐ Circumstantial [CAUS-CIRC]☐ Unverified [CAUS-UNVER]
+	☐ Requested [REIMB-REQ]☐ Approved [REIMB-APP]☐ Denied [REIMB-DEN]☐ Not Requested [REIMB-NOT-REQ]
+	Itemized copy/binding receipt retained; [RECOV-ATY]
+	SUBTOTAL
+	—
+	Category 10 Subtotals
+	—
+	$0.00
+	—
+	—
+	Verified: $0.00 | Estimated: $0.00
+	—
+	Outstanding Requests: $0.00
+	—
+	4.0 OUTSTANDING REIMBURSEMENT REQUESTS REGISTER
+Request ID
+	Date Submitted
+	Communication / Notice Reference
+	Included Expense IDs
+	Total Amount Requested
+	Management Response & Date
+	Current Disposition
+	RRB-001
+	[NYV — YYYY-MM-DD]
+	[MCR-OH-COL-001 Ref / FWN-OH-COL-001]
+	[EXP-### — NYV]
+	$0.00 [NYV]
+	[NYV — Pending Review]
+	☐ Pending Response☐ Partially Approved☐ Denied☐ Escalated to Attorney/Court
+	RRB-002
+	[NYV — YYYY-MM-DD]
+	[MCR-OH-COL-001 Ref / FWN-OH-COL-001]
+	[EXP-### — NYV]
+	$0.00 [NYV]
+	[NYV — Pending Review]
+	☐ Pending Response☐ Partially Approved☐ Denied☐ Escalated to Attorney/Court
+	RRB-003
+	[NYV — YYYY-MM-DD]
+	[MCR-OH-COL-001 Ref / FWN-OH-COL-001]
+	[EXP-### — NYV]
+	$0.00 [NYV]
+	[NYV — Pending Review]
+	☐ Pending Response☐ Partially Approved☐ Denied☐ Escalated to Attorney/Court
+	RRB-004
+	[NYV — YYYY-MM-DD]
+	[MCR-OH-COL-001 Ref / FWN-OH-COL-001]
+	[EXP-### — NYV]
+	$0.00 [NYV]
+	[NYV — Pending Review]
+	☐ Pending Response☐ Partially Approved☐ Denied☐ Escalated to Attorney/Court
+	5.0 CUSTODIAN ATTESTATION & NON-RECOVERABILITY INTEGRITY SIGN-OFF
+I, Jaime A. Hernandez, hereby solemnly attest under penalties of perjury and evidentiary spoliation standards:
+
+
+1. All entries, expense amounts, receipts, and descriptions recorded in this Financial Damages and Expenses Register (FDER-OH-COL-001) represent true, accurate, and genuine disbursements or good-faith market estimates. No fraudulent, inflated, or fabricated expense items have been included.
+2. I explicitly acknowledge and affirm that the inclusion of any financial outlay or estimate within this register DOES NOT constitute a determination, legal presumption, or guarantee of legal recoverability from the landlord, management entity, or property owner.
+3. I recognize that legal recoverability under Ohio Revised Code Chapter 5321 (specifically O.R.C. §§ 5321.04, 5321.07, and 5321.12), municipal ordinances of the City of Columbus, and applicable common law regarding duty to mitigate and contractual damages must be evaluated independently by a licensed Ohio attorney or adjudicated by a court of competent jurisdiction.
+4. This baseline register (Rev. 0.1) has been initialized cleanly with zero unsubstantiated claims, pending receipt and formal linking of documentary proofs.
+Tenant / Custodian Execution
+Tenant / Custodian Name: Jaime A. Hernandez
+Signature: Person
+Date Signed: Date
+Document Revision Attested: Rev. 0.1 (Baseline Register — Zero Fabricated Expenses)
+Consulting Ohio Legal Counsel Review (Optional / Held for Counsel)
+Attorney Name / Bar Number: Person
+Law Firm / Legal Organization: [NYV]
+Signature: Person
+Date Reviewed: Date
+Recoverability Assessment Notes: Legal recoverability and causation sufficiency under O.R.C. Chapter 5321 subject to review upon submission of complete documentary evidence package.

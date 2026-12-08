@@ -1,0 +1,422 @@
+﻿DOCUMENT CONTROL REGISTER — APARTMENT MAINTENANCE AND LEGAL EVIDENCE PORTFOLIO
+Master Portfolio Index, Revision Lifecycle Governance, and Cross-Reference Control Ledger
+
+
+Document ID: DCR-OH-COL-001
+Revision Number: Rev. 0.1
+Review Status: Draft (Active Portfolio Governance Baseline)
+Parent Portfolio Reference: Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001)
+Creation Date: December 7, 2026
+Last Modified Date: December 7, 2026
+Prepared By: Jaime A. Hernandez (Portfolio Custodian & Lead Researcher)
+Jurisdiction: City of Columbus, Franklin County, State of Ohio, United States
+Property Address / Unit: Place
+
+
+MANDATORY DOCUMENT CONTROL & EVIDENTIARY PROVENANCE NOTICE: This Document Control Register (DCR-OH-COL-001) is the authoritative configuration-management index for the Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001). Every controlled deliverable, register, assessment, notice, and form within the portfolio is assigned a unique Document ID ([CODE]-OH-COL-001), standardized revision classification (Draft, Under review, Updated, Final, Submitted, Archived), explicit confidentiality tier, and bidirectional cross-reference links. Zero unverified submissions, fabricated filing dates, or unauthorized alterations are permitted.
+1.0 DOCUMENT CONTROL GOVERNANCE & REVISION CLASSIFICATIONS
+1.1 Standardized Unique Identifier Naming Convention
+* Identifier Syntax: Every portfolio deliverable is assigned a unique code matching [DOC-CODE]-OH-COL-[SEQ] (e.g., AMLEP-OH-COL-001, DCR-OH-COL-001, HCCRA-OH-COL-001).
+* Canonical Filename Standard: Associated native Google Docs and locked PDF distribution files must strictly reflect the syntax [DOC-ID]_Rev[X.Y]_[Short_Title].gdoc and [DOC-ID]_Rev[X.Y]_[Short_Title].pdf.
+* Cross-Reference Integrity Rule: All inter-document citations across registers, notices, witness forms, and evidence logs must reference the exact unique Document ID to maintain an auditable chain of custody.
+1.2 Mandatory Revision Classifications
+Every document in the portfolio must occupy one of the following six lifecycle states:
+
+
+* Draft (Rev. 0.x): Initial baseline structure or work-in-progress deliverable undergoing data entry, field verification, or structural formatting prior to audit.
+* Under review (Rev. 0.x-UR): Completed baseline or populated deliverable undergoing technical, evidentiary, or licensed Ohio legal counsel review before external approval.
+* Updated (Rev. X.Y-UPD): Revised version incorporating subsequent field observations, supplemental photographic/instrumented evidence, management communications, or statutory code updates.
+* Final (Rev. 1.0+): Quality-checked, verified, and locked authoritative edition approved by the Portfolio Custodian for external reliance, printing, or formal service.
+* Submitted (Rev. 1.0+-SUB): Finalized document formally served on an external recipient (e.g., apartment management via USPS Certified Mail/resident portal, City of Columbus Department of Building and Zoning Services Code Enforcement, Columbus Division of Fire, Columbus Public Health, or Franklin County Municipal Court), with dispatch logged in MCR-OH-COL-001 and MER-OH-COL-001.
+* Archived (Rev. X.Y-ARC): Superseded revision or closed-matter record moved to read-only historical retention (/04_ARCHIVED_REVISIONS/) to preserve a full audit trail without overwriting prior baselines.
+1.3 Confidentiality Classification Tiers
+* [CONF-PUB] Public / Shareable Record: Fully disclosable to municipal code inspectors, property management, or court filings with minimal redaction.
+* [CONF-REST] Restricted — Personal Identifying Information: Contains tenant contact information, private apartment numbers, or direct communication metadata. Requires redacting before third-party distribution.
+* [CONF-PRIV] Strictly Confidential — Financial / Health / Attorney-Client Privileged: Contains bank statements, rent payment proofs, environmental health observations, or preliminary legal assessment notes. Restricted strictly to the Portfolio Custodian and legal counsel.
+2.0 MASTER DOCUMENT INDEX
+Doc ID
+	Document Title
+	Category
+	Filename
+	Rev
+	Created
+	Modified
+	Prepared By
+	Status
+	Comp %
+	Related Docs
+	Storage Location
+	Conf
+	Submission History
+	Notes
+	AMLEP-OH-COL-001
+	Apartment Maintenance and Legal Evidence Portfolio (Master Overview)
+	01 — Governance
+	AMLEP-OH-COL-001_Rev0.1_Portfolio_Overview.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	40%
+	DCR-OH-COL-001, MDR-OH-COL-001, MER-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 00_GOVERNANCE/
+	[CONF-REST]
+	Not Yet Submitted
+	Master portfolio binder & governance charter.
+	DCR-OH-COL-001
+	Document Control Register
+	01 — Governance
+	DCR-OH-COL-001_Rev0.1_Document_Control_Register.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	85%
+	AMLEP-OH-COL-001, MER-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 00_GOVERNANCE/
+	[CONF-REST]
+	Not Yet Submitted
+	Master configuration index & revision log (this document).
+	APCA-OH-COL-001
+	Tenant Apartment Property Condition Assessment
+	02 — Assessments
+	APCA-OH-COL-001_Rev0.1_Property_Condition_Assessment.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	35%
+	MDR-OH-COL-001, PER-OH-COL-001, AECD-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 01_ASSESSMENTS/
+	[CONF-PUB]
+	Not Yet Submitted
+	Room-by-room baseline physical inspection checklist.
+	MDR-OH-COL-001
+	Master Deficiency Register
+	03 — Registers
+	MDR-OH-COL-001_Rev0.1_Master_Deficiency_Register.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	35%
+	APCA-OH-COL-001, PER-OH-COL-001, HCCRA-OH-COL-001, FWN-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 02_REGISTERS/
+	[CONF-PUB]
+	Not Yet Submitted
+	Central defect ledger linking unique IDs across all exhibits.
+	PER-OH-COL-001
+	Photographic Evidence Report
+	04 — Visual
+	PER-OH-COL-001_Rev0.1_Photographic_Evidence_Report.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	30%
+	MDR-OH-COL-001, MER-OH-COL-001, AECD-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 03_VISUAL_EVIDENCE/
+	[CONF-PUB]
+	Not Yet Submitted
+	Structured visual plates linked to native EXIF image files.
+	AECD-OH-COL-001
+	Architectural Existing Conditions Documentation Package
+	04 — Visual
+	AECD-OH-COL-001_Rev0.1_Architectural_Existing_Conditions.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	35%
+	APCA-OH-COL-001, PER-OH-COL-001, MDR-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 03_VISUAL_EVIDENCE/
+	[CONF-PUB]
+	Not Yet Submitted
+	Measured floor plans, spatial mapping, and defect callouts.
+	MCR-OH-COL-001
+	Management Communication Register
+	03 — Registers
+	MCR-OH-COL-001_Rev0.1_Management_Communication_Register.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	35%
+	AMIT-OH-COL-001, MRA-OH-COL-001, FWN-OH-COL-001, MER-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 02_REGISTERS/
+	[CONF-REST]
+	Not Yet Submitted
+	Chronological communications log of tickets, emails, calls.
+	AMIT-OH-COL-001
+	Apartment Maintenance Incident Timeline
+	03 — Registers
+	AMIT-OH-COL-001_Rev0.1_Maintenance_Incident_Timeline.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	35%
+	MDR-OH-COL-001, MCR-OH-COL-001, QOLIR-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 02_REGISTERS/
+	[CONF-PUB]
+	Not Yet Submitted
+	Master timeline tracking incident progression and lag time.
+	MRA-OH-COL-001
+	Management Response Assessment Report
+	02 — Assessments
+	MRA-OH-COL-001_Rev0.1_Management_Response_Assessment.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	35%
+	MCR-OH-COL-001, AMIT-OH-COL-001, LCAT-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 01_ASSESSMENTS/
+	[CONF-REST]
+	Not Yet Submitted
+	Objective evaluation of landlord response timeliness and quality.
+	NVOR-OH-COL-001
+	Technical Noise and Vibration Observation Report
+	02 — Assessments
+	NVOR-OH-COL-001_Rev0.1_Noise_Vibration_Report.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	35%
+	MDR-OH-COL-001, QOLIR-OH-COL-001, MER-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 01_ASSESSMENTS/
+	[CONF-PUB]
+	Not Yet Submitted
+	Decibel/frequency monitoring log and acoustic impact ledger.
+	RHSOR-OH-COL-001
+	Residential Health and Safety Observation Report
+	02 — Assessments
+	RHSOR-OH-COL-001_Rev0.1_Health_Safety_Observation_Report.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	35%
+	MDR-OH-COL-001, HCCRA-OH-COL-001, QOLIR-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 01_ASSESSMENTS/
+	[CONF-PRIV]
+	Not Yet Submitted
+	Non-diagnostic environmental hazard and sanitation log.
+	LCAT-OH-COL-001
+	Lease Compliance Assessment Template
+	05 — Legal
+	LCAT-OH-COL-001_Rev0.1_Lease_Compliance_Assessment.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	40%
+	HCCRA-OH-COL-001, MRA-OH-COL-001, MER-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 04_LEGAL_COMPLIANCE/
+	[CONF-PRIV]
+	Not Yet Submitted
+	Clause-by-clause lease covenant mapping pending counsel review.
+	HCCRA-OH-COL-001
+	Housing Code Compliance Research and Assessment
+	05 — Legal
+	HCCRA-OH-COL-001_Rev0.1_Housing_Code_Compliance_Assessment.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Under review
+	70%
+	MDR-OH-COL-001, RHSOR-OH-COL-001, FWN-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 04_LEGAL_COMPLIANCE/
+	[CONF-PUB]
+	Not Yet Submitted
+	Verified O.R.C. Ch. 5321, CCC Title 45, OFC, and OBC matrix.
+	FWN-OH-COL-001
+	Formal Written Notice of Unresolved Maintenance Deficiencies
+	06 — Notices
+	FWN-OH-COL-001_Rev0.1_Formal_Written_Notice.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	50%
+	MDR-OH-COL-001, MCR-OH-COL-001, HCCRA-OH-COL-001, MER-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 05_NOTICES_STATEMENTS/
+	[CONF-REST]
+	Not Yet Submitted
+	Statutory notice template under O.R.C. §§ 5321.04 and 5321.07.
+	FDER-OH-COL-001
+	Financial Damages and Expenses Register
+	07 — Financial
+	FDER-OH-COL-001_Rev0.1_Financial_Damages_Register.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	45%
+	MDR-OH-COL-001, MER-OH-COL-001, QOLIR-OH-COL-001, FWN-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 06_FINANCIAL_QOL/
+	[CONF-PRIV]
+	Not Yet Submitted
+	10-category financial loss and expense ledger initialized at $0.00.
+	QOLIR-OH-COL-001
+	Quality of Living Impact Report
+	07 — Financial
+	QOLIR-OH-COL-001_Rev0.1_Quality_of_Living_Impact_Report.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	45%
+	MDR-OH-COL-001, AMIT-OH-COL-001, NVOR-OH-COL-001, FDER-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 06_FINANCIAL_QOL/
+	[CONF-PRIV]
+	Not Yet Submitted
+	11 impact domains documenting routine residential disruption.
+	VWSF-OH-COL-001
+	Voluntary Witness Statement Form
+	06 — Notices
+	VWSF-OH-COL-001_Rev0.1_Voluntary_Witness_Statement_Form.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Final
+	100%
+	MDR-OH-COL-001, MER-OH-COL-001, AMIT-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 05_NOTICES_STATEMENTS/
+	[CONF-REST]
+	Ready for Distribution
+	Neutral unscripted witness declaration form (WST-###).
+	MER-OH-COL-001
+	Master Evidence Register
+	03 — Registers
+	MER-OH-COL-001_Rev0.1_Master_Evidence_Register.gdoc
+	Rev. 0.1
+	2026-12-07
+	2026-12-07
+	Jaime A. Hernandez
+	Draft
+	50%
+	DCR-OH-COL-001, PER-OH-COL-001, FDER-OH-COL-001, VWSF-OH-COL-001
+	Google Drive / AMLEP-OH-COL-001 / 02_REGISTERS/
+	[CONF-PRIV]
+	Not Yet Submitted
+	Evidence repository index tracking native custody and SHA-256 hashes.
+	3.0 PORTFOLIO REVISION HISTORY & LIFECYCLE AUDIT TABLE
+Log ID
+	Document ID
+	Rev
+	Classification
+	Effective Date
+	Author / Approver
+	Summary of Changes & Verification Notes
+	Supersedes / Archive Location
+	REV-001
+	ALL PORTFOLIO ARTIFACTS
+	Rev. 0.1
+	Draft
+	2026-12-07
+	Jaime A. Hernandez
+	Initial portfolio baseline initialization and template construction across all 18 controlled artifacts.
+	Initial Baseline / None
+	REV-002
+	HCCRA-OH-COL-001
+	Rev. 0.1-UR
+	Under review
+	2026-12-07
+	Jaime A. Hernandez
+	Statutory baseline verified against Ohio Revised Code Ch. 5321, Columbus City Codes Title 45, and 2024 Ohio Fire Code; queued for counsel review.
+	Supersedes initial draft notes
+	REV-003
+	VWSF-OH-COL-001
+	Rev. 1.0
+	Final
+	2026-12-07
+	Jaime A. Hernandez
+	Completed and locked unscripted witness intake form; ready for immediate deployment and third-party witness statements.
+	Supersedes internal template drafts
+	REV-004
+	DCR-OH-COL-001
+	Rev. 0.1
+	Draft
+	2026-12-07
+	Jaime A. Hernandez
+	Master Document Control Register populated with 18 controlled records, 6 lifecycle states, and 15-column control ledger.
+	Active Portfolio Master Baseline
+	REV-005
+	File
+	File
+	Updated
+	Date
+	Jaime A. Hernandez
+	[Planned Lifecycle Entry: Incorporation of room inspection data, repair ticket history, or sound/vibration measurement entries].
+	Will archive superseded revision to /04_ARCHIVED_REVISIONS/
+	REV-006
+	File
+	File
+	Submitted
+	Date
+	Jaime A. Hernandez
+	[Planned Lifecycle Entry: External service via USPS Certified Mail to management or submission to Columbus BZS Code Enforcement].
+	Logged simultaneously in MCR-OH-COL-001 & MER-OH-COL-001
+	4.0 CROSS-REFERENCE DEPENDENCY MAP & SUBMISSION TRACKING PROTOCOL
+4.1 Functional Inter-Document Workflow Mapping
+Workflow Track
+	Trigger & Initial Data Entry
+	Central Aggregation Hub
+	Technical & Visual Substantiation
+	External Action Deliverable
+	Workflow Track A: Physical Deficiency & Visual Documentation
+	Field inspections (APCA-OH-COL-001), Acoustic tests (NVOR-OH-COL-001), Safety logs (RHSOR-OH-COL-001)
+	MDR-OH-COL-001 (Master Deficiency Register)
+	Photographic Plates (PER-OH-COL-001), Floor Plans (AECD-OH-COL-001), Evidence Hashes (MER-OH-COL-001)
+	BZS Code Enforcement Packet; Municipal Court Evidentiary Exhibits
+	Workflow Track B: Statutory Breach & Formal Notice Protocol
+	Maintenance portal tickets & emails (MCR-OH-COL-001), Incident chronology (AMIT-OH-COL-001)
+	MRA-OH-COL-001 (Management Response Assessment)
+	Statutory Code Matrix (HCCRA-OH-COL-001), Lease Covenant Audit (LCAT-OH-COL-001)
+	FWN-OH-COL-001 (Formal Notice under O.R.C. § 5321.07 via Certified Mail)
+	Workflow Track C: Damages, Impact & Third-Party Corroboration
+	Out-of-pocket receipts (FDER-OH-COL-001), Daily impact logs (QOLIR-OH-COL-001)
+	DCR-OH-COL-001 / AMLEP-OH-COL-001
+	Witness Declarations (VWSF-OH-COL-001), Chain of Custody (MER-OH-COL-001)
+	Rent Escrow Application (Franklin County Municipal Court); Legal Pleadings
+	4.2 Mandatory Submission Gatekeeping Verification Rule
+Before any controlled document transitions from Final (Rev. 1.0+) to Submitted (Rev. 1.0+-SUB), the Portfolio Custodian must strictly verify:
+
+
+1. Placeholder Resolution: All temporary brackets and [NYV] designations within the document body have been replaced with verified field evidence or statutory citations.
+2. Cross-Reference Accuracy: All cited Document IDs, deficiency numbers (DEF-###), communication tickets (COMM-###), and evidence hashes match DCR-OH-COL-001 and MER-OH-COL-001.
+3. Privacy Sanitization: Restricted ([CONF-REST]) and Privileged ([CONF-PRIV]) fields are appropriately redacted prior to external service or public filing.
+4. Permanent Derivative Snapshot: A time-stamped, non-editable PDF derivative is exported to /02_DERIVATIVES_WORKING/, and dispatch proofs (Certified Mail tracking, postal receipts, portal confirmation numbers) are simultaneously recorded in MCR-OH-COL-001 and cataloged in MER-OH-COL-001.
+5.0 PORTFOLIO CUSTODIAN SIGN-OFF
+I hereby attest that this Document Control Register (DCR-OH-COL-001, Rev. 0.1) accurately reflects the active configuration management baseline, unique naming standards, and cross-reference dependencies for the Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001). No unverified claims, fabricated transmission dates, or unlinked exhibits are recognized within this portfolio.
+
+
+Portfolio Custodian & Lead Researcher: Jaime A. Hernandez
+
+
+Document Identifier: DCR-OH-COL-001
+
+
+Revision Number: Rev. 0.1
+
+
+Date Signed: December 7, 2026

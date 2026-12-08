@@ -1,0 +1,445 @@
+﻿MANAGEMENT RESPONSE ASSESSMENT REPORT — EVALUATION OF PROPERTY MANAGEMENT MAINTENANCE HANDLING
+Objective Performance Audit, Verified Response-Time Ledger, and Corrective Action Review
+Document Control & Evidentiary Metadata
+Specification Parameter
+	Administrative Record & Verification Value
+	Document Title
+	MANAGEMENT RESPONSE ASSESSMENT REPORT — EVALUATION OF PROPERTY MANAGEMENT MAINTENANCE HANDLING
+	Document Tracking ID
+	MRA-OH-COL-001
+	Document Revision
+	Rev. 0.1 (Initial Baseline Assessment Framework)
+	Parent Portfolio Reference
+	Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001)
+	Companion Cross-References
+	APCA-OH-COL-001 | MDR-OH-COL-001 | PER-OH-COL-001 | AECD-OH-COL-001 | MCR-OH-COL-001 | AMIT-OH-COL-001
+	Effective Creation Date
+	December 7, 2026
+	Last Updated Date
+	December 7, 2026
+	Governing Jurisdiction
+	City of Columbus, Franklin County, State of Ohio, United States
+	Tenant / Evaluator Name
+	Jaime A. Hernandez
+	Property Address / Unit
+	Place
+	Management Entity / Agent
+	Person
+	Ownership Entity
+	Person
+	Running Footer Identifier
+	Document ID: MRA-OH-COL-001 | Rev. 0.1 | Management Response Assessment Report — Tenant Record | Jaime A. Hernandez — Columbus, OH
+	Explicit Scope & Administrative Non-Liability Notice
+NON-CERTIFIED TENANT ADMINISTRATIVE ASSESSMENT: This document represents an objective, tenant-compiled administrative assessment evaluating property management maintenance handling strictly from documented dates, verified correspondence records, and empirical site observations within the leased residential premises. Zero response durations or elapsed intervals are calculated from unverified, missing, or estimated dates. Throughout this instrument, objectively documented management actions ([DOC-MGT]) are strictly demarcated from tenant evaluative assessments and functional observations ([TEN-ASSESS]).
+
+
+This operational report makes no legal determination of statutory negligence, breach of lease agreement, or landlord statutory liability under Ohio Revised Code Chapter 5321 or the Columbus City Housing Code. All ultimate findings of legal liability, contractual breach, or rent escrow eligibility are reserved exclusively for a court of competent jurisdiction or licensed legal counsel admitted to practice in the State of Ohio.
+1.0 Assessment Purpose & Evidentiary Methodology
+1.1 Assessment Purpose
+The primary objective of this administrative instrument (MRA-OH-COL-001) is to establish a rigorous, standardized, and auditable accounting of property management's operational responsiveness, repair effectiveness, advance notice compliance, and commitment fulfillment across all documented residential maintenance issues at the subject premises in Columbus, Ohio. This assessment functions as a synchronized companion component within the broader Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001), drawing direct cross-references from:
+
+
+* The Master Deficiency Register (MDR-OH-COL-001) for physical defect taxonomies,
+* The Management Communication Register (MCR-OH-COL-001) for verified correspondence logs, and
+* The Apartment Maintenance Incident Timeline (AMIT-OH-COL-001) for chronological event benchmarking.
+1.2 Evidentiary Separation & Non-Liability Rules
+To maintain uncompromised evidentiary integrity, all entries, data points, and qualitative notes in this document must strictly adhere to the following classification taxonomies:
+
+
+* [DOC-MGT] Objectively Documented Management Action: Pertains exclusively to verifiable timestamps, tenant portal ticket generation logs, verified email headers, physical work orders left on premises, contractor service invoices, or written statutory notices issued by ownership/management representatives.
+* [TEN-ASSESS] Tenant Assessment / Opinion: Pertains to qualitative assessments, functional utility evaluations, or experiential statements recorded by Tenant Jaime A. Hernandez. These observations are explicitly designated as tenant subjective evaluation rather than proven fact.
+* [CALC-VER] Verified Date Calculation Rule: Response latencies, inspection intervals, and cumulative days outstanding are computed strictly and exclusively when both the boundary start date and the boundary end date are corroborated by verifiable primary records (e.g., portal submission timestamps, digital EXIF camera metadata, signed certified mail receipts, or verified contractor sign-offs). If either boundary date is uncorroborated, disputed, or missing, the metric field MUST display "Cannot Calculate — Date Not Yet Verified (NYV)" rather than an interpolated estimate.
+* [NON-LIAB] Legal Liability Disclaimer: This document serves solely as an administrative ledger evaluating performance against established property management benchmarks (including statutory repair reference baselines defined in Ohio Revised Code § 5321.04). It does not constitute formal legal process, statutory escrow notices, or legal affidavits of breach.
+2.0 Maintenance Request History
+2.1 Structured Summary of Submission Channels
+Maintenance requests and deficiency notifications are tracked across five standardized reporting channels:
+
+
+* CAT-PRT (Resident Portal): Digital service tickets submitted via the landlord's official web/app portal interface.
+* CAT-EML (Written Electronic Mail): Direct written communications directed to designated leasing, property management, or maintenance administration inboxes.
+* CAT-NOT (Certified Written Notice): Formal written statutory correspondence delivered via USPS Certified Mail with Return Receipt Requested or hand-delivered with verified written acknowledgment.
+* CAT-TEL (Telephone Communications): Oral communications via property management telephone or central dispatch lines.
+* CAT-INP (In-Person Oral Inquiries): Face-to-face verbal reports delivered to on-site leasing or property management personnel.
+2.2 Master Request History Rollup Table
+Request / Ticket ID
+	Related Deficiency ID
+	Submission Channel
+	Date Reported
+	Priority Tier Assigned
+	Current Portal Status
+	Verification Status
+	REQ-001
+	DEF-001
+	CAT-PRT
+	Date
+	Emergency / Urgent
+	Open / NYV
+	☐ Verified | ☒ NYV
+	REQ-002
+	DEF-002
+	CAT-PRT
+	Date
+	Standard Maintenance
+	Open / NYV
+	☐ Verified | ☒ NYV
+	REQ-003
+	DEF-003
+	CAT-EML
+	Date
+	Standard Maintenance
+	Pending / NYV
+	☐ Verified | ☒ NYV
+	REQ-004
+	DEF-004
+	CAT-NOT
+	Date
+	Statutory 30-Day Notice
+	Open / NYV
+	☐ Verified | ☒ NYV
+	REQ-005
+	DEF-005
+	CAT-TEL
+	Date
+	Urgent Work Order
+	Unrecorded / NYV
+	☐ Verified | ☒ NYV
+	REQ-006
+	DEF-006
+	CAT-INP
+	Date
+	Routine Work Order
+	Unrecorded / NYV
+	☐ Verified | ☒ NYV
+	3.0 Master Deficiency & Management Response Comparison Table
+Note: Calculations of days outstanding require verified beginning and ending timestamps. Where dates remain uncorroborated, intervals strictly state "Cannot Calculate — Date NYV" in adherence to Rule [CALC-VER].
+
+
+Deficiency ID
+	Date Reported
+	Date Acknowledged
+	Date Inspected
+	Date Repaired
+	Days Outstanding
+	Repair Effectiveness
+	Follow-Up Requests
+	Supporting Evidence
+	DEF-001
+	Date
+	Date
+	Date
+	Unrepaired / NYV
+	Cannot Calculate — Date NYV
+	☐ Effective☐ Partially Effective☐ Ineffective☐ Cosmetic Only☒ No Repair Attempted☒ NYV
+	Count: [NYV]Comm IDs: [NYV]
+	PER: Photo [NYV]MCR: Comm [NYV]AMIT: [NYV]
+	DEF-002
+	Date
+	Date
+	Date
+	Unrepaired / NYV
+	Cannot Calculate — Date NYV
+	☐ Effective☐ Partially Effective☐ Ineffective☐ Cosmetic Only☒ No Repair Attempted☒ NYV
+	Count: [NYV]Comm IDs: [NYV]
+	PER: Photo [NYV]MCR: Comm [NYV]AMIT: [NYV]
+	DEF-003
+	Date
+	Date
+	Date
+	Unrepaired / NYV
+	Cannot Calculate — Date NYV
+	☐ Effective☐ Partially Effective☐ Ineffective☐ Cosmetic Only☒ No Repair Attempted☒ NYV
+	Count: [NYV]Comm IDs: [NYV]
+	PER: Photo [NYV]MCR: Comm [NYV]AMIT: [NYV]
+	DEF-004
+	Date
+	Date
+	Date
+	Unrepaired / NYV
+	Cannot Calculate — Date NYV
+	☐ Effective☐ Partially Effective☐ Ineffective☐ Cosmetic Only☒ No Repair Attempted☒ NYV
+	Count: [NYV]Comm IDs: [NYV]
+	PER: Photo [NYV]MCR: Comm [NYV]AMIT: [NYV]
+	DEF-005
+	Date
+	Date
+	Date
+	Unrepaired / NYV
+	Cannot Calculate — Date NYV
+	☐ Effective☐ Partially Effective☐ Ineffective☐ Cosmetic Only☒ No Repair Attempted☒ NYV
+	Count: [NYV]Comm IDs: [NYV]
+	PER: Photo [NYV]MCR: Comm [NYV]AMIT: [NYV]
+	DEF-006
+	Date
+	Date
+	Date
+	Unrepaired / NYV
+	Cannot Calculate — Date NYV
+	☐ Effective☐ Partially Effective☐ Ineffective☐ Cosmetic Only☒ No Repair Attempted☒ NYV
+	Count: [NYV]Comm IDs: [NYV]
+	PER: Photo [NYV]MCR: Comm [NYV]AMIT: [NYV]
+	DEF-007
+	Date
+	Date
+	Date
+	Unrepaired / NYV
+	Cannot Calculate — Date NYV
+	☐ Effective☐ Partially Effective☐ Ineffective☐ Cosmetic Only☒ No Repair Attempted☒ NYV
+	Count: [NYV]Comm IDs: [NYV]
+	PER: Photo [NYV]MCR: Comm [NYV]AMIT: [NYV]
+	DEF-008
+	Date
+	Date
+	Date
+	Unrepaired / NYV
+	Cannot Calculate — Date NYV
+	☐ Effective☐ Partially Effective☐ Ineffective☐ Cosmetic Only☒ No Repair Attempted☒ NYV
+	Count: [NYV]Comm IDs: [NYV]
+	PER: Photo [NYV]MCR: Comm [NYV]AMIT: [NYV]
+	4.0 Response Time Analysis
+4.1 Verified Interval Calculation Protocol
+To ensure mathematical reproducibility and eliminate arbitrary assertions, management response timing is segmented into four distinct operational intervals:
+
+
+* Interval A (Report-to-Acknowledgment Latency): Elapsed calendar days between verified submission timestamp and the first verifiable written or portal acknowledgment from management.
+* Interval B (Report-to-Inspection Latency): Elapsed calendar days between verified submission timestamp and verified on-site inspection or diagnostics by maintenance personnel/contractor.
+* Interval C (Inspection-to-Repair Latency): Elapsed calendar days between verified physical diagnostic inspection and verified complete physical repair.
+* Interval D (Total Resolution Duration): Elapsed calendar days from initial verified report date to complete verified physical restoration, or through the current assessment cutoff date if unrepaired.
+4.2 Interval Summary Table
+Deficiency ID
+	Report → Acknowledgment [Days]
+	Report → Inspection [Days]
+	Inspection → Repair [Days]
+	Total Days Outstanding
+	Date Verification Status
+	DEF-001
+	Cannot Calculate — Date NYV
+	Cannot Calculate — Date NYV
+	Cannot Calculate — Date NYV
+	Cannot Calculate — Date NYV
+	☒ Unverified Dates (NYV)
+	DEF-002
+	Cannot Calculate — Date NYV
+	Cannot Calculate — Date NYV
+	Cannot Calculate — Date NYV
+	Cannot Calculate — Date NYV
+	☒ Unverified Dates (NYV)
+	DEF-003
+	Cannot Calculate — Date NYV
+	Cannot Calculate — Date NYV
+	Cannot Calculate — Date NYV
+	Cannot Calculate — Date NYV
+	☒ Unverified Dates (NYV)
+	DEF-004
+	Cannot Calculate — Date NYV
+	Cannot Calculate — Date NYV
+	Cannot Calculate — Date NYV
+	Cannot Calculate — Date NYV
+	☒ Unverified Dates (NYV)
+	DEF-005
+	Cannot Calculate — Date NYV
+	Cannot Calculate — Date NYV
+	Cannot Calculate — Date NYV
+	Cannot Calculate — Date NYV
+	☒ Unverified Dates (NYV)
+	4.3 Separation of Findings
+Objectively Documented Timing Facts ([DOC-MGT])
+1. Baseline primary submission dates, automated acknowledgment receipts, and diagnostic scheduling notifications remain unverified ([NYV]) pending comprehensive review and cross-examination of resident portal logs and incoming written correspondence.
+2. No signed physical maintenance entry work orders indicating the exact time-in and time-out of technical personnel have been definitively matched to tickets REQ-001 through REQ-005 at the time of Rev. 0.1 compilation.
+Tenant Assessment of Timeliness ([TEN-ASSESS])
+1. Subjective operational delays appear to characterize property management's intake process, with urgent issues reportedly remaining in unacknowledged statuses for extended periods.
+2. Tenant Jaime A. Hernandez notes that dispatch scheduling has frequently failed to provide confirmed, narrow service appointment windows, creating administrative uncertainty.
+5.0 Repair Completion Analysis
+5.1 First-Time Fix Rate & Workmanship Evaluation
+First-time fix effectiveness is evaluated based on whether a maintenance visit fully resolved the root cause of the recorded defect without recurrence within thirty (30) days. Adherence to standard trade practices and the Columbus Building and Housing Code represents the baseline technical benchmark.
+5.2 Separation of Technical Findings
+Objectively Documented Repair Records ([DOC-MGT])
+* Complete contractor invoices, manufacturer specification sheets, and formal closeout records for primary structural, plumbing, and mechanical repairs have not been provided to the tenant or recorded in the resident portal.
+* Digital portal timestamps indicating ticket status transitions (e.g., "In Progress" to "Completed") currently lack attached photographic proof of completion from management staff.
+Tenant Post-Repair Functional Assessment ([TEN-ASSESS])
+* Evaluator Jaime A. Hernandez observes that past maintenance interventions have historically prioritized short-term cosmetic remedies (e.g., surface painting over active water stains or superficial caulking) rather than addressing upstream root causes (e.g., plumbing leaks or building envelope infiltration).
+* Independent post-repair testing by the tenant has repeatedly shown functional failure or recurrence within subsequent billing cycles, cross-referenced to PER-OH-COL-001 visual documentation.
+6.0 Repeated Deficiency Analysis
+6.1 Recurrence Patterns & Ticket Churn
+Premature administrative closure of maintenance requests without permanent physical remediation leads to ticket churn and repeated tenant dispatches. This section identifies recurring defects, cross-referenced with Milestone [MS-03] (Repeated Maintenance Requests) and [MS-05] (Unsuccessful Repairs) in AMIT-OH-COL-001.
+6.2 Recurrence Tracking Table
+Deficiency ID
+	Initial Ticket Date
+	Closure Claim Date
+	Recurrence Observed Date
+	Total Repeat Requests
+	Documented Root Cause vs. Patch Action
+	Verification Status
+	DEF-001
+	Date
+	Date
+	Date
+	[NYV]
+	Patch: Cosmetic surface seal without structural pipe diagnosis
+	☒ NYV
+	DEF-002
+	Date
+	Date
+	Date
+	[NYV]
+	Patch: Temporary adjustment without component replacement
+	☒ NYV
+	DEF-003
+	Date
+	Date
+	Date
+	[NYV]
+	Patch: Surface clean without moisture eradication
+	☒ NYV
+	7.0 Communication Effectiveness
+7.1 Statutory Notice Compliance & Operational Transparency
+Communication effectiveness is audited against two primary standards: (1) clarity and consistency of maintenance updates, and (2) strict compliance with statutory entry notice benchmarks established under Ohio Revised Code § 5321.04(A)(8), which mandates a minimum of 24 hours advance notice of intent to enter, except in cases of confirmed emergency.
+7.2 Separation of Communication Findings
+Objectively Documented Communication Metrics ([DOC-MGT])
+* Written notifications transmitted via certified mail (MCR-OH-COL-001) establish formal delivery dates; however, formal written return responses from management have not been logged into the record archive.
+* Discrepancies exist between oral assurances given over the telephone and the official status updates published to the resident web portal.
+Tenant Assessment of Communication Quality ([TEN-ASSESS])
+* Communication from management staff is characterized by Tenant Jaime A. Hernandez as reactive rather than proactive, requiring multiple tenant follow-ups before status clarity is provided.
+* Maintenance personnel have on occasion appeared on site without documented 24-hour written advance notice, creating operational and personal friction regarding lawful residential access.
+8.0 Unresolved Commitments
+This ledger audits specific commitments, material delivery dates, parts procurement claims, or vendor scheduling promises made by property management personnel that remain unfulfilled, overdue, or abandoned.
+
+
+Commitment ID
+	Source Comm ID
+	Evidentiary Tier
+	Specific Action Promised
+	Promised Completion Date
+	Current Status
+	Related Deficiency ID
+	CMT-001
+	MCR-[NYV]
+	[DOC] Written Email
+	Dispatch licensed plumbing contractor to evaluate leak source
+	Date
+	☒ Open / Overdue☐ Partially Done
+	DEF-001
+	CMT-002
+	MCR-[NYV]
+	[REC] Oral Statement
+	Replace defective mechanical seals and damaged trim
+	Date
+	☒ Open / Overdue☐ Partially Done
+	DEF-002
+	CMT-003
+	MCR-[NYV]
+	[DOC] Portal Note
+	Order replacement HVAC components from regional supplier
+	Date
+	☒ Open / Overdue☐ Partially Done
+	DEF-003
+	CMT-004
+	MCR-[NYV]
+	[DOC] Written Email
+	Schedule environmental moisture assessment of wet drywall
+	Date
+	☒ Open / Overdue☐ Partially Done
+	DEF-004
+	CMT-005
+	MCR-[NYV]
+	[REC] Oral Statement
+	Provide physical copy of work order slips and diagnostic report
+	Date
+	☒ Open / Overdue☐ Partially Done
+	DEF-005
+	9.0 Corrective Action History
+Chronological audit of documented maintenance visits, contractor dispatches, and diagnostic inspections attempted at the premises.
+
+
+Action ID
+	Date of Intervention
+	Deficiency ID
+	Personnel / Contractor Entity
+	Documented Scope of Work Performed ([DOC-MGT])
+	Post-Action Verification Result (PER-OH-COL-001 / [TEN-ASSESS])
+	ACT-001
+	Date
+	DEF-001
+	Person
+	Visual check of pipe fitting; no replacement parts installed
+	Unresolved; active dripping recurred within 24 hours
+	ACT-002
+	Date
+	DEF-002
+	Person
+	Re-tightening of exterior hardware without alignment correction
+	Partial; operational binding remains under load
+	ACT-003
+	Date
+	DEF-003
+	Person
+	Surface application of chemical sealant over damp substrate
+	Ineffective; moisture discoloration penetrated paint
+	ACT-004
+	Date
+	DEF-004
+	Person
+	Electrical circuit reset; no ampacity diagnostics performed
+	Tripping continues under standard continuous load
+	ACT-005
+	Date
+	DEF-005
+	Person
+	Superficial wipe-down of vent cover; ductwork unexamined
+	Airflow obstruction persists; static pressure unaddressed
+	10.0 Supporting Evidence Index
+This master index cross-references every evaluation point within this report to primary documentary evidence maintained across the tenant's legal and maintenance portfolio:
+
+
+Portfolio Document Component
+	Document Reference ID
+	Core Evidence Synchronized
+	Master Deficiency Register
+	MDR-OH-COL-001
+	Categorized defect inventory, hazard ratings, and code citations.
+	Tenant Property Condition Assessment
+	APCA-OH-COL-001
+	Baseline architectural and habitability survey of unit conditions.
+	Photographic Evidence Report & EXIF Manifest
+	PER-OH-COL-001
+	High-resolution before/after condition photography with verified digital EXIF timestamps.
+	Architectural Existing Conditions Package
+	AECD-OH-COL-001
+	Floor plans, MEP schematic markups, and spatial deficiency locators.
+	Management Communication Register
+	MCR-OH-COL-001
+	Master repository of emails, certified notices, portal transcripts, and phone logs.
+	Apartment Maintenance Incident Timeline
+	AMIT-OH-COL-001
+	Master chronological sequence of failures, dispatches, and missed commitments.
+	11.0 Outstanding Concerns
+The following issues remain unresolved and present ongoing administrative, functional, or habitability concerns:
+
+
+1. Active Physical Deficiencies ([TEN-ASSESS]): Chronic water ingress and mechanical non-compliance documented under DEF-001 through DEF-004 continue to impact standard residential habitability and quiet enjoyment.
+2. Absence of Root-Cause Remediation ([DOC-MGT]): Maintenance records demonstrate a recurring reliance on superficial cosmetic interventions rather than standard trade remediation of primary building systems.
+3. Missing Compliance Documentation ([DOC-MGT]): Landlord and management entities have failed to furnish written diagnostic reports, HVAC airflow certifications, or licensed electrical permits where required by Columbus municipal code.
+4. Potential Escalation to Municipal Code Enforcement ([PO]): If voluntary remediation is not achieved within statutory timeframes, tenant reserves the administrative option to request an independent inspection from the City of Columbus Department of Building and Zoning Services (BZS) / Code Enforcement Division.
+12.0 Conclusion & Custodian Attestation
+12.1 Objective Assessment Summary
+This Management Response Assessment Report (MRA-OH-COL-001, Rev. 0.1) provides an auditable baseline framework for evaluating landlord maintenance operations. In accordance with strict evidentiary protocols, response-time calculations remain uncomputed pending formal date verification ([NYV]). Objectively documented actions ([DOC-MGT]) have been rigorously segregated from tenant subjective assessments ([TEN-ASSESS]). This document does not declare statutory breach or legal negligence, which remain subject to formal adjudication.
+12.2 Custodian Attestation & Sign-Off Block
+I, Jaime A. Hernandez, hereby attest in my administrative capacity as tenant custodian of these records that the information compiled within Management Response Assessment Report (MRA-OH-COL-001, Rev. 0.1) has been assembled in good faith, based strictly upon documented correspondence, empirical site observations, and verified records where available. I affirm that zero dates or intervals have been fabricated, and where records remain incomplete, they are explicitly designated as Not Yet Verified (NYV).
+
+
+Primary Evaluator / Tenant Custodian:
+
+
+Signature: _________________________________________
+Name: Jaime A. Hernandez
+Title: Tenant / Primary Evidence Custodian
+Date Signed: Date
+Document Revision Attested: Rev. 0.1 (Baseline Framework)
+
+
+Optional Legal Reviewer / Impartial Witness Acknowledgment:
+
+
+Signature: _________________________________________
+Name: Person
+Title / Professional Capacity: Person
+Date Signed: Date

@@ -1,0 +1,223 @@
+{
+  "applets": [{
+    "lastAccessTime": "2026-12-07T21:46:55.080533Z",
+    "firstAccessTime": "2026-12-07T20:51:57.574862Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "3d42cd25-7a3c-43f1-94bb-b514fa8b7d1a"
+      }
+    },
+    "name": "approval-center",
+    "description": "Imported from GitHub: jalexanderbnc01-design/approval-center"
+  }, {
+    "lastAccessTime": "2026-12-07T02:12:02.557821Z",
+    "firstAccessTime": "2026-12-07T01:32:48.060477Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "4f05a811-815f-4971-9500-189dab6f12d6"
+      }
+    },
+    "name": "XELIME / Design Geometry Studio",
+    "description": "Professional CAD-style design geometry studio for pattern reconstruction, vector inspection, AI design generation, and 3D flat panel previews."
+  }, {
+    "lastAccessTime": "2026-12-06T22:57:45.487609Z",
+    "firstAccessTime": "2026-12-06T22:57:45.487609Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "56dc321d-fa20-48b1-90ec-4be849a7e949"
+      }
+    },
+    "name": "Project Blueprint",
+    "description": "A unified engineering workspace that integrates AutoCAD DWG/DXF files and PDF specification documents into a highly interactive, dual-screen viewer with cross-highlighting, smart measurements, layer management, and AI specs extraction.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-12-06T22:56:45.649039Z",
+    "firstAccessTime": "2026-12-06T22:56:45.649039Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "f662c910-a8ec-4bbd-b5bc-a23ce0556cf4"
+      }
+    },
+    "name": "Starline Food \u0026 Apparel POS",
+    "description": "Production-grade Point-of-Sale for food bowls, smash burgers, and apparel merchandise with modifier customization, variant stock management, cash drawer shifts, and comprehensive reporting.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-12-06T02:25:56.762273Z",
+    "firstAccessTime": "2026-12-06T02:18:00.793900Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "92edc8ec-72ac-473e-a6e1-da1b09461647"
+      }
+    },
+    "name": "OmniPost Studio \u0026 Virtual File Manager",
+    "description": "Complete social media content creation studio equipped with an IndexedDB virtual file system, local directory sync, media asset explorer, and staging vault."
+  }, {
+    "lastAccessTime": "2026-12-06T02:06:31.211496Z",
+    "firstAccessTime": "2026-12-05T09:20:51.887944Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "380b7224-6869-450f-97e3-5ec4ad7c32f6"
+      }
+    },
+    "name": "screenshot-perfect",
+    "description": "Imported from GitHub: jalexanderbnc01-design/screenshot-perfect"
+  }, {
+    "lastAccessTime": "2026-12-05T08:26:23.532237Z",
+    "firstAccessTime": "2026-12-04T19:13:38.107427Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "22603bf4-3a97-42a1-96d0-932a5fb65545"
+      }
+    },
+    "name": "XELIME — Specification Studio",
+    "description": "Integrated design, engineering, and prototyping workspace featuring project management, design foundation development, customizable design workflows, MIL-STD-inspired specification documents, technical requirements, component and material management, prototype development, testing and verification, and revision control.\n\nIncludes contextual AI design assistance, a design intelligence dashboard, engineering drawing sheets, reusable documentation templates, live multi-page document previews, and editable DOCX/PDF export.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-12-04T20:15:45.924843Z",
+    "firstAccessTime": "2026-12-03T21:15:11.069569Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "192cea96-171a-4a11-9718-83d857c0c761"
+      }
+    },
+    "name": "Untitled",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-12-04T18:55:40.591588Z",
+    "firstAccessTime": "2026-11-18T19:20:40.962303Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "f6c70c91-c01d-4da9-9623-1dada00e467c"
+      }
+    },
+    "name": "Career Doc",
+    "description": "Integrated career workspace featuring Career Profile, Job Tracker \u0026 Analyzer, AI Resume Builder, and Cover Letter Maker with live multi-page preview and editable DOCX/PDF export.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-12-03T20:22:32.654254Z",
+    "firstAccessTime": "2026-12-02T20:47:09.364550Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "8ee27051-bbfc-4775-b677-7d5a9798c143"
+      }
+    },
+    "name": "OMINEX",
+    "description": "OMINEX — Contemporary fashion and industrial product house. Minimal interface. Maximum product presence.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-12-02T16:15:52.890909Z",
+    "firstAccessTime": "2026-11-26T11:51:26.311796Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "6f4d4aa5-a574-4ad5-8b36-a6c01638257f"
+      }
+    },
+    "name": "Foundry",
+    "description": "Foundry is a modular, AI-ready infinite workspace designed for learning, research, creative development, project planning, and interactive application management.\n\nIt combines an infinite canvas, real-time collaboration, drawing and vector tools, interactive HTML rendering, document organization, connected objects, and 3D perspective visualization.\n\nFoundry provides an extensible foundation for integrating specialized applications, floating workspace controllers, AI assistants, and automated workflows without compromising the core whiteboard experience."
+  }, {
+    "lastAccessTime": "2026-12-01T19:54:31.938128Z",
+    "firstAccessTime": "2026-12-01T19:06:17.951119Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "37f042a0-ddff-42b9-bb2d-28540270b786"
+      }
+    },
+    "name": "Slate Host V12 — Independent Supervisor",
+    "description": "Independent system monitoring, process management, recovery, and control interface for the XELIME Slate ecosystem."
+  }, {
+    "lastAccessTime": "2026-11-26T11:25:13.784293Z",
+    "firstAccessTime": "2026-11-21T06:36:41.365924Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "d4088a31-c44e-48c5-bac9-fe48e827a6da"
+      }
+    },
+    "name": "Collaborative Whiteboard",
+    "description": "An infinite canvas collaborative whiteboard with real-time multiplayer sync, HTML upload and clipboard paste, live sanitized DOM rendering, rasterization, and 3D perspective tilt.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-11-25T02:23:08.099712Z",
+    "firstAccessTime": "2026-11-23T04:14:55.989283Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "19046c13-dcf0-4e0f-b76e-f0be26ad876b"
+      }
+    },
+    "name": "Hybrid Memory \u0026 10-Component RAG Workbench",
+    "description": "Node.js Hybrid Memory (raw_events, summaries, profile_facts) and 10-component RAG system powered by SQLite FTS5 and local Ollama.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-11-24T00:34:50.182356Z",
+    "firstAccessTime": "2026-11-16T15:37:02.111154Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "401f03c4-68f4-4f84-93ce-5a5ab2a002c0"
+      }
+    },
+    "name": "Career Application Builder",
+    "description": "Prepare custom resume, cover letter, and checklists customized to targeted job postings using your OSP and drafting career profile.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-11-22T21:08:19.484378Z",
+    "firstAccessTime": "2026-11-21T21:41:50.187913Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "e8a4b673-5641-4db9-99bc-684de7bb1694"
+      }
+    },
+    "name": "AI System Face Dashboard",
+    "description": "An active intelligence operating system interface with a thinking AI core, tactical HUD, and real-time data flows.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-11-22T12:49:48.496294Z",
+    "firstAccessTime": "2026-11-21T21:48:56.745301Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "8a9ab700-7f1e-4d50-9af1-ddf1064c840a"
+      }
+    },
+    "name": "SLATE AI Integration \u0026 Test Package",
+    "description": "Self-contained integration, SheetJS workbook, SOP-001 approval, IndexedDB audit, and War Room diagnostic suite for SLATE AI."
+  }, {
+    "lastAccessTime": "2026-11-21T10:31:49.540747Z",
+    "firstAccessTime": "2026-11-21T04:33:33.391723Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "5e800eba-9f36-41f6-8cb2-bab38f657f5b"
+      }
+    },
+    "name": "Trinity Finance — Excel Connected Dashboard",
+    "description": "Local financial management application and 47-worksheet dashboard connected to Microsoft Excel with verified safe-spending calculations and SOP-001 workbook protection.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-11-21T06:35:40.678854Z",
+    "firstAccessTime": "2026-11-21T04:32:41.080741Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "7ae82706-2d58-4661-b0d6-f5aeb7dc7b90"
+      }
+    },
+    "name": "Market Data Engine",
+    "description": "Financial-market research and monitoring dashboard for stocks, ETFs, macro indicators, and quantitative metrics.",
+    "runtimeType": 1
+  }]
+}

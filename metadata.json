@@ -1,0 +1,6 @@
+{
+  "name": "LEXSTRATUM — Legal Case Management & Evidence Intelligence Workspace",
+  "description": "Evidence-first legal case management, compliance analysis, timeline reconstruction, and attorney-consultation preparation workspace for the Slate OS ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

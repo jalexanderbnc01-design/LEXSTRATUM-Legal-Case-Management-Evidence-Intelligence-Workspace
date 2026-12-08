@@ -1,0 +1,344 @@
+﻿PHOTOGRAPHIC EVIDENCE REPORT — APARTMENT MAINTENANCE & PROPERTY CONDITION RECORD
+Chain-of-Custody Visual Exhibit Log (Before-Repair & After-Repair Documentation)
+Document Control Attribute
+	Value / Specification
+	Document Identification
+	PER-OH-COL-001
+	Revision Number & Status
+	Rev. 0.1 (Initial Baseline Template)
+	Parent Portfolio Reference
+	Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001)
+	Companion Cross-References
+	APCA-OH-COL-001 (Condition Assessment) | MDR-OH-COL-001 (Master Deficiency Register)
+	Creation Date
+	December 7, 2026
+	Last Updated Date
+	December 7, 2026
+	Jurisdiction
+	City of Columbus, Franklin County, State of Ohio, United States
+	Tenant / Custodian Name
+	Jaime A. Hernandez
+	Property Address
+	Place
+	Apartment Unit Number
+	Not Yet Verified — Enter Unit #
+	Property Management / Landlord
+	Not Yet Verified — Enter Management Company / Owner Name
+	Legal Status Notice
+	Non-Certified Visual Record Prepared by Residential Tenant for Documentation and Verification
+	SECTION 1.0 — EVIDENTIARY GOVERNANCE, METADATA PRESERVATION, AND INTERPRETATION BOUNDARIES
+1.1 Mandatory Original File & Metadata Preservation Protocol (SOP-PHOTO-001)
+* Retain Master Originals Unaltered: The custodian shall never crop, rotate, apply visual filters, compress, downsample, or overwrite any original digital image file captured by the recording device (including .JPG, .HEIC, .PNG, or .DNG). The file produced by the image sensor constitutes the master digital negative.
+* Preserve Embedded EXIF/XMP Metadata: Master files must retain all camera hardware headers, capture timestamps (EST/EDT), exposure values, GPS coordinates (where enabled), focal length, and device serial parameters. Master original files must never be transmitted via consumer messaging applications, SMS, or social platforms that strip or alter Exchangeable Image File Format (EXIF) structures.
+* Read-Only Archival Storage & Cryptographic Hashing: Digital master files must be moved directly from physical recording hardware into an isolated, write-protected local archive directory (/AMLEP-OH-COL-001/03_EVIDENCE_MASTERS/) and mirrored to secure cloud storage. For each master file, an industry-standard SHA-256 cryptographic hash should be calculated and entered into the evidentiary record.
+* Strict Separation of Original vs. Annotated Copies: Visual markup (such as directional arrows, reference measurement overlays, boundary boxes, or contrast enhancements) must only be performed on explicit secondary working copies. Annotated files must carry the explicit naming convention [Original_Filename]_ANNOTATED.[ext] and be labeled prominently as ANNOTATED COPY — DERIVED FROM ORIGINAL [Filename].
+1.2 Visual Interpretation Boundary & Non-Inference Rule
+* Surface Scope Limitation: Photographic evidence logs strictly document visible surface conditions present at the physical camera lens position at the specific date and time indicated in the EXIF capture record.
+* Non-Inference Rule: The custodian, tenant, and non-certified reviewer shall not infer concealed framing decay, structural failure, subfloor saturation, in-wall plumbing failures, concealed electrical circuit compliance, or specific microbial/toxic mold taxonomy solely from visual photographic frames.
+* Evidence Classification Nomenclature:
+   * Verified Fact [VF]: Observable, objective parameters verifiable directly from file EXIF data, calibrated reference scales placed inside the frame, visible unit hardware serial plates, or clear physical markings.
+   * Personal Observation [PO]: First-hand sensory notes of physical surface appearances (e.g., damp appearance, paint blistering, visible sagging, alignment offsets, peeling surfaces).
+   * Unverified Assumption / Pending Evaluation [UA / NYV]: Suspected concealed moisture paths, structural integrity deductions, or latent mechanical causes requiring certified, licensed specialist diagnostic evaluation.
+SECTION 2.0 — MASTER PHOTOGRAPHIC EVIDENCE INDEX
+Photo ID
+	Stage
+	Def. ID
+	Request ID
+	Capture Date & Time
+	Location (Zone / Assembly)
+	Master Filename & Hash Reference
+	Annotated Copy Status
+	Custody & Metadata Integrity
+	PHOTO-PRE-001
+	Before
+	DEF-___
+	COMM-___
+	Date : EST
+	Not Yet Verified
+	Not Yet Verified — SHA-256: NYV
+	[ ] None[ ] Attached
+	[ ] Master Stored[ ] EXIF Intact
+	PHOTO-PRE-002
+	Before
+	DEF-___
+	COMM-___
+	Date : EST
+	Not Yet Verified
+	Not Yet Verified — SHA-256: NYV
+	[ ] None[ ] Attached
+	[ ] Master Stored[ ] EXIF Intact
+	PHOTO-PRE-003
+	Before
+	DEF-___
+	COMM-___
+	Date : EST
+	Not Yet Verified
+	Not Yet Verified — SHA-256: NYV
+	[ ] None[ ] Attached
+	[ ] Master Stored[ ] EXIF Intact
+	PHOTO-PRE-004
+	Before
+	DEF-___
+	COMM-___
+	Date : EST
+	Not Yet Verified
+	Not Yet Verified — SHA-256: NYV
+	[ ] None[ ] Attached
+	[ ] Master Stored[ ] EXIF Intact
+	PHOTO-POST-001
+	After
+	DEF-___
+	COMM-___
+	Date : EST
+	Not Yet Verified
+	Not Yet Verified — SHA-256: NYV
+	[ ] None[ ] Attached
+	[ ] Master Stored[ ] EXIF Intact
+	PHOTO-POST-002
+	After
+	DEF-___
+	COMM-___
+	Date : EST
+	Not Yet Verified
+	Not Yet Verified — SHA-256: NYV
+	[ ] None[ ] Attached
+	[ ] Master Stored[ ] EXIF Intact
+	PHOTO-POST-003
+	After
+	DEF-___
+	COMM-___
+	Date : EST
+	Not Yet Verified
+	Not Yet Verified — SHA-256: NYV
+	[ ] None[ ] Attached
+	[ ] Master Stored[ ] EXIF Intact
+	PHOTO-POST-004
+	After
+	DEF-___
+	COMM-___
+	Date : EST
+	Not Yet Verified
+	Not Yet Verified — SHA-256: NYV
+	[ ] None[ ] Attached
+	[ ] Master Stored[ ] EXIF Intact
+	SECTION 3.0 — PART I: BEFORE-REPAIR PHOTOGRAPHIC EVIDENCE PAGES
+Part I provides baseline, pre-intervention documentation of visible property conditions, physical defects, and deferred maintenance items prior to landlord, property manager, or third-party contractor remediation.
+Exhibit Page 3.1: Photographic Evidence Record — PHOTO-PRE-001
+Metadata Field
+	Evidentiary Record Specification
+	1. Photograph Identification
+	PHOTO-PRE-001   |   Stage: [X] Before-Repair    [ ] After-Repair
+	2. Related Deficiency ID
+	DEF-___ (Cross-Reference Master Deficiency Register MDR-OH-COL-001)
+	3. Date & Time Captured
+	Date at : EST/EDT [VF — EXIF Header]
+	4. Physical Location & Orientation
+	Not Yet Verified — [Room / Elevation / Facing Direction / Camera Height]
+	5. Photographer & Capacity
+	Jaime A. Hernandez (Tenant Custodian — Non-Certified Visual Record)
+	6. Original Master Filename
+	Not Yet Verified — e.g., IMG_0001.HEIC / DSC_0001.JPG
+	7. Storage Location & SHA-256 Hash
+	/AMLEP-OH-COL-001/03_EVIDENCE_MASTERS/ | SHA-256: Pending Verification
+	
+
+8. ORIGINAL UNALTERED MASTER PHOTOGRAPH CONTAINER
+	ORIGINAL UNALTERED PHOTOGRAPH — PHOTO-PRE-001Mandatory Evidentiary Standard: Do not crop, compress, filter, or color-grade. Preserves intact EXIF/XMP device metadata.[ INSERT UNALTERED MASTER DIGITAL IMAGE FILE HERE ]
+	
+
+9. ANNOTATED WORKING COPY CONTAINER (DERIVED COPY)
+	ANNOTATED WORKING COPY — DERIVED FROM MASTER PHOTO-PRE-001Visual Callouts, Scale Overlays, Arrow Markers, and Defect Enclosures Only. (Mark "N/A" if no annotated copy prepared).[ INSERT ANNOTATED WORKING COPY IMAGE / MARKUP OVERLAY HERE — OR RECORD "NONE / UNANNOTATED" ]
+	
+
+Secondary Technical Analysis Field
+	Field Observations & Evidentiary Classification
+	10. Description of Visible Conditions
+	[PO / VF] Not Yet Verified — Record observed surface defects, stains, disconnections, peeling, or misalignments strictly as visible. Do not infer hidden causes.
+	11. Area or Component Affected
+	Not Yet Verified — Specify building component, architectural element, or appliance assembly.
+	12. Measurement Reference
+	Not Yet Verified — Calibrated imperial/metric rule visible in frame, laser gauge measurement, or "None in Frame / NYV".
+	13. Related Maintenance Request
+	COMM-___ | Work Order / Portal Ref #: Not Yet Verified | Submitted: Date
+	14. Additional Observations
+	Not Yet Verified — Natural/artificial lighting, lens distance, ambient conditions; flag [UA / NYV] issues for specialist.
+	Exhibit Page 3.2: Photographic Evidence Record — PHOTO-PRE-002
+Metadata Field
+	Evidentiary Record Specification
+	1. Photograph Identification
+	PHOTO-PRE-002   |   Stage: [X] Before-Repair    [ ] After-Repair
+	2. Related Deficiency ID
+	DEF-___ (Cross-Reference Master Deficiency Register MDR-OH-COL-001)
+	3. Date & Time Captured
+	Date at : EST/EDT [VF — EXIF Header]
+	4. Physical Location & Orientation
+	Not Yet Verified — [Room / Elevation / Facing Direction / Camera Height]
+	5. Photographer & Capacity
+	Jaime A. Hernandez (Tenant Custodian — Non-Certified Visual Record)
+	6. Original Master Filename
+	Not Yet Verified — e.g., IMG_0002.HEIC / DSC_0002.JPG
+	7. Storage Location & SHA-256 Hash
+	/AMLEP-OH-COL-001/03_EVIDENCE_MASTERS/ | SHA-256: Pending Verification
+	
+
+8. ORIGINAL UNALTERED MASTER PHOTOGRAPH CONTAINER
+	ORIGINAL UNALTERED PHOTOGRAPH — PHOTO-PRE-002Mandatory Evidentiary Standard: Do not crop, compress, filter, or color-grade. Preserves intact EXIF/XMP device metadata.[ INSERT UNALTERED MASTER DIGITAL IMAGE FILE HERE ]
+	
+
+9. ANNOTATED WORKING COPY CONTAINER (DERIVED COPY)
+	ANNOTATED WORKING COPY — DERIVED FROM MASTER PHOTO-PRE-002Visual Callouts, Scale Overlays, Arrow Markers, and Defect Enclosures Only. (Mark "N/A" if no annotated copy prepared).[ INSERT ANNOTATED WORKING COPY IMAGE / MARKUP OVERLAY HERE — OR RECORD "NONE / UNANNOTATED" ]
+	
+
+Secondary Technical Analysis Field
+	Field Observations & Evidentiary Classification
+	10. Description of Visible Conditions
+	[PO / VF] Not Yet Verified — Record observed surface defects, stains, disconnections, peeling, or misalignments strictly as visible. Do not infer hidden causes.
+	11. Area or Component Affected
+	Not Yet Verified — Specify building component, architectural element, or appliance assembly.
+	12. Measurement Reference
+	Not Yet Verified — Calibrated imperial/metric rule visible in frame, laser gauge measurement, or "None in Frame / NYV".
+	13. Related Maintenance Request
+	COMM-___ | Work Order / Portal Ref #: Not Yet Verified | Submitted: Date
+	14. Additional Observations
+	Not Yet Verified — Natural/artificial lighting, lens distance, ambient conditions; flag [UA / NYV] issues for specialist.
+	Exhibit Page 3.3: Photographic Evidence Record — PHOTO-PRE-003
+Metadata Field
+	Evidentiary Record Specification
+	1. Photograph Identification
+	PHOTO-PRE-003   |   Stage: [X] Before-Repair    [ ] After-Repair
+	2. Related Deficiency ID
+	DEF-___ (Cross-Reference Master Deficiency Register MDR-OH-COL-001)
+	3. Date & Time Captured
+	Date at : EST/EDT [VF — EXIF Header]
+	4. Physical Location & Orientation
+	Not Yet Verified — [Room / Elevation / Facing Direction / Camera Height]
+	5. Photographer & Capacity
+	Jaime A. Hernandez (Tenant Custodian — Non-Certified Visual Record)
+	6. Original Master Filename
+	Not Yet Verified — e.g., IMG_0003.HEIC / DSC_0003.JPG
+	7. Storage Location & SHA-256 Hash
+	/AMLEP-OH-COL-001/03_EVIDENCE_MASTERS/ | SHA-256: Pending Verification
+	
+
+8. ORIGINAL UNALTERED MASTER PHOTOGRAPH CONTAINER
+	ORIGINAL UNALTERED PHOTOGRAPH — PHOTO-PRE-003Mandatory Evidentiary Standard: Do not crop, compress, filter, or color-grade. Preserves intact EXIF/XMP device metadata.[ INSERT UNALTERED MASTER DIGITAL IMAGE FILE HERE ]
+	
+
+9. ANNOTATED WORKING COPY CONTAINER (DERIVED COPY)
+	ANNOTATED WORKING COPY — DERIVED FROM MASTER PHOTO-PRE-003Visual Callouts, Scale Overlays, Arrow Markers, and Defect Enclosures Only. (Mark "N/A" if no annotated copy prepared).[ INSERT ANNOTATED WORKING COPY IMAGE / MARKUP OVERLAY HERE — OR RECORD "NONE / UNANNOTATED" ]
+	
+
+Secondary Technical Analysis Field
+	Field Observations & Evidentiary Classification
+	10. Description of Visible Conditions
+	[PO / VF] Not Yet Verified — Record observed surface defects, stains, disconnections, peeling, or misalignments strictly as visible. Do not infer hidden causes.
+	11. Area or Component Affected
+	Not Yet Verified — Specify building component, architectural element, or appliance assembly.
+	12. Measurement Reference
+	Not Yet Verified — Calibrated imperial/metric rule visible in frame, laser gauge measurement, or "None in Frame / NYV".
+	13. Related Maintenance Request
+	COMM-___ | Work Order / Portal Ref #: Not Yet Verified | Submitted: Date
+	14. Additional Observations
+	Not Yet Verified — Natural/artificial lighting, lens distance, ambient conditions; flag [UA / NYV] issues for specialist.
+	SECTION 4.0 — PART II: AFTER-REPAIR PHOTOGRAPHIC EVIDENCE PAGES
+Part II provides post-remediation documentation following maintenance entry, contractor work, or landlord repairs. These sheets directly pair with corresponding Before-Repair records to assess visible workmanship and determine if surface deficiencies persist.
+Exhibit Page 4.1: Photographic Evidence Record — PHOTO-POST-001
+Metadata Field
+	Evidentiary Record Specification
+	1. Photograph Identification
+	PHOTO-POST-001   |   Stage: [ ] Before-Repair    [X] After-Repair   |   Paired Before ID: PHOTO-PRE-___
+	2. Related Deficiency ID
+	DEF-___ (Cross-Reference Master Deficiency Register MDR-OH-COL-001)
+	3. Date & Time Captured
+	Date at : EST/EDT [VF — EXIF Header]
+	4. Physical Location & Orientation
+	Not Yet Verified — Match camera perspective, elevation, and distance of paired Before exhibit
+	5. Photographer & Capacity
+	Jaime A. Hernandez (Tenant Custodian — Non-Certified Visual Record)
+	6. Original Master Filename
+	Not Yet Verified — e.g., IMG_1001.HEIC / DSC_1001.JPG
+	7. Storage Location & SHA-256 Hash
+	/AMLEP-OH-COL-001/03_EVIDENCE_MASTERS/ | SHA-256: Pending Verification
+	
+
+8. ORIGINAL UNALTERED AFTER-REPAIR MASTER PHOTOGRAPH CONTAINER
+	ORIGINAL UNALTERED AFTER-REPAIR PHOTOGRAPH — PHOTO-POST-001Mandatory Evidentiary Standard: Master original post-repair file. Preserves unmodified EXIF/XMP metadata.[ INSERT UNALTERED AFTER-REPAIR MASTER DIGITAL IMAGE FILE HERE ]
+	
+
+9. ANNOTATED COMPARISON WORKING COPY CONTAINER
+	ANNOTATED COMPARISON WORKING COPY — DERIVED FROM MASTER PHOTO-POST-001Visual Comparison Markers, Callouts of Incomplete Workmanship, or Residual Defect Highlights.[ INSERT ANNOTATED WORKING COPY / COMPARISON OVERLAY HERE — OR RECORD "NONE / UNANNOTATED" ]
+	
+
+Post-Repair Verification & Technical Analysis
+	Observations, Verification Checks & Evidentiary Status
+	10. Description of Visible Post-Repair Conditions
+	[PO / VF] Not Yet Verified — Document surface finish, new materials, patch appearance, residual gaps, or paint matching. Do not infer hidden pipe/structural soundness.
+	11. Area or Component Addressed
+	Not Yet Verified — Identify specific surface or mechanism repaired.
+	12. Measurement Reference
+	Not Yet Verified — Calibrated scale ruler, clearance gap gauge, or "None in Frame / NYV".
+	13. Related Maintenance Action
+	COMM-___ | Work Order Entry Date: Date | Performing Party: Not Yet Verified
+	14. Post-Repair Verification Status & Notes
+	Workmanship Assessment:[ ] Visible Surface Condition Fully Addressed[ ] Incomplete / Cosmetic Patch Only (Underlying Defect Unresolved)[ ] Condition Persists / Defect Unchanged[ ] Pending Specialist Diagnostics / Unverified Technical Integrity [UA / NYV]Technical Notes: Not Yet Verified
+	Exhibit Page 4.2: Photographic Evidence Record — PHOTO-POST-002
+Metadata Field
+	Evidentiary Record Specification
+	1. Photograph Identification
+	PHOTO-POST-002   |   Stage: [ ] Before-Repair    [X] After-Repair   |   Paired Before ID: PHOTO-PRE-___
+	2. Related Deficiency ID
+	DEF-___ (Cross-Reference Master Deficiency Register MDR-OH-COL-001)
+	3. Date & Time Captured
+	Date at : EST/EDT [VF — EXIF Header]
+	4. Physical Location & Orientation
+	Not Yet Verified — Match camera perspective, elevation, and distance of paired Before exhibit
+	5. Photographer & Capacity
+	Jaime A. Hernandez (Tenant Custodian — Non-Certified Visual Record)
+	6. Original Master Filename
+	Not Yet Verified — e.g., IMG_1002.HEIC / DSC_1002.JPG
+	7. Storage Location & SHA-256 Hash
+	/AMLEP-OH-COL-001/03_EVIDENCE_MASTERS/ | SHA-256: Pending Verification
+	
+
+8. ORIGINAL UNALTERED AFTER-REPAIR MASTER PHOTOGRAPH CONTAINER
+	ORIGINAL UNALTERED AFTER-REPAIR PHOTOGRAPH — PHOTO-POST-002Mandatory Evidentiary Standard: Master original post-repair file. Preserves unmodified EXIF/XMP metadata.[ INSERT UNALTERED AFTER-REPAIR MASTER DIGITAL IMAGE FILE HERE ]
+	
+
+9. ANNOTATED COMPARISON WORKING COPY CONTAINER
+	ANNOTATED COMPARISON WORKING COPY — DERIVED FROM MASTER PHOTO-POST-002Visual Comparison Markers, Callouts of Incomplete Workmanship, or Residual Defect Highlights.[ INSERT ANNOTATED WORKING COPY / COMPARISON OVERLAY HERE — OR RECORD "NONE / UNANNOTATED" ]
+	
+
+Post-Repair Verification & Technical Analysis
+	Observations, Verification Checks & Evidentiary Status
+	10. Description of Visible Post-Repair Conditions
+	[PO / VF] Not Yet Verified — Document surface finish, new materials, patch appearance, residual gaps, or paint matching. Do not infer hidden pipe/structural soundness.
+	11. Area or Component Addressed
+	Not Yet Verified — Identify specific surface or mechanism repaired.
+	12. Measurement Reference
+	Not Yet Verified — Calibrated scale ruler, clearance gap gauge, or "None in Frame / NYV".
+	13. Related Maintenance Action
+	COMM-___ | Work Order Entry Date: Date | Performing Party: Not Yet Verified
+	14. Post-Repair Verification Status & Notes
+	Workmanship Assessment:[ ] Visible Surface Condition Fully Addressed[ ] Incomplete / Cosmetic Patch Only (Underlying Defect Unresolved)[ ] Condition Persists / Defect Unchanged[ ] Pending Specialist Diagnostics / Unverified Technical Integrity [UA / NYV]Technical Notes: Not Yet Verified
+	SECTION 5.0 — CUSTODIAN ATTESTATION & EVIDENCE INTEGRITY CERTIFICATION
+I, the undersigned tenant and evidentiary custodian, hereby certify and attest under penalties of perjury and formal evidentiary rules of civil procedure:
+
+
+1. Authenticity of Master Images: Every master photograph referenced in this Photographic Evidence Report (PER-OH-COL-001) was captured personally by the undersigned at the dates, times, and unit locations recorded herein.
+2. Unaltered Master Integrity: Master digital image files have been preserved in their original capture formats without cropping, filtering, geometric transformation, or software modification, and maintain their full embedded EXIF/XMP metadata records intact.
+3. Segregation of Annotated Working Copies: All visual markups, callout arrows, dimension overlays, or comparative notes have been executed exclusively on secondary working copies clearly labeled as derived copies.
+4. Adherence to Non-Inference Boundaries: Documented descriptions reflect visible surface conditions observed in the unit. No structural integrity failure, internal mechanical system failure, concealed plumbing leakage, or specific biological/microbial classification is asserted or inferred solely from these photographic exhibits.
+
+
+Attestation Role
+	Name & Signature
+	Date & Location
+	Revision Attested
+	Tenant / Evidence Custodian
+	Jaime A. HernandezSignature: ____________________________________
+	Date: DateColumbus, Franklin County, OH
+	Rev. 0.1 (Baseline Template)
+	Independent Witness / Legal Reviewer (Optional)
+	Name: PersonSignature: ____________________________________
+	Date: DateColumbus, Franklin County, OH
+	Rev. 0.1 (Baseline Template)

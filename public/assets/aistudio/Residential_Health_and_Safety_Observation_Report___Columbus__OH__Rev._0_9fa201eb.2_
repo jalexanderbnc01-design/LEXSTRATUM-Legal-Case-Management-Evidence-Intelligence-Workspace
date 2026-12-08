@@ -1,0 +1,645 @@
+﻿RESIDENTIAL HEALTH AND SAFETY OBSERVATION REPORT — NON-INVASIVE TENANT VISUAL & ENVIRONMENTAL LOG
+Habitability Observation Register, Urgent Issue Escalation Index, and Licensed Professional Referral Matrix
+Metadata Field
+	Record Specification
+	Metadata Field
+	Record Specification
+	Document ID
+	RHSOR-OH-COL-001
+	Jurisdiction
+	City of Columbus, Franklin County, State of Ohio
+	Revision Number
+	Rev. 0.2 (Expanded Structured Template)
+	Observer / Tenant
+	Jaime A. Hernandez
+	Parent Portfolio
+	AMLEP-OH-COL-001
+	Property Address
+	[Blank / Not Yet Verified]
+	Creation Date
+	December 7, 2026
+	Unit / Suite
+	[Blank / Not Yet Verified]
+	Last Updated
+	December 7, 2026
+	Management / Owner
+	[Blank / Not Yet Verified]
+	Companion Cross-References
+	APCA-OH-COL-001 | MDR-OH-COL-001 | PER-OH-COL-001 | AECD-OH-COL-001 | MCR-OH-COL-001 | AMIT-OH-COL-001 | MRA-OH-COL-001 | NVOR-OH-COL-001
+	
+
+	
+
+	
+
+MANDATORY SCOPE, NON-DIAGNOSIS & NON-CERTIFICATION DISCLAIMER BANNER
+NON-CERTIFIED TENANT HEALTH & SAFETY OBSERVATION RECORD. This document logs non-invasive visual, tactile, and sensory observations recorded by Tenant Jaime A. Hernandez solely for maintenance documentation and professional inspection referral. It DOES NOT constitute a certified building code inspection, industrial hygiene evaluation, environmental hazard clearance, or medical assessment. Specifically: (1) No medical conditions, symptoms, or health diagnoses are asserted or attributed; (2) No hazardous substances (such as toxic mold species, asbestos, lead-based paint, carbon monoxide, radon, or volatile organic compounds) are identified without accredited laboratory testing or calibrated instrumentation; and (3) The building or unit is NOT certified as unsafe or uninhabitable—formal habitability or code-violation determinations rest exclusively with the City of Columbus Department of Building and Zoning Services (BZS) Code Enforcement, Columbus Public Health, the Columbus Division of Fire, or licensed engineering and environmental professionals.
+1.0 OBSERVATION GOVERNANCE, SEVERITY TIERS & QUALIFIED PROFESSIONAL INVESTIGATION TRIGGERS
+1.1 Non-Invasive Observation Discipline & Evidentiary Tags
+* [VIS-OBS] Visual / Sensory Observation: Direct, non-invasive physical observation recorded by Tenant Jaime A. Hernandez (e.g., water staining, visible dark/discolored mold-like surface growth, tripped breaker, missing detector, obstructed egress path). No destructive opening of wall cavities, ceilings, or building assemblies is performed.
+* [UNVER-HAZ] Suspected Condition Requiring Testing / Trade Inspection: Potential physical or environmental condition requiring AIHA-accredited laboratory sampling, calibrated diagnostic instrumentation, or licensed trade inspection before objective confirmation.
+* [NYV] Not Yet Verified: Missing inspection documentation, pending municipal or contractor dispatch, unconfirmed code compliance, or unreturned laboratory sample reports.
+1.2 Standardized Severity Classification Scale
+* [URGENT / TIER 1] Immediate Life-Safety or Active System Failure: Critical conditions presenting imminent life-safety risks or total system failure (e.g., missing/inoperable smoke or CO alarms, arcing/scorched electrical devices, blocked primary fire egress, active pressurized plumbing leaks, sanitary sewer backflow, or heating failure during Columbus winter benchmarks). Action: Immediate emergency maintenance dispatch; if unaddressed, immediate municipal escalation via Columbus 311, Columbus Division of Fire, or BZS Code Enforcement.
+* [HIGH / TIER 2] Significant Habitability or Escalating Deterioration Risk: Severe ongoing defects causing building envelope breakdown or habitability impairment (e.g., recurring water intrusion, visible mold-like growth exceeding 10 sq ft or near HVAC supply/return ducts, restricted dryer exhaust airflow, non-functional GFCI protection in wet zones, or active pest intrusion vectors). Action: Formal written statutory cure notice under Ohio Revised Code § 5321.07; prompt qualified trade or public health inspection.
+* [MODERATE / TIER 3] Localized Functional or Preventive Safety Issue: Contained functional defects or localized maintenance conditions (e.g., loose handrails, uneven floor transition thresholds, sluggish sink drainage, weak mechanical exhaust draft). Action: Standard maintenance submission via MCR-OH-COL-001; regular routine monitoring.
+* [LOW / TIER 4] Minor Maintenance / Monitoring Item: Minor superficial or non-urgent items not affecting immediate safety or habitability. Action: Logged for record-keeping and monitored during periodic walkthroughs.
+1.3 When a Licensed Inspector or Qualified Professional Should Investigate (Referral Trigger Matrix)
+Safety & Habitability Domain
+	Physical / Environmental Referral Triggers
+	Qualified Professional / Statutory Authority
+	1. Fire Safety & Emergency Exits
+	Missing/expired/inoperable smoke or CO alarms; painted, recessed, or obstructed sprinkler heads; non-latching or propped fire-rated corridor doors; jammed or painted-shut bedroom egress windows.
+	City of Columbus Division of Fire (Fire Prevention Bureau) / NICET-Certified Fire Protection Specialist
+	2. Electrical Safety
+	Scorched, discolored, or warm receptacle faceplates; buzzing panels; flickering lights under load; repeated breaker trips; non-tripping GFCI receptacles within 6 ft of water sources; exposed wiring.
+	State of Ohio Licensed Electrical Contractor / City of Columbus BZS Electrical Inspector
+	3. Water Intrusion, Plumbing & Dryer Exhaust
+	Active domestic water line leaks; ceiling or wall saturation/staining; backflow or sewage odors; scalding or absent domestic hot water (<120°F or >130°F); crimped or condensing dryer exhaust ducting.
+	State of Ohio Licensed Master Plumber / Licensed HVAC Contractor / Building Envelope Consultant
+	4. Moisture & Visible Mold-Like Growth
+	Visible mold-like surface growth covering >10 contiguous sq ft; recurring discoloration after surface cleaning; persistent musty odor with elevated moisture in framing/drywall.
+	AIHA-Accredited Industrial Hygienist / Ohio-Qualified Mold Assessor (Calibrated pin/pinless meters + lab testing)
+	5. Indoor Air Quality & Temperature
+	Suspected gas appliance backdrafting; persistent chemical or sewer gas odors; inoperable bathroom/kitchen exhaust fans; failure to maintain 70°F minimum indoor temperature (Columbus Housing Code).
+	Certified Industrial Hygienist (CIH) / Licensed HVAC Engineer / City of Columbus BZS Code Enforcement
+	6. Visible Structural Concerns & Trip Hazards
+	Diagonal stepped masonry cracking; sagging ceiling joists/drywall planes; racked door frames preventing closure; loose guardrails (<42"); unstable exterior or interior stair treads.
+	State of Ohio Licensed Professional Structural Engineer (P.E.) / City of Columbus BZS Building Inspector
+	7. Pest Observations
+	Live sightings, harborage evidence, or fecal droppings of rodents, German cockroaches, or bedbugs; unsealed utility chase penetrations allowing pest travel between units.
+	Ohio Department of Agriculture (ODA) Licensed Commercial Pest Control Operator / Columbus Public Health Vector Control
+	2.0 URGENT ISSUE REGISTER (PRIORITY ESCALATION LEDGER)
+High-visibility register isolating Tier 1 (Urgent) and Tier 2 (High) observations requiring immediate physical remediation, municipal reporting, or qualified professional diagnostic evaluation.
+
+
+Obs ID
+	Date
+	Location
+	Description [VIS-OBS]
+	Potential Safety Concern
+	Severity
+	Supporting Evidence
+	Management Notification
+	Recommended Investigation
+	Current Status
+	URG-001
+	[NYV]
+	[NYV — RM-##]
+	[VIS-OBS] [Pending Entry]
+	[Pending Risk Analysis]
+	☐ Tier 1☐ Tier 2
+	[PER-OH-COL-001 ID]
+	[MCR Comm ID / Date]
+	[Qualified Inspector / Trade]
+	☐ Open☐ Dispatched☐ NYV
+	URG-002
+	[NYV]
+	[NYV — RM-##]
+	[VIS-OBS] [Pending Entry]
+	[Pending Risk Analysis]
+	☐ Tier 1☐ Tier 2
+	[PER-OH-COL-001 ID]
+	[MCR Comm ID / Date]
+	[Qualified Inspector / Trade]
+	☐ Open☐ Dispatched☐ NYV
+	URG-003
+	[NYV]
+	[NYV — RM-##]
+	[VIS-OBS] [Pending Entry]
+	[Pending Risk Analysis]
+	☐ Tier 1☐ Tier 2
+	[PER-OH-COL-001 ID]
+	[MCR Comm ID / Date]
+	[Qualified Inspector / Trade]
+	☐ Open☐ Dispatched☐ NYV
+	URG-004
+	[NYV]
+	[NYV — RM-##]
+	[VIS-OBS] [Pending Entry]
+	[Pending Risk Analysis]
+	☐ Tier 1☐ Tier 2
+	[PER-OH-COL-001 ID]
+	[MCR Comm ID / Date]
+	[Qualified Inspector / Trade]
+	☐ Open☐ Dispatched☐ NYV
+	URG-005
+	[NYV]
+	[NYV — RM-##]
+	[VIS-OBS] [Pending Entry]
+	[Pending Risk Analysis]
+	☐ Tier 1☐ Tier 2
+	[PER-OH-COL-001 ID]
+	[MCR Comm ID / Date]
+	[Qualified Inspector / Trade]
+	☐ Open☐ Dispatched☐ NYV
+	URG-006
+	[NYV]
+	[NYV — RM-##]
+	[VIS-OBS] [Pending Entry]
+	[Pending Risk Analysis]
+	☐ Tier 1☐ Tier 2
+	[PER-OH-COL-001 ID]
+	[MCR Comm ID / Date]
+	[Qualified Inspector / Trade]
+	☐ Open☐ Dispatched☐ NYV
+	3.0 CATEGORIZED HEALTH AND SAFETY OBSERVATION SECTIONS
+3.1 Fire Safety
+Scope & Verification Checklist: Verification of photoelectric/ionization smoke alarms (push-to-test response, operational status LEDs, manufacturing date/expiration <10 years), carbon monoxide alarm deployment adjacent to sleeping areas, clean unobstructed fire sprinkler heads, and operational fire-rated door assemblies.
+
+
+Obs ID
+	Date
+	Location
+	Description [VIS-OBS]
+	Potential Safety Concern
+	Severity
+	Supporting Evidence
+	Management Notification
+	Recommended Investigation
+	Current Status
+	HS-FIRE-001
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Life-Safety Risk Analysis]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Columbus Division of Fire / Fire Protection Tech
+	☐ Open☐ NYV
+	HS-FIRE-002
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Life-Safety Risk Analysis]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Columbus Division of Fire / Fire Protection Tech
+	☐ Open☐ NYV
+	3.2 Electrical Safety
+Scope & Verification Checklist: Visual inspection of breaker panel accessibility and labeling; tactile temperature checks of receptacle faceplates (noting abnormal heat); observation of lighting circuit stability under load; physical verification of Ground Fault Circuit Interrupter (GFCI) test/reset functions in bathrooms, kitchens, and wet utility zones.
+
+
+Obs ID
+	Date
+	Location
+	Description [VIS-OBS]
+	Potential Safety Concern
+	Severity
+	Supporting Evidence
+	Management Notification
+	Recommended Investigation
+	Current Status
+	HS-ELEC-001
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Shock / Arc Risk Analysis]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Licensed Electrical Contractor / BZS Inspector
+	☐ Open☐ NYV
+	HS-ELEC-002
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Shock / Arc Risk Analysis]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Licensed Electrical Contractor / BZS Inspector
+	☐ Open☐ NYV
+	3.3 Water Intrusion
+Scope & Verification Checklist: Non-invasive visual observation of wall, ceiling, and flooring surfaces for water rings, active dripping, bubbling latex paint films, efflorescence, or structural wood swelling adjacent to plumbing fixtures, roof lines, windows, or upper-floor units.
+
+
+Obs ID
+	Date
+	Location
+	Description [VIS-OBS]
+	Potential Safety Concern
+	Severity
+	Supporting Evidence
+	Management Notification
+	Recommended Investigation
+	Current Status
+	HS-WTR-001
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Envelope / Rot Risk Analysis]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Licensed Master Plumber / Building Envelope Spec.
+	☐ Open☐ NYV
+	HS-WTR-002
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Envelope / Rot Risk Analysis]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Licensed Master Plumber / Building Envelope Spec.
+	☐ Open☐ NYV
+	3.4 Moisture and Visible Mold-Like Growth
+Scope & Verification Checklist: Visual documentation of surface discoloration, patchy dark or greenish particulate growth, and peeling finishes along building substrates. Strictly designated as "visible mold-like growth" or "surface discoloration" pending AIHA-accredited laboratory tape-lift or spore trap sampling. No unverified species designations (e.g., Stachybotrys) are asserted.
+
+
+Obs ID
+	Date
+	Location
+	Description [VIS-OBS]
+	Potential Safety Concern
+	Severity
+	Supporting Evidence
+	Management Notification
+	Recommended Investigation
+	Current Status
+	HS-MLD-001
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Visible Mold-Like Growth]
+	[Suspected Microbial Risk]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	AIHA-Accredited Mold Assessor / Ind. Hygienist
+	☐ Open☐ NYV
+	HS-MLD-002
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Visible Mold-Like Growth]
+	[Suspected Microbial Risk]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	AIHA-Accredited Mold Assessor / Ind. Hygienist
+	☐ Open☐ NYV
+	3.5 Indoor Air Quality Observations
+Scope & Verification Checklist: Sensory tracking of noticeable airborne particulates, sewer gas drafts, unexplained chemical/solvent odors, exhaust re-entrainment, or HVAC vent dust accumulations. Strictly sensory and non-diagnostic; calibrated IAQ multi-gas datalogging required for chemical quantification.
+
+
+Obs ID
+	Date
+	Location
+	Description [VIS-OBS]
+	Potential Safety Concern
+	Severity
+	Supporting Evidence
+	Management Notification
+	Recommended Investigation
+	Current Status
+	HS-IAQ-001
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Sensory / Odor Log]
+	[Air Quality / Inhalation Risk]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Certified Industrial Hygienist (CIH) / HVAC Tech
+	☐ Open☐ NYV
+	HS-IAQ-002
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Sensory / Odor Log]
+	[Air Quality / Inhalation Risk]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Certified Industrial Hygienist (CIH) / HVAC Tech
+	☐ Open☐ NYV
+	3.6 Ventilation
+Scope & Verification Checklist: Physical verification of mechanical airflow draw at bathroom exhaust grilles and kitchen range hoods (tissue paper draw test); visual inspection of clothes dryer exhaust ductwork (checking for flexible foil routing, kinks, lint accumulations, or disconnected termination hoods).
+
+
+Obs ID
+	Date
+	Location
+	Description [VIS-OBS]
+	Potential Safety Concern
+	Severity
+	Supporting Evidence
+	Management Notification
+	Recommended Investigation
+	Current Status
+	HS-VENT-001
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Moisture Stagnation / Fire Risk]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Licensed HVAC Contractor / Mechanical Inspector
+	☐ Open☐ NYV
+	HS-VENT-002
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Moisture Stagnation / Fire Risk]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Licensed HVAC Contractor / Mechanical Inspector
+	☐ Open☐ NYV
+	3.7 Temperature Conditions
+Scope & Verification Checklist: Monitoring HVAC forced-air supply output, thermostat responsiveness, draft infiltration around window sashes/entry doors, and indoor ambient temperatures against Columbus City Code § 4527.03 minimum heating standards (minimum 70°F in all habitable rooms from October 1 to May 15).
+
+
+Obs ID
+	Date
+	Location
+	Description [VIS-OBS]
+	Potential Safety Concern
+	Severity
+	Supporting Evidence
+	Management Notification
+	Recommended Investigation
+	Current Status
+	HS-TEMP-001
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Thermal Benchmark Deficiency]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Licensed HVAC Contractor / BZS Code Enforcement
+	☐ Open☐ NYV
+	HS-TEMP-002
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Thermal Benchmark Deficiency]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Licensed HVAC Contractor / BZS Code Enforcement
+	☐ Open☐ NYV
+	3.8 Plumbing
+Scope & Verification Checklist: Inspection of domestic fixture supply pressure, hot water delivery temperature, drain flow rate and trap siphonage, visible P-trap corrosion or leaks under vanity/kitchen sinks, fixture caulking integrity, and operable angle stop shutoff valves.
+
+
+Obs ID
+	Date
+	Location
+	Description [VIS-OBS]
+	Potential Safety Concern
+	Severity
+	Supporting Evidence
+	Management Notification
+	Recommended Investigation
+	Current Status
+	HS-PLMB-001
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Sanitation / Leak Risk Analysis]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	State of Ohio Licensed Master Plumber
+	☐ Open☐ NYV
+	HS-PLMB-002
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Sanitation / Leak Risk Analysis]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	State of Ohio Licensed Master Plumber
+	☐ Open☐ NYV
+	3.9 Trip and Fall Hazards
+Scope & Verification Checklist: Physical examination of interior flooring plane transitions, carpet stretching defects, loose threshold strips, damaged vinyl planks, stair tread stability, handrail anchoring rigidity (withstanding 200 lb concentrated load), and stairwell illuminance levels.
+
+
+Obs ID
+	Date
+	Location
+	Description [VIS-OBS]
+	Potential Safety Concern
+	Severity
+	Supporting Evidence
+	Management Notification
+	Recommended Investigation
+	Current Status
+	HS-TRIP-001
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Fall Hazard / Injury Potential]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	General Carpentry / Property Maintenance Staff
+	☐ Open☐ NYV
+	HS-TRIP-002
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Fall Hazard / Injury Potential]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	General Carpentry / Property Maintenance Staff
+	☐ Open☐ NYV
+	3.10 Visible Structural Concerns
+Scope & Verification Checklist: Non-invasive visual identification of wall or ceiling drywall cracking (noting diagonal stress cracks over door lintels), noticeable floor joist deflection or bounce, exterior balcony/patio guardrail structural integrity, and out-of-square architectural frames.
+
+
+Obs ID
+	Date
+	Location
+	Description [VIS-OBS]
+	Potential Safety Concern
+	Severity
+	Supporting Evidence
+	Management Notification
+	Recommended Investigation
+	Current Status
+	HS-STR-001
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Structural Integrity Assessment]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Ohio Licensed Structural Engineer (P.E.) / BZS
+	☐ Open☐ NYV
+	HS-STR-002
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Structural Integrity Assessment]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Ohio Licensed Structural Engineer (P.E.) / BZS
+	☐ Open☐ NYV
+	
+
+	3.11 Emergency Exits
+Scope & Verification Checklist: Operability check of primary dwelling exit doors, latch bolt operation, deadbolt egress without keys or special effort, bedroom escape/rescue window sash operation, unobstructed egress paths, and common hallway path clearance.
+
+
+Obs ID
+	Date
+	Location
+	Description [VIS-OBS]
+	Potential Safety Concern
+	Severity
+	Supporting Evidence
+	Management Notification
+	Recommended Investigation
+	Current Status
+	HS-EXIT-001
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Entrapment / Egress Impairment]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Columbus Division of Fire / BZS Code Official
+	☐ Open☐ NYV
+	HS-EXIT-002
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Entrapment / Egress Impairment]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Columbus Division of Fire / BZS Code Official
+	☐ Open☐ NYV
+	3.12 Pest Observations
+Scope & Verification Checklist: Visual logging of pest presence, insect casings, rodent fecal droppings, perimeter baseboard gnaw marks, or unsealed pipe penetrations under sinks and utility closets. Identification of specific biology is preliminary pending ODA-licensed commercial evaluation.
+
+
+Obs ID
+	Date
+	Location
+	Description [VIS-OBS]
+	Potential Safety Concern
+	Severity
+	Supporting Evidence
+	Management Notification
+	Recommended Investigation
+	Current Status
+	HS-PEST-001
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Sanitation / Vector Concern]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	ODA Licensed Commercial Pest Applicator
+	☐ Open☐ NYV
+	HS-PEST-002
+	[NYV]
+	[Zone / Room]
+	[VIS-OBS] [Pending Entry]
+	[Sanitation / Vector Concern]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	ODA Licensed Commercial Pest Applicator
+	☐ Open☐ NYV
+	3.13 Common Area Conditions
+Scope & Verification Checklist: Non-invasive visual documentation of shared building environments, including common stairwell illuminance, illuminated EXIT sign battery backup operability, breezeway slip hazards, exterior walkway icing/ponding, communal laundry room dryer ventilation, and refuse receptacle overflow.
+
+
+Obs ID
+	Date
+	Location
+	Description [VIS-OBS]
+	Potential Safety Concern
+	Severity
+	Supporting Evidence
+	Management Notification
+	Recommended Investigation
+	Current Status
+	HS-COMM-001
+	[NYV]
+	[Zone / Shared Area]
+	[VIS-OBS] [Pending Entry]
+	[Public Passage / Hazard Risk]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Property Management / BZS Code Enforcement
+	☐ Open☐ NYV
+	HS-COMM-002
+	[NYV]
+	[Zone / Shared Area]
+	[VIS-OBS] [Pending Entry]
+	[Public Passage / Hazard Risk]
+	[Tier 1–4 / NYV]
+	[PER / MDR Ref]
+	[MCR Comm ID]
+	Property Management / BZS Code Enforcement
+	☐ Open☐ NYV
+	4.0 COLUMBUS, OHIO MUNICIPAL & STATUTORY ESCALATION DIRECTORY
+In the event that life-safety, health, or habitability concerns logged in this document remain unaddressed after reasonable notice to property management, the tenant may reference the following regulatory agencies and statutory remedies within the City of Columbus, Franklin County, Ohio:
+
+
+Regulatory Body / Authority
+	Jurisdiction / Scope
+	Contact Information & Address
+	City of Columbus 311 Service Center
+	Intake portal for housing code complaints, exterior maintenance, and municipal service dispatch.
+	Phone: 3-1-1 or (614) 645-3111Web: 311.columbus.gov
+	Department of Building & Zoning Services (BZS)Code Enforcement Division
+	Enforces Columbus City Housing Code (Title 45), structural safety, electrical, plumbing, and heating standards.
+	111 N. Front Street, Columbus, OH 43215Phone: (614) 645-7433
+	Columbus Public HealthEnvironmental Health / Healthy Homes
+	Investigates environmental health hazards, lead hazards, sewage backups, and vector/pest infestations.
+	240 Parsons Avenue, Columbus, OH 43215Phone: (614) 645-8191
+	City of Columbus Division of FireFire Prevention Bureau
+	Enforces Ohio Fire Code, smoke/CO alarm compliance, fire sprinkler maintenance, and emergency egress clearance.
+	3675 S. High Street, Columbus, OH 43207Phone: (614) 645-7641
+	Franklin County Municipal CourtRent Escrow Clerk
+	Accepts statutory rent escrow deposits under R.C. § 5321.07 after expiration of statutory cure notice (typically 30 days).
+	375 S. High Street, 6th Floor, Columbus, OH 43215Phone: (614) 645-7420
+	Statutory References:
+* Ohio Revised Code § 5321.04 (Landlord Obligations): Mandates that the landlord comply with all applicable building, housing, health, and safety codes; make all repairs necessary to keep the premises in a fit and habitable condition; keep all common areas safe and sanitary; and maintain in good working order all electrical, plumbing, sanitary, heating, ventilating, and air conditioning systems.
+* Ohio Revised Code § 5321.07 (Notice to Remedy & Tenant Remedies): Sets forth the tenant's right to serve formal written notice specifying acts or omissions violating code or lease obligations. If the landlord fails to remedy conditions within a reasonable time (not exceeding 30 calendar days, or sooner in life-safety emergencies), the tenant who is current in rent may deposit rent with the Clerk of the Franklin County Municipal Court, apply for a court order to repair, or terminate the rental agreement.
+5.0 CUSTODIAN ATTESTATION & NON-DIAGNOSIS INTEGRITY SIGN-OFF
+I, Jaime A. Hernandez, hereby attest and affirm the following operational parameters regarding this Residential Health and Safety Observation Report (Document ID: RHSOR-OH-COL-001, Rev. 0.2):
+
+
+1. Non-Invasive Visual Discipline: All observations recorded within this ledger reflect solely non-destructive visual, tactile, and sensory observations performed directly by myself within accessible tenant areas. No building assemblies, walls, or systems were dismantled or altered.
+2. Absolute Non-Diagnosis Assertion: This document contains zero assertions of medical conditions, physical diagnoses, or personal health attributions. No correlation between physical living conditions and human pathology is certified.
+3. No Unverified Hazardous Substance Claims: No identification of specific microbial species (e.g., toxic black mold), asbestos mineralogy, lead paint concentration, carbon monoxide parts-per-million levels, radon concentration, or volatile organic chemicals is claimed. All such entries remain strictly designated as "[VIS-OBS] visible surface staining" or "[UNVER-HAZ] suspected condition requiring certified laboratory testing."
+4. Non-Certification of Uninhabitability: This record does not constitute an official declaration or legal certification that the property or any unit is uninhabitable. Official code citations and legal habitability determinations rest exclusively with certified municipal inspectors, licensed engineering consultants, or courts of competent jurisdiction.
+5. Factual Integrity: No dates, incidents, or environmental conditions have been fabricated. Blank and "[NYV]" entries indicate items awaiting contemporaneous recording or trade verification.
+Tenant / Primary Observer Sign-Off:
+Signature: Jaime A. Hernandez
+
+
+Printed Name: Jaime A. Hernandez
+
+
+Date Signed: December 7, 2026
+
+
+Document Revision Attested: Rev. 0.2
+Optional Professional / Legal Reviewer Endorsement:
+Signature: Person
+
+
+Printed Name: Person
+
+
+Professional Title / Credentials: Person
+
+
+Date Reviewed: Date

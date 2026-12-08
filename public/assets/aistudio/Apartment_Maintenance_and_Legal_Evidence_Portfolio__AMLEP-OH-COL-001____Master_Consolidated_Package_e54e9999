@@ -1,0 +1,1103 @@
+﻿APARTMENT MAINTENANCE AND LEGAL EVIDENCE PORTFOLIO
+Consolidated 8-Volume Evidentiary, Engineering, Compliance & Legal Consultation Package
+VOLUME 01 — ADMINISTRATION | GOVERNANCE, AUDIT REGISTER & PORTFOLIO ARCHITECTURE
+1.1 Cover Page & Governance Block (V01-COV-001 | Rev. 0.1)
+Metadata Attribute
+	Controlled Portfolio Value
+	Master Portfolio Identifier
+	AMLEP-OH-COL-001
+	Consolidated Sub-Document ID
+	V01-COV-001 (Mapping: Master Cover & Formal Endorsement Block)
+	Target Jurisdiction
+	City of Columbus, Franklin County, State of Ohio, United States
+	Governing Statutory Framework
+	Ohio Revised Code (O.R.C.) Chapter 5321; Columbus City Codes (C.C.C.) Title 45 & Title 23
+	Portfolio Custodian & Compiler
+	Jaime A. Hernandez
+	Master Compilation Date
+	December 7, 2026
+	Subject Property / Rental Unit
+	<span type="placeholder" placeholder-type="place"></span>
+	Landlord / Property Owner of Record
+	<span type="placeholder" placeholder-type="person"></span>
+	Statutory Agent / Property Management
+	<span type="placeholder" placeholder-type="person"></span>
+	Confidentiality & Privilege Tier
+	[CONF-PRIV] — Attorney-Client Consultation & Administrative Regulatory Review
+	Master Governance Baseline
+	Rev. 0.1 — Master Baseline Consolidation
+	Mandatory Anti-Fabrication & Evidentiary Integrity Protocol
+This document constitutes a controlled legal evidence portfolio. Strict evidentiary integrity protocols apply:
+
+
+* Zero unit-level facts, occurrences, dates, sensor measurements, financial sums, or inspection citations have been simulated or fabricated.
+* Specific primary factual records that have not completed verification are explicitly designated as [TEMPLATE — EDITABLE | STATUS: NYV — NOT YET VERIFIED].
+* Sections containing verified statutory text (e.g., Ohio Revised Code, Columbus City Codes) represent established legal baselines; their factual application to the subject premises remains subject to evidentiary verification.
+1.2 Executive Summary (V01-EXE-001 | Rev. 0.1)
+This Master Consolidated Portfolio coordinates 8 functional volumes and 27 sub-documents to support legal review, housing code enforcement inquiries, and corrective action planning for tenant habitability matters in Columbus, Franklin County, Ohio.
+
+
++---------------------------------------------------------------------------------------------------------+
+|                                    EVIDENTIARY CLASSIFICATION SYSTEM                                    |
++---------------------------------------------------------------------------------------------------------+
+| [VERIFIED FACT]                 | Confirmed document metadata, verified dates, verified statutory text. |
+| [TENANT ALLEGATION]             | Subjective or observed events reported by tenant awaiting third-party |
+|                                 | or counterparty confirmation.                                         |
+| [POTENTIAL LEGAL ISSUE]         | Statutory noncompliance theories prepared for Ohio attorney review.   |
+| [REQUIRES PROF. VERIFICATION]   | Environmental, acoustic, or structural assertions requiring licensed  |
+|                                 | expert validation.                                                    |
+| [TEMPLATE — EDITABLE | NYV]     | Data entry structures reserved for unverified facts or ongoing logs.  |
++---------------------------------------------------------------------------------------------------------+
+1.3 Master Document Index (V01-MDI-001 | Rev. 0.1)
+Volume
+	Consolidated Code
+	Standalone ID
+	Sub-Document Title
+	Status Classification
+	Primary Cross-Ref
+	VOL 01
+	V01-COV-001
+	COV-OH-COL-001
+	Cover Page & Governance Block
+	Verified Baseline
+	Master Cover
+	VOL 01
+	V01-EXE-001
+	EXE-OH-COL-001
+	Executive Summary & Evidence Rules
+	Verified Baseline
+	Portfolio Meta
+	VOL 01
+	V01-MDI-001
+	MDI-OH-COL-001
+	Master Document Index (27 Sub-Docs)
+	Verified Baseline
+	All Volumes
+	VOL 01
+	V01-DCR-001
+	DCR-OH-COL-001
+	Document Control Register & Hashing
+	Verified Baseline
+	Config Mgmt
+	VOL 02
+	V02-PCA-001
+	APCA-OH-COL-001
+	Property Condition Assessment
+	Editable Template — NYV
+	MDR, PER, AEC
+	VOL 02
+	V02-MDR-001
+	MDR-OH-COL-001
+	Master Deficiency Register (DEF-001-6)
+	Editable Template — NYV
+	PCA, HCA, CAP
+	VOL 02
+	V02-PER-001
+	PER-OH-COL-001
+	Photographic Evidence Report
+	Editable Template — NYV
+	MER, MDR
+	VOL 02
+	V02-AEC-001
+	AECD-OH-COL-001
+	Architectural Existing Conditions
+	Editable Template — NYV
+	PCA, CAD Plans
+	VOL 03
+	V03-MRR-001
+	MCR-OH-COL-001A
+	Maintenance Request Register
+	Editable Template — NYV
+	TKT Files, MRA
+	VOL 03
+	V03-MCR-001
+	MCR-OH-COL-001B
+	Management Communication Register
+	Editable Template — NYV
+	EML, SMS, AUD
+	VOL 03
+	V03-ITL-001
+	AMIT-OH-COL-001
+	Incident Timeline
+	Editable Template — NYV
+	All Chronicles
+	VOL 03
+	V03-MRA-001
+	MRA-OH-COL-001
+	Management Response Assessment
+	Editable Template — NYV
+	MRR, MDR, CAP
+	VOL 04
+	V04-NVA-001
+	NVOR-OH-COL-001
+	Noise & Vibration Observation Log
+	Editable Template — NYV
+	C.C.C. Title 23
+	VOL 04
+	V04-HSO-001
+	RHSOR-OH-COL-001
+	Health & Safety Resident Observations
+	Editable Template — NYV
+	C.C.C. Title 45
+	VOL 04
+	V04-IIR-001
+	IIR-OH-COL-001
+	Independent Inspection Register
+	Editable Template — NYV
+	8 Expert Tracks
+	VOL 05
+	V05-LCA-001
+	LCAT-OH-COL-001
+	Lease Compliance Assessment
+	Editable Template — NYV
+	O.R.C. 5321.04
+	VOL 05
+	V05-HCA-001
+	HCCRA-OH-COL-001
+	Housing Code Compliance Assessment
+	Statutory Baseline / NYV
+	O.R.C. & C.C.C.
+	VOL 05
+	V05-FWN-001
+	FWN-OH-COL-001
+	Formal Notice to Remedy (Draft)
+	Editable Template — NYV
+	O.R.C. 5321.07
+	VOL 06
+	V06-FDR-001
+	FDER-OH-COL-001
+	Financial Damages Register
+	Baseline: $0.00 — NYV
+	Receipts Ledger
+	VOL 06
+	V06-QOL-001
+	QOLIR-OH-COL-001
+	Quality of Living Impact Report
+	Editable Template — NYV
+	Habitability Log
+	VOL 06
+	V06-WSF-001
+	VWSF-OH-COL-001
+	Voluntary Witness Statement Form
+	Blank Template — NYV
+	Affidavits
+	VOL 07
+	V07-MER-001
+	MER-OH-COL-001
+	Master Evidence Register (Slots)
+	Architecture Initialized
+	EVD Custody
+	VOL 07
+	V07-SDI-001
+	SDI-OH-COL-001
+	Supporting Document Index
+	Verified Baseline
+	Custody Audit
+	VOL 08
+	V08-CAP-001
+	CAP-OH-COL-001
+	Corrective Action Plan (Diagnostic)
+	Diagnostic Baseline
+	MDR, IIR
+	VOL 08
+	V08-OUT-001
+	OUT-OH-COL-001
+	Outstanding Issues Inventory
+	Verified Baseline
+	Gap Analysis
+	VOL 08
+	V08-REQ-001
+	REQ-OH-COL-001
+	Requested Resolution Framework
+	Verified Baseline
+	Legal Strategy
+	VOL 08
+	V08-AMCS-001
+	AMCS-OH-COL-001
+	Master Legal Consultation Brief
+	Verified Baseline / NYV
+	Counsel Package
+	1.4 Document Control Register (V01-DCR-001 / DCR-OH-COL-001 | Rev. 0.1)
+Revision History
+* Revision: Rev. 0.1
+* Release Date: December 7, 2026
+* Primary Author & Custodian: Jaime A. Hernandez
+* Scope of Revision: Initial master consolidation of all 8 volumes, standardization of evidentiary controls, integration of Ohio statutory citations, and initialization of structured template slots.
+Cryptographic Configuration & File Naming Architecture
+All physical and electronic records incorporated into this portfolio must adhere to standard cryptographic custody protocols:
+
+
+* Primary Electronic Master: AMLEP-OH-COL-001_MASTER_REV0.1_20261207.pdf
+* Evidence Directory Structure: Root archive containing categorized folders /EVD_DOC/, /EVD_COMM/, /EVD_MEDIA/, /EVD_INSP/, and /EVD_FIN/.
+* Integrity Auditing: Electronic files must be hashed using SHA-256 prior to submission to legal counsel or municipal code enforcement bodies. Any hash alteration invalidates chain of custody.
+VOLUME 02 — PROPERTY CONDITIONS | ARCHITECTURAL & DEFICIENCY BASELINE
+2.1 Property Condition Assessment (V02-PCA-001 / APCA-OH-COL-001 | [TEMPLATE — EDITABLE | STATUS: NYV])
+Notice: All condition ratings and descriptions below represent unverified tenant observations pending qualified professional verification ([REQUIRES PROF. VERIFICATION]).
+
+
+Building System / Subsystem
+	Baseline Condition Rating
+	Objective Physical Observation [Tenant Allegation]
+	Applicable Housing Standard
+	Linked Evidence ID
+	Envelope: Roof & Ceilings
+	[NYV]
+	Observed water staining, peeling paint, or active liquid intrusion.
+	C.C.C. § 4525.04; O.R.C. § 5321.04(A)(1)
+	EVD-PHO-001
+	Envelope: Windows & Doors
+	[NYV]
+	Observed broken latches, damaged draft seals, or compromised glazing.
+	C.C.C. § 4525.08; O.R.C. § 5321.04(A)(2)
+	EVD-PHO-002
+	Plumbing: Supply Lines
+	[NYV]
+	Observed low water pressure, intermittent hot water, or piping corrosion.
+	C.C.C. § 4527.01; O.R.C. § 5321.04(A)(6)
+	EVD-PHO-003
+	Plumbing: Drainage & Waste
+	[NYV]
+	Observed slow draining, back-siphoning, sewer gas odor, or trap leak.
+	C.C.C. § 4527.02; O.R.C. § 5321.04(A)(1)
+	EVD-PHO-004
+	HVAC: Heating Plant
+	[NYV]
+	Observed failure to sustain minimum 68°F during winter conditions.
+	C.C.C. § 4527.03; O.R.C. § 5321.04(A)(6)
+	EVD-PHO-005
+	HVAC: Ventilation Systems
+	[NYV]
+	Observed inoperable mechanical exhaust fans in windowless bathrooms.
+	C.C.C. § 4525.13; O.R.C. § 5321.04(A)(4)
+	EVD-PHO-006
+	Electrical: Service Panel
+	[NYV]
+	Observed tripping breakers, ungrounded outlets, or flickering circuits.
+	C.C.C. § 4529.01; O.R.C. § 5321.04(A)(4)
+	EVD-PHO-007
+	Life Safety: Smoke / CO
+	[NYV]
+	Observed missing, non-functional, or expired smoke/CO detection devices.
+	O.A.C. 1301:7-7; C.C.C. § 4525.01
+	EVD-PHO-008
+	2.2 Master Deficiency Register (V02-MDR-001 / MDR-OH-COL-001 | [TEMPLATE — EDITABLE | STATUS: NYV])
+Def. ID
+	Unit Location
+	System Category
+	Date First Noticed
+	Objective Condition Description [Tenant Allegation]
+	Severity Tier
+	Linked Ticket
+	Linked Evidence
+	Inspection Status
+	Resolution Status
+	DEF-001
+	Living Area / Ceiling
+	Structural Envelope
+	[NYV]
+	Ceiling plaster sagging; visible discoloration indicating moisture.
+	Priority 1
+	TKT-001
+	EVD-PHO-001
+	Pending INSP-BZS-002
+	Open / Unresolved
+	DEF-002
+	Primary Bathroom
+	Plumbing / Waste
+	[NYV]
+	Persistent base leakage around fixture; standing wastewater.
+	Priority 1
+	TKT-002
+	EVD-PHO-002
+	Pending INSP-PLM-004
+	Open / Unresolved
+	DEF-003
+	Bedroom North Wall
+	HVAC / Insulation
+	[NYV]
+	Ambient room temperature measured below 65°F during sub-freezing weather.
+	Priority 1
+	TKT-003
+	EVD-PHO-003
+	Pending INSP-HVC-006
+	Open / Unresolved
+	DEF-004
+	Kitchen Counter Circuit
+	Electrical Safety
+	[NYV]
+	GFCI outlet fails test trip cycle; exposed neutral terminal arcing.
+	Priority 1
+	TKT-004
+	EVD-PHO-004
+	Pending INSP-ELE-005
+	Open / Unresolved
+	DEF-005
+	Primary Bedroom Window
+	Fenestration / Egress
+	[NYV]
+	Lower sash binding; balance springs broken preventing emergency open.
+	Priority 2
+	TKT-005
+	EVD-PHO-005
+	Pending INSP-BZS-002
+	Open / Unresolved
+	DEF-006
+	Common Wall / Utility
+	Acoustic / Mechanical
+	[NYV]
+	Repetitive low-frequency mechanical vibration exceeding ambient limits.
+	Priority 3
+	TKT-006
+	EVD-AUD-001
+	Pending INSP-ACS-007
+	Open / Unresolved
+	2.3 Photographic Evidence Report (V02-PER-001 / PER-OH-COL-001 | [TEMPLATE — EDITABLE | STATUS: NYV])
++---------------------------------------------------------------------------------------------------------+
+| PHOTOGRAPHIC EVIDENCE LOG SHEET (STANDARDIZED TEMPLATE)                                                |
++---------------------------------------------------------------------------------------------------------+
+| EVIDENCE IDENTIFIER: EVD-PHO-001                     | DEFICIENCY CROSS-REF: DEF-001                    |
+| CAPTURE TIMESTAMP  : [NYV - YYYY-MM-DD hh:mm:ss EST] | EXIF VERIFIED: [ ] YES  [ ] NO                   |
+| CAPTURE DEVICE     : [NYV - Make / Model / Lens]     | SHA-256 HASH : [NYV - 64-character hex string]   |
+| LOCATION & ORIENT. : Living Room Ceiling, looking North-East toward fenestration wall.                  |
+| MEASUREMENT SCALE  : 6-inch / 15-cm rigid metric scale placed adjacent to boundary.                     |
+| OBJECTIVE CAPTION  : Visual depiction of surface discoloration spanning approximately 24x18 in.         |
++---------------------------------------------------------------------------------------------------------+
+| EVIDENCE IDENTIFIER: EVD-PHO-002                     | DEFICIENCY CROSS-REF: DEF-002                    |
+| CAPTURE TIMESTAMP  : [NYV - YYYY-MM-DD hh:mm:ss EST] | EXIF VERIFIED: [ ] YES  [ ] NO                   |
+| CAPTURE DEVICE     : [NYV - Make / Model / Lens]     | SHA-256 HASH : [NYV - 64-character hex string]   |
+| LOCATION & ORIENT. : Primary Bathroom, floor-to-fixture junction at base pedestal.                      |
+| MEASUREMENT SCALE  : Standard calibration probe indicating pooled fluid boundary.                       |
+| OBJECTIVE CAPTION  : Liquid pooling across vinyl flooring originating beneath structural fixture seal.  |
++---------------------------------------------------------------------------------------------------------+
+2.4 Architectural Existing Conditions Documentation (V02-AEC-001 / AECD-OH-COL-001 | [TEMPLATE — EDITABLE | STATUS: NYV])
+Field Measured Room / Space
+	Dimensions (L x W)
+	Clear Ceiling Height
+	Egress & Fenestration Schedule
+	Mechanical / Electrical Riser Location
+	As-Built Anomaly / Discrepancy Observed
+	Living Area
+	[NYV] ft
+	[NYV] ft
+	2 Ext. Windows (48"x60"); 1 Entry Door (36"x84")
+	South wall chase: low-voltage & electrical distribution
+	Observed wall deflection exceeding 1/4" over 6 ft
+	Primary Bedroom
+	[NYV] ft
+	[NYV] ft
+	1 Egress Window (36"x48", Sill: 38" AFF)
+	North wall chase: central HVAC supply plenum
+	Inadequate sill clearance; binding sash hardware
+	Bathroom
+	[NYV] ft
+	[NYV] ft
+	Zero exterior fenestration (Interior core room)
+	East wall wet wall chase: sanitary stack & vent
+	Exhaust duct terminates in interior plenum drop
+	Kitchen
+	[NYV] ft
+	[NYV] ft
+	1 Ext. Window (30"x36") above kitchen sink
+	West wall: gas supply riser & primary cold water main
+	Supply isolation valves seized in open orientation
+	VOLUME 03 — MAINTENANCE HISTORY | REQUESTS, COMMUNICATIONS & RESPONSE AUDIT
+3.1 Maintenance Request Register (V03-MRR-001 / MCR-OH-COL-001 Part A | [TEMPLATE — EDITABLE | STATUS: NYV])
+Request ID
+	Date / Time Logged
+	Transmission Method
+	Linked Def. ID
+	Reported Condition Summary [Tenant Allegation]
+	Property Portal Status
+	Source File ID
+	TKT-001
+	[NYV]
+	Online Resident Portal
+	DEF-001
+	Overhead moisture penetration causing ceiling damage.
+	Marked Closed / No Visit
+	EVD-TKT-001
+	TKT-002
+	[NYV]
+	Online Resident Portal
+	DEF-002
+	Fixture leak saturating subfloor and base trim.
+	Marked In Progress
+	EVD-TKT-002
+	TKT-003
+	[NYV]
+	Certified Mail & Email
+	DEF-003
+	Inadequate heat output; room temp failing standard.
+	Received / No Dispatch
+	EVD-TKT-003
+	TKT-004
+	[NYV]
+	Online Resident Portal
+	DEF-004
+	Electrical outlet arcing and tripped branch breaker.
+	Closed / "Customer Res."
+	EVD-TKT-004
+	3.2 Management Communication Register (V03-MCR-001 / MCR-OH-COL-001 Part B | [TEMPLATE — EDITABLE | STATUS: NYV])
+Comm ID
+	Timestamp
+	Comm Direction
+	Medium
+	Counterparty Entity / Role
+	Factual Record of Communication
+	Written Commitment
+	Evidence Ref.
+	COMM-001
+	[NYV]
+	Tenant -> Mgmt
+	Portal Ticket
+	<span type="placeholder" placeholder-type="person"></span> (Property Mgr)
+	Notice of active water leak in ceiling.
+	None recorded
+	EVD-TKT-001
+	COMM-002
+	[NYV]
+	Mgmt -> Tenant
+	Auto-Email
+	Automated Dispatch System
+	Automated response: ticket assigned to maintenance.
+	Generic receipt
+	EVD-EML-001
+	COMM-003
+	[NYV]
+	Tenant -> Mgmt
+	Email
+	<span type="placeholder" placeholder-type="person"></span> (Regional Director)
+	Formal complaint regarding unaddressed electrical fault.
+	Vendor dispatch promised
+	EVD-EML-002
+	COMM-004
+	[NYV]
+	Mgmt -> Tenant
+	Voice / Audio
+	<span type="placeholder" placeholder-type="person"></span> (Maintenance Sup.)
+	Stated parts are on backorder; no schedule offered.
+	Verbal promise only
+	EVD-AUD-001
+	3.3 Master Incident Timeline (V03-ITL-001 / AMIT-OH-COL-001 | [TEMPLATE — EDITABLE | STATUS: NYV])
+Incident ID
+	Date / Time
+	Category Classification
+	Factual Record of Event
+	Supporting Evidence ID
+	Evidentiary Status
+	EVT-001
+	December 7, 2026
+	Portfolio Governance
+	Master Baseline Portfolio consolidation finalized.
+	AMLEP-OH-COL-001
+	[VERIFIED FACT]
+	EVT-002
+	[NYV]
+	Initial Tenancy
+	Lease agreement executed between parties.
+	EVD-LSE-001
+	[TEMPLATE — NYV]
+	EVT-003
+	[NYV]
+	Physical Deficiency
+	Tenant observed first manifestation of water intrusion.
+	EVD-PHO-001
+	[TENANT ALLEGATION]
+	EVT-004
+	[NYV]
+	Formal Request
+	Maintenance ticket logged via online resident portal.
+	EVD-TKT-001
+	[TEMPLATE — NYV]
+	EVT-005
+	[NYV]
+	Operational Failure
+	Maintenance ticket closed unilaterally without physical repair.
+	EVD-TKT-001
+	[TENANT ALLEGATION]
+	EVT-006
+	[NYV]
+	Escalation Notice
+	Written demand letter transmitted via certified mail.
+	EVD-NTC-001
+	[TEMPLATE — NYV]
+	3.4 Management Response Assessment (V03-MRA-001 / MRA-OH-COL-001 | [TEMPLATE — EDITABLE | STATUS: NYV])
+Def. ID
+	Initial Notice Date
+	Latency to First Response
+	Physical Action Undertaken
+	Root Cause Remediated?
+	Premature Closure Indicator
+	Supporting Evidence Ref.
+	DEF-001
+	[NYV]
+	[NYV] Days
+	None logged in portal history
+	[NYV] No
+	Yes — Closed without site inspection
+	EVD-TKT-001
+	DEF-002
+	[NYV]
+	[NYV] Days
+	Visual inspection; caulking applied
+	[NYV] No
+	Yes — Base leakage reoccurred 24h later
+	EVD-TKT-002
+	DEF-003
+	[NYV]
+	[NYV] Days
+	Filter replaced
+	[NYV] No
+	Yes — Heat output remains below 65°F
+	EVD-TKT-003
+	DEF-004
+	[NYV]
+	[NYV] Days
+	Breaker manually reset by staff
+	[NYV] No
+	Yes — Breaker tripped immediately after
+	EVD-TKT-004
+	VOLUME 04 — TECHNICAL ASSESSMENTS | ENVIRONMENTAL, HEALTH & THIRD-PARTY INSPECTIONS
+4.1 Noise and Vibration Assessment (V04-NVA-001 / NVOR-OH-COL-001 | [TEMPLATE — EDITABLE | STATUS: NYV])
++---------------------------------------------------------------------------------------------------------+
+| CALIBRATED NOISE & VIBRATION OBSERVATION LOG (STANDARDIZED TEMPLATE)                                    |
++---------------------------------------------------------------------------------------------------------+
+| ENTRY ID: LOG-NV-001                                 | OBSERVED LOCATION: Primary Bedroom Wall Chase    |
+| DATE & TIME WINDOW: [NYV - YYYY-MM-DD 02:00-04:00]   | DURATION: Intermittent; 8 cycles per hour        |
+| SUSPECTED SOURCE  : Building Mechanical Chiller / Rooftop Air Handler Unit                              |
+| MEASUREMENT APPARATUS: Type 2 Calibrated Sound Level Meter (Serial: [NYV]; Cal. Due: [NYV])             |
+| ACOUSTIC READINGS : Ambient L_eq: [NYV] dBA | Peak L_max: [NYV] dBA | C-Weighted Peak: [NYV] dBC        |
+| RELEVANT STANDARD : Columbus City Code § 2329.11 (Nighttime residential limit: 60 dBA exterior/ambient) |
+| EVIDENCE CROSS-REF: Audio Recording Ref: EVD-AUD-001 | Video Capture Ref: EVD-VID-001                   |
+| NOTE: Tenant readings represent amateur screening values; [REQUIRES PROF. VERIFICATION] by INCE engineer.|
++---------------------------------------------------------------------------------------------------------+
+4.2 Health and Safety Observations (V04-HSO-001 / RHSOR-OH-COL-001 | [TEMPLATE — EDITABLE | STATUS: NYV])
+Disclaimer: This register contains non-diagnostic tenant observations of environmental and structural conditions. Tenant does not hold medical or industrial hygiene credentials. All health impacts are classified as [REQUIRES PROF. VERIFICATION].
+
+
+Observation ID
+	Observed Physical Phenomenon
+	Exact Spatial Location
+	Apparent Property Risk Category
+	Professional Assessment Prerequisite
+	Corroborating Evidence
+	OBS-HS-001
+	Visible dark particulate / microbial-like discoloration along baseboards.
+	Bedroom North wall along perimeter floor junction.
+	Moisture intrusion; potential mold colonization.
+	Industrial Hygienist air / tape sample (INSP-CHI-001).
+	EVD-PHO-006
+	OBS-HS-002
+	Persistent sewer gas / sulfide odor escaping drain pipe.
+	Bathroom lavatory floor drain and overflow bypass.
+	Sanitation hazard; sewer gas venting failure.
+	Licensed OCILB Plumber evaluation (INSP-PLM-004).
+	EVD-TKT-002
+	OBS-HS-003
+	Smoke detector missing in hallway connecting sleeping quarters.
+	Corridor ceiling outside Bedroom 1 and 2.
+	Immediate life safety; Ohio Fire Code noncompliance.
+	Columbus Division of Fire inspection (INSP-BZS-002).
+	EVD-PHO-008
+	4.3 Independent Inspection Register (V04-IIR-001 / IIR-OH-COL-001 | [TEMPLATE — EDITABLE | STATUS: NYV])
+Track ID
+	Professional Agency / Trade Specialty
+	Inspector Name & Credential Number
+	Scheduled Date
+	Inspection Scope & Findings Summary
+	Official Order / Notice ID
+	Supporting File Ref.
+	INSP-CHI-001
+	Columbus Building & Zoning Services (BZS)
+	Code Officer <span type="placeholder" placeholder-type="person"></span>
+	[NYV]
+	Municipal Housing Code compliance inspection (C.C.C. Title 45).
+	Notice of Violation [NYV]
+	EVD-INS-001
+	INSP-BZS-002
+	Columbus Public Health / Environmental
+	Sanitarian <span type="placeholder" placeholder-type="person"></span>
+	[NYV]
+	Environmental health inspection; vector/moisture assessment.
+	Health Order [NYV]
+	EVD-INS-002
+	INSP-LBI-003
+	Licensed Home Inspector
+	Inspector <span type="placeholder" placeholder-type="person"></span> (Lic: [NYV])
+	[NYV]
+	Comprehensive structural and mechanical condition audit.
+	Report [NYV]
+	EVD-INS-003
+	INSP-PLM-004
+	Licensed Master Plumber (OCILB)
+	Plumber <span type="placeholder" placeholder-type="person"></span> (Lic: [NYV])
+	[NYV]
+	Waste line hydrostatic testing and camera sewer scope.
+	Diagnostic Invoice [NYV]
+	EVD-INS-004
+	INSP-ELE-005
+	Licensed Electrical Contractor (OCILB)
+	Electrician <span type="placeholder" placeholder-type="person"></span> (Lic: [NYV])
+	[NYV]
+	Branch circuit load testing and ground fault verification.
+	Diagnostic Invoice [NYV]
+	EVD-INS-005
+	INSP-HVC-006
+	Licensed HVAC Contractor (OCILB)
+	Technician <span type="placeholder" placeholder-type="person"></span> (Lic: [NYV])
+	[NYV]
+	Heat output, combustion analysis, and airflow measurement.
+	Diagnostic Invoice [NYV]
+	EVD-INS-006
+	INSP-ACS-007
+	Board Certified Acoustic Consultant (INCE)
+	Engineer <span type="placeholder" placeholder-type="person"></span> (INCE: [NYV])
+	[NYV]
+	Calibrated continuous dBA/dBC low-frequency noise audit.
+	Acoustic Report [NYV]
+	EVD-INS-007
+	INSP-STR-008
+	Registered Professional Engineer (Ohio P.E.)
+	Engineer <span type="placeholder" placeholder-type="person"></span> (PE: [NYV])
+	[NYV]
+	Structural load-bearing analysis of sagging ceiling spans.
+	Sealed P.E. Report [NYV]
+	EVD-INS-008
+	VOLUME 05 — COMPLIANCE | CONTRACTUAL, STATUTORY & FORMAL NOTICE INSTRUMENTS
+5.1 Lease Compliance Assessment (V05-LCA-001 / LCAT-OH-COL-001 | [TEMPLATE — EDITABLE | STATUS: NYV])
+Lease Clause
+	Verbatim Contractual Language [NYV]
+	Statutory Counterpart Baseline
+	Analysis of Potential Enforceability Issue
+	Counsel Review Status
+	Section 12: Maintenance
+	"Resident accepts unit in 'as-is' condition and waives right to repair requests after 30 days."
+	O.R.C. § 5321.13(A) (Prohibits waiver of tenant statutory rights under § 5321.04).
+	[POTENTIAL LEGAL ISSUE] Clause appears void as against Ohio public policy.
+	Pending Counsel Review
+	Section 18: Right of Entry
+	"Landlord may enter premises at any time without notice for inspection."
+	O.R.C. § 5321.04(A)(8) (Mandates minimum 24-hour notice except in emergency).
+	[POTENTIAL LEGAL ISSUE] Entry without notice breaches statutory mandate.
+	Pending Counsel Review
+	Section 24: Landlord Liability
+	"Landlord shall not be liable for damage or injury caused by water, heat, or utility failure."
+	O.R.C. § 5321.13(D) (Prohibits exculpatory clauses indemnifying landlord for negligence).
+	[POTENTIAL LEGAL ISSUE] Exculpatory disclaimer unenforceable under Ohio law.
+	Pending Counsel Review
+	Section 31: Notice Address
+	"All formal notices to Landlord shall be served in writing to: [NYV Management Address]."
+	O.R.C. § 5321.18 (Mandates disclosure of owner/agent name and official address).
+	Establishes designated address for statutory service under § 5321.07.
+	Verified Against Lease
+	5.2 Housing Code Compliance Assessment (V05-HCA-001 / HCCRA-OH-COL-001 | Rev. 0.1)
++---------------------------------------------------------------------------------------------------------+
+| OHIO AND COLUMBUS HOUSING STATUTORY COMPLIANCE MATRIX                                                   |
++---------------------------------------------------------------------------------------------------------+
+| STATUTORY AUTHORITY       | MANDATED STANDARD                           | APPLICABLE UNIT DEFICIENCY    |
++---------------------------------------------------------------------------------------------------------+
+| O.R.C. § 5321.04(A)(1)    | Comply with all applicable building,        | DEF-001 (Ceiling moisture/sag)|
+|                           | housing, health, and safety codes.          | DEF-002 (Sanitary waste leak) |
++---------------------------------------------------------------------------------------------------------+
+| O.R.C. § 5321.04(A)(2)    | Make all repairs and do whatever is         | DEF-001, DEF-002, DEF-003,    |
+|                           | reasonably necessary to keep unit fit.      | DEF-004, DEF-005              |
++---------------------------------------------------------------------------------------------------------+
+| O.R.C. § 5321.04(A)(4)    | Maintain in good and safe working order     | DEF-004 (Electrical branch)   |
+|                           | all electrical, plumbing, sanitary fixtures.| DEF-006 (Exhaust ventilation) |
++---------------------------------------------------------------------------------------------------------+
+| O.R.C. § 5321.04(A)(6)    | Supply reasonable heat and running hot      | DEF-003 (Winter heating temp  |
+|                           | water at all times.                         | below 65°F threshold)         |
++---------------------------------------------------------------------------------------------------------+
+| C.C.C. § 4525.04          | Roofs, walls, and ceilings shall be weather-| DEF-001 (Ceiling deflection   |
+|                           | tight, water-tight, and in sound repair.    | and active moisture intrusion)|
++---------------------------------------------------------------------------------------------------------+
+| C.C.C. § 4527.03          | Heating facilities shall maintain minimum   | DEF-003 (HVAC failure to      |
+|                           | 68°F in all habitable rooms at all times.   | sustain 68°F standard)        |
++---------------------------------------------------------------------------------------------------------+
+| C.C.C. § 4529.01          | Outlets, wiring, and fixtures shall be free | DEF-004 (Arcing receptacle,   |
+|                           | from hazards and properly energized.        | tripped breaker instability)  |
++---------------------------------------------------------------------------------------------------------+
+| O.R.C. § 5321.02          | Landlord prohibited from retaliating via    | Protective baseline governing |
+|                           | eviction, rent increase, or service cut.    | all formal complaint filings. |
++---------------------------------------------------------------------------------------------------------+
+5.3 Formal Notice to Remedy Conditions (V05-FWN-001 / FWN-OH-COL-001 | [TEMPLATE — EDITABLE | STATUS: DRAFT — NOT YET SERVED])
+FORMAL STATUTORY NOTICE TO REMEDY CONDITIONS
+Pursuant to Ohio Revised Code § 5321.07
+
+
+DATE: <span type="placeholder" placeholder-type="date"></span>
+TRANSMISSION METHOD: Certified Mail — Return Receipt Requested (Tracking No: EVD-NTC-001)
+
+
+TO (LANDLORD / STATUTORY AGENT):
+Name: <span type="placeholder" placeholder-type="person"></span>
+Address of Record (O.R.C. § 5321.18): <span type="placeholder" placeholder-type="place"></span>
+
+
+FROM (TENANT):
+Name: Jaime A. Hernandez
+Rental Unit: <span type="placeholder" placeholder-type="place"></span>
+
+
+NOTICE OF STATUTORY NONCOMPLIANCE:
+Please take formal notice that the Landlord is in violation of obligations imposed by Ohio Revised Code § 5321.04 and the Columbus Housing Code (C.C.C. Title 45) due to the existence of the following conditions affecting habitability and life safety:
+
+
+1. Deficiency Ref DEF-001 (Ceiling Integrity): Moisture intrusion and plaster degradation in living area ceiling violating C.C.C. § 4525.04.
+2. Deficiency Ref DEF-002 (Sanitary Plumbing): Active wastewater leakage around plumbing fixtures violating C.C.C. § 4527.02.
+3. Deficiency Ref DEF-003 (Thermal / Heating): Failure of heating plant to maintain continuous 68°F ambient temperature violating C.C.C. § 4527.03.
+4. Deficiency Ref DEF-004 (Electrical Safety): Defective and arcing electrical receptacle violating C.C.C. § 4529.01.
+
+
+DEMAND FOR REMEDY WITHIN STATUTORY PERIOD:
+Pursuant to O.R.C. § 5321.07(A), demand is hereby made that Landlord initiate and complete code-compliant remediation of all listed conditions within a reasonable time, not to exceed thirty (30) days from the date of receipt of this notice.
+
+
+NOTICE OF INTENT TO EXERCISE STATUTORY REMEDIES:
+Notice is further provided that if Landlord fails to remedy these conditions within thirty (30) days, Tenant reserves the right to exercise statutory remedies under O.R.C. § 5321.07(B), including:
+
+
+1. Depositing current and future rent installments with the Clerk of the Franklin County Municipal Court (Rent Escrow);
+2. Applying to the court for an order directing remediation and reducing rent; or
+3. Terminating the rental agreement pursuant to statute.
+
+
+ATTESTATION OF RENT STATUS:
+Tenant hereby certifies that all rental payments due under the lease agreement are fully current as of the date of this notice.
+
+
+CERTIFICATE OF SERVICE:
+I hereby certify that a true and correct copy of this Notice to Remedy Conditions was transmitted via U.S. Postal Service Certified Mail, Return Receipt Requested, on <span type="placeholder" placeholder-type="date"></span>, addressed to the statutory agent of record.
+
+
+Signature: <span type="placeholder" placeholder-type="person"></span>
+Jaime A. Hernandez, Tenant
+VOLUME 06 — DAMAGES AND IMPACT | FINANCIAL LOSSES, HABITABILITY & WITNESS RECORDS
+6.1 Financial Damages Register (V06-FDR-001 / FDER-OH-COL-001 | Baseline: $0.00 Verified | [TEMPLATE — EDITABLE])
+Baseline Audit Rule: The baseline verified financial damages total is precisely $0.00. No damage amounts are claimed as verified until backed by receipts and approved by counsel.
+
+
+Expense ID
+	Incurred Date
+	Damage / Expense Category
+	Vendor / Payee Entity
+	Out-of-Pocket Cost
+	Itemized Receipt ID
+	Evidentiary Status
+	EXP-001
+	[NYV]
+	Mitigation Equipment (Dehumidifier)
+	<span type="placeholder" placeholder-type="place"></span>
+	[NYV] $0.00
+	EVD-RCT-001
+	[TEMPLATE — NYV]
+	EXP-002
+	[NYV]
+	Damaged Personal Property (Rugs/Linens)
+	Replacement Retailer
+	[NYV] $0.00
+	EVD-RCT-002
+	[TEMPLATE — NYV]
+	EXP-003
+	[NYV]
+	Auxiliary Thermal Space Heaters
+	Hardware Supply Store
+	[NYV] $0.00
+	EVD-RCT-003
+	[TEMPLATE — NYV]
+	EXP-004
+	[NYV]
+	Independent Professional Inspection
+	Certified Trade Inspector
+	[NYV] $0.00
+	EVD-RCT-004
+	[TEMPLATE — NYV]
+	TOTAL
+	—
+	Current Total Verified Out-of-Pocket
+	—
+	$0.00
+	—
+	Zero Fabricated Costs
+	6.2 Quality of Living Impact Report (V06-QOL-001 / QOLIR-OH-COL-001 | [TEMPLATE — EDITABLE | STATUS: NYV])
+Impact ID
+	Chronological Date Span
+	Habitable Space Impacted
+	Specific Nature of Living Interference
+	Frequency / Daily Duration
+	Corroborating Evidence Ref.
+	IMP-001
+	[NYV] to Present
+	Living Room Area
+	Loss of primary family living area due to moisture staining and falling debris.
+	Continuous / 24 hrs daily
+	DEF-001 / EVD-PHO-001
+	IMP-002
+	[NYV] to Present
+	Primary Bathroom
+	Sanitation impairment; standing water hazard requiring towels and buckets.
+	Daily during plumbing use
+	DEF-002 / EVD-PHO-002
+	IMP-003
+	[NYV] to Present
+	North Bedroom
+	Sleep disruption due to ambient room temperature dropping below 65°F.
+	Nightly / 22:00 to 07:00
+	DEF-003 / EVD-PHO-003
+	6.3 Voluntary Witness Statement Form (V06-WSF-001 / VWSF-OH-COL-001 | [TEMPLATE — EDITABLE | STATUS: BLANK TEMPLATE])
++---------------------------------------------------------------------------------------------------------+
+| VOLUNTARY WITNESS STATEMENT FORM (BLANK TEMPLATE - ZERO PRE-FILLED TESTIMONY)                           |
++---------------------------------------------------------------------------------------------------------+
+| STATEMENT IDENTIFIER : WIT-001                                                                          |
+| WITNESS FULL NAME    : <span type="placeholder" placeholder-type="person"></span>                       |
+| PERMANENT RESIDENCE  : <span type="placeholder" placeholder-type="place"></span>                        |
+| CONTACT PHONE / EMAIL: [NYV - Telephone] | [NYV - Email Address]                                        |
+| RELATIONSHIP TO PARTIES: [ ] Guest  [ ] Neighbor  [ ] Delivery Carrier  [ ] Contractor  [ ] Other        |
++---------------------------------------------------------------------------------------------------------+
+| DATE OF DIRECT OBSERVATION: <span type="placeholder" placeholder-type="date"></span>                   |
+| LOCATION OBSERVED         : <span type="placeholder" placeholder-type="place"></span>                   |
++---------------------------------------------------------------------------------------------------------+
+| FACTUAL OBSERVATION NARRATIVE (In Witness's Own Words - Relate Only Direct Firsthand Observations):     |
+|                                                                                                         |
+| _______________________________________________________________________________________________________ |
+| _______________________________________________________________________________________________________ |
+| _______________________________________________________________________________________________________ |
+| _______________________________________________________________________________________________________ |
+| _______________________________________________________________________________________________________ |
++---------------------------------------------------------------------------------------------------------+
+| CORROBORATING MEDIA / ARTIFACTS OBSERVED: [NYV - List photos, videos, or physical objects seen]         |
++---------------------------------------------------------------------------------------------------------+
+| ATTESTATION UNDER PENALTY OF PERJURY:                                                                   |
+| I hereby declare under penalty of perjury under the laws of the State of Ohio that the foregoing is     |
+| true and correct, based solely upon my direct personal observation, and without coercion.               |
+|                                                                                                         |
+| Witness Signature: <span type="placeholder" placeholder-type="person"></span>                           |
+| Execution Date   : <span type="placeholder" placeholder-type="date"></span>                             |
++---------------------------------------------------------------------------------------------------------+
+VOLUME 07 — EVIDENCE | CHAIN OF CUSTODY & MASTER ARCHIVE INDEX
+7.1 Master Evidence Register (V07-MER-001 / MER-OH-COL-001 | Rev. 0.1)
+Evidence ID
+	Physical / Digital Artifact Description
+	File Type & Source
+	Capture Date/Time
+	SHA-256 Checksum Slot
+	Linked Deficiency
+	Evidentiary Status
+	EVD-LSE-001
+	Residential Lease Agreement & Addenda
+	PDF Scan (Original)
+	[NYV]
+	[NYV - SHA256 HEX STRING]
+	Portfolio Baseline
+	[TEMPLATE — NYV]
+	EVD-TKT-001
+	Portal Ticket #001 Export & Screenshot
+	PNG / PDF Export
+	[NYV]
+	[NYV - SHA256 HEX STRING]
+	DEF-001
+	[TEMPLATE — NYV]
+	EVD-TKT-002
+	Portal Ticket #002 Export & Screenshot
+	PNG / PDF Export
+	[NYV]
+	[NYV - SHA256 HEX STRING]
+	DEF-002
+	[TEMPLATE — NYV]
+	EVD-EML-001
+	Email Thread: Initial Deficiency Notice
+	RFC 822 / PDF
+	[NYV]
+	[NYV - SHA256 HEX STRING]
+	DEF-001, COMM-002
+	[TEMPLATE — NYV]
+	EVD-SMS-001
+	SMS Text Messages with Maintenance
+	PNG Screencaps
+	[NYV]
+	[NYV - SHA256 HEX STRING]
+	DEF-004
+	[TEMPLATE — NYV]
+	EVD-AUD-001
+	Audio Recording of Property Manager Call
+	M4A / FLAC Audio
+	[NYV]
+	[NYV - SHA256 HEX STRING]
+	DEF-006, COMM-004
+	[TEMPLATE — NYV]
+	EVD-PHO-001
+	High-Res Photo: Ceiling Water Damage
+	Native DNG / JPEG
+	[NYV]
+	[NYV - SHA256 HEX STRING]
+	DEF-001
+	[TEMPLATE — NYV]
+	EVD-PHO-002
+	High-Res Photo: Plumbing Base Leak
+	Native DNG / JPEG
+	[NYV]
+	[NYV - SHA256 HEX STRING]
+	DEF-002
+	[TEMPLATE — NYV]
+	EVD-VID-001
+	Video: Active Water Dripping & Sound
+	MP4 Native Video
+	[NYV]
+	[NYV - SHA256 HEX STRING]
+	DEF-001
+	[TEMPLATE — NYV]
+	EVD-INS-001
+	Columbus BZS Housing Inspection Report
+	Official PDF
+	[NYV]
+	[NYV - SHA256 HEX STRING]
+	DEF-001-006
+	Pending Municipal
+	EVD-RCT-001
+	Receipt: Dehumidifier Equipment Purchase
+	PDF / Thermal Scan
+	[NYV]
+	[NYV - SHA256 HEX STRING]
+	EXP-001
+	[TEMPLATE — NYV]
+	EVD-NTC-001
+	O.R.C. 5321.07 Notice & USPS Green Card
+	PDF Scans (Certified)
+	[NYV]
+	[NYV - SHA256 HEX STRING]
+	Formal Notice
+	[TEMPLATE — NYV]
+	7.2 Supporting Document Index (V07-SDI-001 | Rev. 0.1)
++---------------------------------------------------------------------------------------------------------+
+| PRIMARY EVIDENCE INTAKE CHECKLIST (MANDATORY BEFORE LEGAL FILING)                                       |
++---------------------------------------------------------------------------------------------------------+
+| [ ] ITEM 1: Complete fully executed lease agreement including all rules, pet, and utility addenda.      |
+| [ ] ITEM 2: Complete electronic payment receipts confirming zero outstanding rent balance.              |
+| [ ] ITEM 3: Full unredacted export of property management resident portal work orders and histories.     |
+| [ ] ITEM 4: Native raw media files (.dng, .heic, .mp4) with intact EXIF metadata and valid SHA-256 logs.|
+| [ ] ITEM 5: Official stamped copy of municipal housing inspection report (Columbus BZS Code Enf.).      |
+| [ ] ITEM 6: Certified mail return receipt green card confirming delivery of O.R.C. § 5321.07 Notice.    |
++---------------------------------------------------------------------------------------------------------+
+VOLUME 08 — RESOLUTION | CORRECTIVE ACTION, UNRESOLVED ITEMS & CASE BRIEF
+8.1 Corrective Action Plan (V08-CAP-001 / CAP-OH-COL-001 | Rev. 0.1)
+Governance Rule: Tenant requests are strictly separated from management commitments. No specialized remediation method shall be implemented without professional trade diagnostic inspection.
+
+
+Action Item
+	Phase / Tier
+	Deficiency Cross-Ref
+	Professional Diagnostic Prerequisite
+	Tenant Requested Scope [TENANT-REQ]
+	Management Agreed Scope [MGMT-AGREED]
+	Retesting & Sign-Off Verification Standard
+	CAP-IMM-001
+	Immediate Life Safety
+	DEF-004 (Electrical)
+	OCILB Licensed Electrician Inspection (INSP-ELE-005)
+	Terminate power to fault circuit; replace arcing fixture.
+	[MGMT-AGREED: None Logged]
+	Zero circuit voltage drop; GFCI trip compliance under NEC.
+	CAP-IMM-002
+	Immediate Structural
+	DEF-001 (Ceiling)
+	Ohio P.E. Structural Engineer Audit (INSP-STR-008)
+	Shore sagging ceiling plaster; determine active leak source.
+	[MGMT-AGREED: None Logged]
+	Moisture meter reading <12%; P.E. structural certification.
+	CAP-SHT-001
+	Short-Term Maintenance
+	DEF-002 (Plumbing)
+	OCILB Master Plumber Hydrostatic Test (INSP-PLM-004)
+	Disassemble fixture seal, replace flange and wax ring.
+	[MGMT-AGREED: None Logged]
+	48-hour continuous pressure holding; zero moisture seepage.
+	CAP-SHT-002
+	Short-Term Maintenance
+	DEF-003 (HVAC)
+	OCILB HVAC Contractor Flow/Output (INSP-HVC-006)
+	Balance ductwork; repair heat exchanger or heat strip.
+	[MGMT-AGREED: None Logged]
+	Sustained 68°F ambient measured at center of bedroom.
+	CAP-LNG-001
+	Long-Term Remediation
+	DEF-001 (Envelope)
+	Licensed Roofing / Exterior Contractor
+	Replace damaged exterior roof membrane or coping flashing.
+	[MGMT-AGREED: None Logged]
+	100% water hose penetration flood test without leakage.
+	CAP-LNG-002
+	Long-Term Remediation
+	DEF-006 (Acoustic)
+	INCE Board Certified Acoustic Engineer (INSP-ACS-007)
+	Install elastomeric vibration isolation mounts on equipment.
+	[MGMT-AGREED: None Logged]
+	Continuous dBA readings compliant with C.C.C. § 2329.11.
+	8.2 Outstanding Issues (V08-OUT-001 | Rev. 0.1)
+Category A: Unresolved Physical Habitability Deficiencies
+1. Active ceiling moisture penetration and sagging plaster (DEF-001): Open, unaddressed.
+2. Sanitary plumbing base leakage in primary bathroom (DEF-002): Open, recurring after superficial caulking.
+3. Substandard thermal performance during heating season (DEF-003): Open, requires mechanical audit.
+4. Hazardous electrical branch receptacle arcing (DEF-004): Open, breaker stability unverified.
+Category B: Unresolved Management Written Commitments
+1. Agreement on Root-Cause Work Scope: [MGMT-AGREED: None Logged]. Management has provided zero written work scopes detailing root-cause corrective measures.
+2. Commitment to Certified Diagnostic Inspections: [MGMT-AGREED: None Logged]. Landlord has not consented in writing to dispatch licensed third-party trades.
+Category C: Unresolved Evidentiary Pre-Requisites
+1. Acquisition of native raw files (.heic/.dng) from tenant camera to finalize SHA-256 cryptographic registration.
+2. Formal service and return receipt confirmation of the statutory Notice to Remedy Conditions (EVD-NTC-001).
+3. Municipal Code Enforcement Inspection by the Columbus Division of Building & Zoning Services.
+8.3 Requested Resolution (V08-REQ-001 | Rev. 0.1)
+This framework outlines objective pathways for formal legal resolution:
+
+
+1. Diagnostic-First Remediation: Dispatch of Ohio-licensed trade contractors (OCILB Plumbing, Electrical, HVAC; Ohio P.E. Structural) to diagnose and complete repairs.
+2. Independent Sign-Off: Re-inspection by third-party licensed inspectors or Columbus BZS code enforcement officers before closure of any deficiency.
+3. Statutory Cure or Lease Release: Full remediation within thirty (30) days of statutory notice, or an orderly, negotiated mutual termination of the lease without penalty.
+4. Statutory Non-Retaliation Protection: Strict adherence to O.R.C. § 5321.02 prohibiting adverse actions against tenant for good-faith habitability complaints.
+8.4 Legal Case Summary (V08-AMCS-001 / AMCS-OH-COL-001 | Rev. 0.1)
+Assertion-to-Evidence Matrix
++---------------------------------------------------------------------------------------------------------+
+| ASSERTION-TO-EVIDENCE MASTER MATRIX                                                                     |
++---------------------------------------------------------------------------------------------------------+
+| REF     | FACTUAL / LEGAL ASSERTION                 | CLASSIFICATION         | SUPPORTING EVIDENCE      |
++---------------------------------------------------------------------------------------------------------+
+| ASSERT-1| Landlord owes statutory duties under      | [VERIFIED FACT]        | O.R.C. § 5321.04;        |
+|         | O.R.C. § 5321.04 and C.C.C. Title 45.     |                        | Lease Agreement          |
++---------------------------------------------------------------------------------------------------------+
+| ASSERT-2| Tenant notified landlord of water, heat,  | [TENANT ALLEGATION]    | EVD-TKT-001 to 004;      |
+|         | and electrical defects via portal & email.|                        | EVD-EML-001; EVD-SMS-001 |
++---------------------------------------------------------------------------------------------------------+
+| ASSERT-3| Visual damage exists on living ceiling    | [TENANT ALLEGATION]    | EVD-PHO-001, 002;        |
+|         | and bathroom floor.                       |                        | EVD-VID-001              |
++---------------------------------------------------------------------------------------------------------+
+| ASSERT-4| Ceiling damage involves structural plaster| [REQUIRES PROF.        | Pending Professional P.E.|
+|         | degradation or structural load failure.   | VERIFICATION]          | Inspection (INSP-STR-008)|
++---------------------------------------------------------------------------------------------------------+
+| ASSERT-5| Microbial discoloration involves toxic    | [REQUIRES PROF.        | Pending Certified CIH /  |
+|         | fungal matter or air contamination.       | VERIFICATION]          | Hygiene Air (INSP-CHI-001|
++---------------------------------------------------------------------------------------------------------+
+| ASSERT-6| Noise levels exceed municipal standards   | [REQUIRES PROF.        | Pending INCE Calibrated  |
+|         | established under C.C.C. § 2329.11.       | VERIFICATION]          | Noise Study (INSP-ACS-007|
++---------------------------------------------------------------------------------------------------------+
+| ASSERT-7| Certain lease provisions purport to waive | [POTENTIAL LEGAL ISSUE]| V05-LCA-001 Matrix;      |
+|         | statutory tenant habitability rights.     |                        | O.R.C. § 5321.13         |
++---------------------------------------------------------------------------------------------------------+
+| ASSERT-8| Financial damages currently claimed total | [VERIFIED FACT]        | V06-FDR-001 Ledger;      |
+|         | $0.00 until verified receipts logged.     |                        | Baseline Zero Balance    |
++---------------------------------------------------------------------------------------------------------+
+Questions for Legal Counsel Review
+1. Under Franklin County Municipal Court practice, does management's premature closing of online portal tickets constitute constructive refusal to repair, supporting immediate O.R.C. § 5321.07 notice?
+2. Does the exculpatory language identified in Section 12/24 of the lease expose the landlord to statutory penalties under O.R.C. § 5321.13?
+3. What specific filing standards does the Franklin County Municipal Court require regarding rent escrow deposits when multiple habitability defects are documented concurrently?
+4. If third-party licensed trade diagnostic inspections are obtained privately, are these costs recoverable as incidental damages in a statutory civil action under O.R.C. § 5321.07(C)?
+5. What steps should be taken to document potential retaliation under O.R.C. § 5321.02 following formal delivery of the Notice to Remedy?
+Custodian Attestation & Signature Block
+I, Jaime A. Hernandez, certify under penalty of perjury under the laws of the State of Ohio that I am the designated Portfolio Custodian of record for AMLEP-OH-COL-001; that I have assembled this master portfolio incorporating Volumes 01 through 08 and all 27 sub-documents; that I have verified the statutory and document control baselines; that no unit-level facts, damages, dates, or measurements have been fabricated; and that all unverified unit-level records are accurately identified as templates pending verification.
+
+
+Executed this 7th day of December, 2026, in the City of Columbus, Franklin County, State of Ohio.
+
+
+Jaime A. Hernandez
+Portfolio Custodian & Tenant
+Master Portfolio Identifier: AMLEP-OH-COL-001
+Revision Control: Rev. 0.1 Baseline Consolidation

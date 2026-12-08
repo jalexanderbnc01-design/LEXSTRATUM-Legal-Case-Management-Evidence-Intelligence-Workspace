@@ -1,0 +1,591 @@
+﻿APARTMENT MAINTENANCE INCIDENT TIMELINE — CHRONOLOGICAL FACTUAL RECORD
+Master Chronology, Monthly Incident Logs, and Milestone Event Tracking Ledger
+DOCUMENT CONTROL & METADATA BLOCK
+Parameter
+	Specification & Attribution
+	Document Title
+	APARTMENT MAINTENANCE INCIDENT TIMELINE — CHRONOLOGICAL FACTUAL RECORD
+	Subtitle
+	Master Chronology, Monthly Incident Logs, and Milestone Event Tracking Ledger
+	Document ID
+	AMIT-OH-COL-001
+	Revision Number
+	Rev. 0.1 (Initial Baseline Chronology)
+	Parent Portfolio Reference
+	Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001)
+	Companion Cross-References
+	APCA-OH-COL-001 | MDR-OH-COL-001 | PER-OH-COL-001 | AECD-OH-COL-001 | MCR-OH-COL-001
+	Creation Date
+	December 7, 2026
+	Last Updated Date
+	December 7, 2026
+	Jurisdiction
+	City of Columbus, Franklin County, State of Ohio, United States
+	Tenant / Custodian Name
+	Jaime A. Hernandez
+	Property Address / Unit
+	[Not Yet Verified / Blank]
+	Management / Ownership
+	[Not Yet Verified / Blank]
+	Scope & Integrity Notice
+	NON-CERTIFIED TENANT CHRONOLOGICAL RECORD. Establishes a strict factual sequence of physical observations, maintenance submissions, management actions, and third-party interventions. Zero dates, timestamps, or incident narratives are fabricated. All unverified fields remain designated as Not Yet Verified (NYV) or blank pending EXIF, digital portal, or postal confirmation.
+	SECTION 1.0 — CHRONOLOGY GOVERNANCE, MILESTONE CATEGORIES, AND NON-FABRICATION RULES
+1.1 Anti-Fabrication & Temporal Precision Governance
+1. Strict Temporal Grounding: No event, time interval, or inspection date may be simulated, estimated, or populated without objective source corroboration. If an exact start or end time cannot be definitively established via digital metadata or formal records, the field must remain marked as Not Yet Verified (NYV) or left blank.
+2. Evidentiary Triangulation Standards:
+   * Verified Fact [VF]: Events corroborated by verifiable third-party or digital records, including camera EXIF exchangeable image files, maintenance portal transaction logs, carrier-tracked postal deliveries, certified mail return receipts (USPS Form 3811), or municipal municipal inspection reports.
+   * Personal Observation [PO]: Direct sensory perceptions, verbal interactions, or unrecorded visual observations noted contemporaneously by Tenant Jaime A. Hernandez.
+   * Unverified Assumption / Not Yet Verified [UA / NYV]: Pending details requiring external validation, utility log reconciliation, or third-party discovery.
+1.2 Significant Milestone Event Categories (Standardized Classification Codes)
+* [MS-01] FIRST OBSERVATION OF A DEFICIENCY: Initial physical detection of structural, mechanical, plumbing, electrical, moisture, acoustic, or life-safety irregularities. Establishes baseline defect existence.
+* [MS-02] INITIAL MAINTENANCE REQUEST: First formal transmission of written notice, online work order submission, or portal communication requesting landlord remediation.
+* [MS-03] REPEATED MAINTENANCE REQUESTS: Follow-up communications, secondary tickets, or formal escalations citing continued non-performance or recurrence of an active defect.
+* [MS-04] MAINTENANCE VISITS: Physical entry into the leased premises by landlord employees, management representatives, or third-party contractors. Records compliance with statutory 24-hour advance written notice per Ohio Revised Code (O.R.C.) § 5321.04(A)(8).
+* [MS-05] UNSUCCESSFUL REPAIRS: Attempted corrections resulting in incomplete repair, superficial cosmetic concealment, improper materials, or functional re-failure.
+* [MS-06] FORMAL WRITTEN NOTICES: Service of statutory demand letters, notices to remedy condition pursuant to O.R.C. § 5321.07, or formal certified mailings initiating statutory cure periods.
+* [MS-07] INDEPENDENT INSPECTIONS: Formal onsite evaluations executed by City of Columbus Department of Building and Zoning Services (BZS) Code Enforcement, Columbus Public Health, structural engineers, or licensed independent trade professionals.
+* [MS-08] FINAL RESOLUTION: Physical correction verified through formal re-inspection, testing, and standardized Before/After photographic comparison logged in PER-OH-COL-001.
+SECTION 2.0 — SIGNIFICANT MILESTONE SUMMARY INDEX (AT-A-GLANCE TRACKER)
+Milestone Code
+	Significant Event Type
+	Event ID Ref.
+	Date
+	Related Deficiency ID
+	Related Comm / Evidence ID
+	Verification Status
+	[MS-01]
+	First Observation of Deficiency
+	EVT-001
+	[NYV]
+	DEF-[NYV]
+	EVID-[NYV] / PER-[NYV]
+	☐ [VF]  ☐ [PO]  ☒ [NYV]
+	[MS-02]
+	Initial Maintenance Request
+	EVT-002
+	[NYV]
+	DEF-[NYV]
+	COMM-[NYV] / MCR-[NYV]
+	☐ [VF]  ☐ [PO]  ☒ [NYV]
+	[MS-03]
+	Repeated Maintenance Request
+	EVT-004
+	[NYV]
+	DEF-[NYV]
+	COMM-[NYV] / MCR-[NYV]
+	☐ [VF]  ☐ [PO]  ☒ [NYV]
+	[MS-04]
+	Maintenance Entry / Visit
+	EVT-005
+	[NYV]
+	DEF-[NYV]
+	EVID-[NYV] / NOTICE-[NYV]
+	☐ [VF]  ☐ [PO]  ☒ [NYV]
+	[MS-05]
+	Unsuccessful Repair / Recurrence
+	EVT-006
+	[NYV]
+	DEF-[NYV]
+	PHOTO-POST-[NYV]
+	☐ [VF]  ☐ [PO]  ☒ [NYV]
+	[MS-06]
+	Formal Statutory Notice (O.R.C. § 5321.07)
+	EVT-008
+	[NYV]
+	DEF-[NYV]
+	COMM-[NYV] / USPS-[NYV]
+	☐ [VF]  ☐ [PO]  ☒ [NYV]
+	[MS-07]
+	Independent Municipal / Trade Inspection
+	EVT-010
+	[NYV]
+	DEF-[NYV]
+	RPT-[NYV] / BZS-311-[NYV]
+	☐ [VF]  ☐ [PO]  ☒ [NYV]
+	[MS-08]
+	Final Resolution & Sign-Off
+	EVT-012
+	[NYV]
+	DEF-[NYV]
+	PHOTO-RESOLV-[NYV]
+	☐ [VF]  ☐ [PO]  ☒ [NYV]
+	SECTION 3.0 — CONSOLIDATED MASTER CHRONOLOGY (ALL EVENTS IN SEQUENCE)
+Event ID
+	Date
+	Start Time
+	End Time
+	Event Category
+	Description
+	Location
+	Persons Involved
+	Related Deficiency
+	Supporting Evidence
+	Management Notification
+	Management Response
+	Immediate Impact
+	Follow-Up Action
+	Verification Status
+	EVT-001
+	[NYV]
+	[NYV]
+	[NYV]
+	[MS-01] First Observation
+	[Baseline entry pending factual event input]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	PHOTO-PRE-[NYV]
+	Pending [MS-02]
+	[NYV]
+	[NYV]
+	Log formal maintenance request
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-002
+	[NYV]
+	[NYV]
+	[NYV]
+	[MS-02] Initial Request
+	[Initial maintenance ticket submission log]
+	[NYV]
+	Jaime A. Hernandez, Property Mgr [NYV]
+	DEF-[NYV]
+	COMM-001 (Portal Receipt)
+	Portal Ticket #[NYV]
+	Acknowledged / Pending dispatch
+	Habitability / Utility impact [NYV]
+	Monitor 72-hour operational window
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-003
+	[NYV]
+	[NYV]
+	[NYV]
+	Routine Follow-Up
+	[Inquiry regarding scheduled service window]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	COMM-002 (Email Log)
+	Email inquiry sent
+	No response received / [NYV]
+	Continued tenant inconvenience
+	Issue secondary formal request
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-004
+	[NYV]
+	[NYV]
+	[NYV]
+	[MS-03] Repeated Request
+	[Escalated ticket for continuing active condition]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	COMM-003 (Portal Ticket)
+	Escalated Ticket #[NYV]
+	Scheduled visit confirmed [NYV]
+	Ongoing loss of normal use
+	Verify 24-hr statutory entry notice
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-005
+	[NYV]
+	[NYV]
+	[NYV]
+	[MS-04] Maintenance Visit
+	[Onsite contractor entry and inspection log]
+	[NYV]
+	Technician [NYV], Jaime A. Hernandez
+	DEF-[NYV]
+	Work Order Slip #[NYV]
+	24-Hr Entry Notice #[NYV]
+	Work performed / Part requested
+	Disruption to quiet enjoyment
+	Inspect work quality and verify cure
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-006
+	[NYV]
+	[NYV]
+	[NYV]
+	[MS-05] Unsuccessful Repair
+	[Re-failure of repaired item or superficial patch]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	PHOTO-POST-001
+	Written notice to leasing office
+	Denial / Work order closed in portal
+	Defect active / Potential safety hazard
+	Prepare statutory cure notice
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-007
+	[NYV]
+	[NYV]
+	[NYV]
+	Photographic Audit
+	[Systematic photographic documentation session]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	PER-OH-COL-001 Series
+	Formal file transmission
+	[NYV]
+	Evidentiary documentation
+	Compile comprehensive notice package
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-008
+	[NYV]
+	[NYV]
+	[NYV]
+	[MS-06] Formal Written Notice
+	[Statutory notice served pursuant to O.R.C. § 5321.07]
+	[NYV]
+	Jaime A. Hernandez, Landlord [NYV]
+	DEF-[NYV]
+	USPS Form 3811 (Return Receipt)
+	Certified Mail Tracking #[NYV]
+	Statutory cure period commenced
+	Ongoing contractual default
+	Calculate 30-day municipal deadline
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-009
+	[NYV]
+	[NYV]
+	[NYV]
+	Cure Window Audit
+	[Inspection of defect at conclusion of notice period]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	EVID-008 (Site Log)
+	Formal reminder letter sent
+	No remedial action taken / [NYV]
+	Substantial non-compliance
+	File formal City 311 inspection
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-010
+	[NYV]
+	[NYV]
+	[NYV]
+	[MS-07] Independent Inspection
+	[City BZS Code Enforcement / Health Dept inspection]
+	[NYV]
+	Municipal Inspector [NYV], Tenant
+	DEF-[NYV]
+	City Inspection Report #[NYV]
+	Notice of Violation served
+	Landlord cited for code non-compliance
+	Official municipal citation issued
+	Monitor code enforcement re-check
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-011
+	[NYV]
+	[NYV]
+	[NYV]
+	Remediation Overhaul
+	[Contractor major repair / code compliance work]
+	[NYV]
+	Licensed Contractor [NYV], Tenant
+	DEF-[NYV]
+	Contractor Invoice / Slip #[NYV]
+	Pre-entry compliance notice
+	Work completed under permit [NYV]
+	Restoration of mechanical/structural integrity
+	Perform post-remediation audit
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-012
+	[NYV]
+	[NYV]
+	[NYV]
+	[MS-08] Final Resolution
+	[Formal physical verification and photographic sign-off]
+	[NYV]
+	Jaime A. Hernandez, Property Mgr [NYV]
+	DEF-[NYV]
+	PHOTO-RESOLV-001
+	Final closeout notification
+	Official mutual sign-off
+	Complete remediation of defect
+	Archive baseline record in portfolio
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	SECTION 4.0 — MONTHLY TIMELINE SECTIONS (EXPANDABLE MONTHLY LOG BLOCKS)
+4.1 Monthly Section — Month 01: [Not Yet Verified — Initial Tenancy Month]
+Monthly Summary Header
+* Monthly Identification: Month 01 of Tenancy ([NYV — Enter Month & Year])
+* Total Events Logged: [NYV]
+* New Deficiencies Observed: [NYV]
+* Maintenance Requests Submitted: [NYV]
+* Management Responses Received: [NYV]
+* Highlighted Milestones Occurring This Month: [NYV]
+
+
+Event ID
+	Date
+	Start Time
+	End Time
+	Event Category
+	Description
+	Location
+	Persons Involved
+	Related Deficiency
+	Supporting Evidence
+	Management Notification
+	Management Response
+	Immediate Impact
+	Follow-Up Action
+	Verification Status
+	EVT-M01-001
+	[NYV]
+	[NYV]
+	[NYV]
+	[MS-01] First Observation
+	[Pending observation input]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	PHOTO-[NYV]
+	[NYV]
+	[NYV]
+	[NYV]
+	Log formal request
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-M01-002
+	[NYV]
+	[NYV]
+	[NYV]
+	[MS-02] Initial Request
+	[Pending submission input]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	COMM-[NYV]
+	Portal Ticket #[NYV]
+	[NYV]
+	[NYV]
+	Monitor portal receipt
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-M01-003
+	[NYV]
+	[NYV]
+	[NYV]
+	Routine Log
+	[Pending follow-up input]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	COMM-[NYV]
+	Email Log #[NYV]
+	[NYV]
+	[NYV]
+	Check response time
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-M01-004
+	[NYV]
+	[NYV]
+	[NYV]
+	[MS-04] Maintenance Visit
+	[Pending service visit input]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	Service Slip #[NYV]
+	Notice #[NYV]
+	[NYV]
+	[NYV]
+	Verify repair quality
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	4.2 Monthly Section — Month 02: [Not Yet Verified — Secondary Tenancy Month]
+Monthly Summary Header
+* Monthly Identification: Month 02 of Tenancy ([NYV — Enter Month & Year])
+* Total Events Logged: [NYV]
+* New Deficiencies Observed: [NYV]
+* Maintenance Requests Submitted: [NYV]
+* Management Responses Received: [NYV]
+* Highlighted Milestones Occurring This Month: [NYV]
+
+
+Event ID
+	Date
+	Start Time
+	End Time
+	Event Category
+	Description
+	Location
+	Persons Involved
+	Related Deficiency
+	Supporting Evidence
+	Management Notification
+	Management Response
+	Immediate Impact
+	Follow-Up Action
+	Verification Status
+	EVT-M02-001
+	[NYV]
+	[NYV]
+	[NYV]
+	[MS-03] Repeated Request
+	[Pending recurring defect log]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	COMM-[NYV]
+	Portal Ticket #[NYV]
+	[NYV]
+	[NYV]
+	Escalate to manager
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-M02-002
+	[NYV]
+	[NYV]
+	[NYV]
+	[MS-05] Unsuccessful Repair
+	[Pending re-failure log]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	PHOTO-[NYV]
+	Written notice
+	[NYV]
+	[NYV]
+	Document defect state
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-M02-003
+	[NYV]
+	[NYV]
+	[NYV]
+	Routine Log
+	[Pending direct contact log]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	COMM-[NYV]
+	Phone record / Email
+	[NYV]
+	[NYV]
+	Note conversation
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-M02-004
+	[NYV]
+	[NYV]
+	[NYV]
+	Notice Preparation
+	[Pending legal audit entry]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	DRAFT-NOT-001
+	Draft formal notice
+	[NYV]
+	[NYV]
+	Review O.R.C. § 5321.07
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	4.3 Monthly Section — Month 03 / Current Cycle (December 2026 — Baseline Framework Initialization)
+Monthly Summary Header
+* Monthly Identification: December 2026 (Framework Initialization Baseline)
+* Total Events Logged: [NYV]
+* New Deficiencies Observed: [NYV]
+* Maintenance Requests Submitted: [NYV]
+* Management Responses Received: [NYV]
+* Highlighted Milestones Occurring This Month: Baseline Initialization (Zero property incidents fabricated)
+
+
+Event ID
+	Date
+	Start Time
+	End Time
+	Event Category
+	Description
+	Location
+	Persons Involved
+	Related Deficiency
+	Supporting Evidence
+	Management Notification
+	Management Response
+	Immediate Impact
+	Follow-Up Action
+	Verification Status
+	EVT-M03-001
+	[NYV]
+	[NYV]
+	[NYV]
+	Framework Baseline
+	Master timeline register established
+	[NYV]
+	Jaime A. Hernandez
+	MDR-OH-COL-001
+	AMLEP-OH-COL-001
+	Portfolio Initialized
+	Framework active
+	Structure defined
+	Populate active logs
+	☒ [VF] ☐ [PO] ☐ [NYV]
+	EVT-M03-002
+	[NYV]
+	[NYV]
+	[NYV]
+	Routine Entry
+	[Live field awaiting tenant log]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	[NYV]
+	[NYV]
+	[NYV]
+	[NYV]
+	[NYV]
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-M03-003
+	[NYV]
+	[NYV]
+	[NYV]
+	Routine Entry
+	[Live field awaiting tenant log]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	[NYV]
+	[NYV]
+	[NYV]
+	[NYV]
+	[NYV]
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	EVT-M03-004
+	[NYV]
+	[NYV]
+	[NYV]
+	[MS-06] Formal Notice
+	[Awaiting certified mail tracking]
+	[NYV]
+	Jaime A. Hernandez
+	DEF-[NYV]
+	Certified Mail Slip
+	Pending service
+	[NYV]
+	[NYV]
+	Monitor delivery log
+	☐ [VF] ☐ [PO] ☒ [NYV]
+	SECTION 5.0 — CUSTODIAN ATTESTATION & CHRONOLOGICAL INTEGRITY SIGN-OFF
+5.1 Factual Precision & Non-Fabrication Attestation
+I, Jaime A. Hernandez, hereby attest under penalty of misrepresentation that:
+
+
+1. The chronological entries, milestone allocations, and observational notes set forth in this document (AMIT-OH-COL-001) represent an objective factual record of events, physical observations, and communications associated with my tenancy in Columbus, Ohio.
+2. No dates, start/end timestamps, work order submissions, inspector citations, or contractor interventions have been invented, backfilled, or artificially generated.
+3. All parameters lacking empirical verification via EXIF data, signed receipts, postal records, or digital transmission logs remain explicitly marked as Not Yet Verified (NYV) or blank until verified.
+4. Entries marked Verified Fact [VF] are supported by corroborated documentation referenced in companion ledgers (MDR-OH-COL-001, PER-OH-COL-001, MCR-OH-COL-001), while entries marked Personal Observation [PO] reflect direct contemporaneous sensory observations.
+5.2 Formal Sign-Off
+Tenant / Document Custodian:
+
+
+Signature: _____________________________________
+Name: Jaime A. Hernandez
+Document Role: Tenant / Custodian of Records
+Revision Attested: Rev. 0.1 (Baseline Master Chronology)
+Attestation Date: December 7, 2026
+Jurisdiction: City of Columbus, Franklin County, State of Ohio
+
+
+Independent Witness / Legal Representative Review (Optional):
+
+
+Signature: _____________________________________
+Name: Person
+Title / Organization: Person
+Review Date: Date

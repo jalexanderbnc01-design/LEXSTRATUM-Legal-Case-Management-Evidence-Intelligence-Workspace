@@ -1,0 +1,247 @@
+﻿QUALITY OF LIVING IMPACT REPORT — ORDINARY RESIDENTIAL USE & HABITABILITY LOG
+Structured Impact Register, Functional Impairment Analysis, and Periodic Roll-Up Summaries
+Document Control & Evidentiary Metadata
+* Document ID: QOLIR-OH-COL-001
+* Revision Number: Rev. 0.1 (Initial Baseline Log — Zero Fabricated Incidents)
+* Parent Portfolio Reference: Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001)
+* Companion Cross-References: APCA-OH-COL-001 | MDR-OH-COL-001 | PER-OH-COL-001 | AECD-OH-COL-001 | MCR-OH-COL-001 | AMIT-OH-COL-001 | MRA-OH-COL-001 | NVOR-OH-COL-001 | RHSOR-OH-COL-001 | LCAT-OH-COL-001 | HCCRA-OH-COL-001 | FWN-OH-COL-001 | FDER-OH-COL-001
+* Creation Date: December 7, 2026
+* Last Updated Date: December 7, 2026
+* Jurisdiction: City of Columbus, Franklin County, State of Ohio, United States
+* Resident / Custodian Name: Jaime A. Hernandez
+* Property Address / Unit: Place
+
+
+MANDATORY EVIDENTIARY & SCOPE DISTINCTION NOTICE: This report records factual, contemporaneous observations of how documented apartment maintenance deficiencies affect ordinary residential use and daily activities. In strict compliance with evidentiary provenance rules: (1) Entries document personal functional experiences and objective environmental disruptions (such as restricted room access, inoperable appliances, acoustic intrusion, or thermal deviation) and DO NOT constitute clinical medical diagnoses, psychological evaluations, or certified financial/legal damages conclusions; (2) Any medical conclusions must come exclusively from a licensed healthcare provider, and any financial recoverability determinations are segregated into FDER-OH-COL-001 for licensed Ohio legal review; and (3) Zero incidents, dates, durations, or metrics have been fabricated—all baseline fields are initialized cleanly as [NYV] / 0 pending field entry.
+SECTION 1.0 — METHODOLOGY, SEVERITY SCALE & EVIDENTIARY DISTINCTION STANDARDS
+1.1 Factual vs. Clinical/Financial Separation Protocol
+To preserve admissibility and evidentiary integrity in housing arbitration, administrative code enforcement proceedings, or judicial escrow actions, this log strictly distinguishes subjective experience, functional disruption, clinical findings, and monetary assessments:
+
+
+* Personal Functional Experience ([FUNC-EXP]): Records objective, observable facts concerning the disruption of ordinary residential activities (e.g., specific start/stop times of acoustic disturbances, inability to access a designated room, inoperable plumbing/appliances, or recorded temperature deviations).
+* Medical / Clinical Boundary: Residents are not clinical evaluators. Self-diagnosed conditions (such as clinical insomnia, depression, or respiratory illness) are strictly barred. If physical symptoms or sleep deprivation prompt a resident to seek professional medical attention, the log shall record only the objective occurrence and date of clinical consultations, citing external medical documentation under separate professional cover.
+* Financial / Legal Segregation: Documented hours dedicated to mitigation, administrative ticketing, or monitoring vendor access reflect purely operational time burdens. No hourly wage multipliers or statutory damages assertions may be entered within this document; all financial claims and recovery valuations are segregated into the Financial Damages & Expense Register (FDER-OH-COL-001).
+1.2 Standardized Severity Classification Rubric
+Impact events are categorized into four standardized functional severity tiers:
+
+
+* SEV-1 (Minor Inconvenience): Slight disruption to normal routines. Core room functions and utilities remain accessible; workaround is immediate, non-burdensome, and involves no meaningful environmental stress.
+* SEV-2 (Moderate Functional Impairment): Measurable interruption to essential daily routines (sleep window, remote employment tasks, academic coursework, or cooking/laundry access). Workarounds require schedule adjustments, partial relocations within the premises, or temporary physical accommodations.
+* SEV-3 (Substantial Loss of Use): Significant impairment or partial loss of use of a primary living area (bedroom, home office, primary bathroom) or essential utility (heat, hot water, functioning drainage, quiet enjoyment). Major disruption to health, restorative sleep, or occupational performance.
+* SEV-4 (Severe Habitability Disruption): Complete functional deprivation of a primary living/sleeping area or total failure of essential life-safety/sanitation utilities (e.g., active uncontrolled flooding, raw sewage backup, prolonged freezing temperatures, or intolerable acoustic/vibrational intrusion). Necessitates immediate emergency mitigation, room evacuation, or off-site relocation.
+SECTION 2.0 — MASTER QUALITY OF LIVING IMPACT REGISTER
+Impact ID
+	Date
+	Duration
+	Related Deficiency ID
+	Activity Affected
+	Objective Description ([FUNC-EXP])
+	Frequency
+	Severity
+	Supporting Evidence
+	Actions Taken
+	Resolution Status
+	QOL-001
+	[NYV — YYYY-MM-DD]
+	[NYV — Hours/Min]
+	[MDR-OH-COL-001 ID / HS-### — NYV]
+	Sleep Disruption
+	[FUNC-EXP] Contemporaneous record of interrupted sleep window resulting from physical environmental factors (e.g., nocturnal HVAC mechanical vibration, plumbing water hammer, thermal fluctuations, active leak response). Segregated strictly from clinical sleep disorder diagnoses.
+	☐ Isolated☐ Intermittent☐ Daily☐ Continuous[NYV]
+	☐ SEV-1☐ SEV-2☐ SEV-3☐ SEV-4[NYV]
+	[PER-OH-COL-001 Audio/Video ID | NVOR-OH-COL-001 Log — NYV]
+	Deployed white noise/ear protection; relocated sleeping surface; notified management.
+	☐ Unresolved / Active☐ Partially Mitigated☐ Resolved [Date][NYV]
+	QOL-002
+	[NYV — YYYY-MM-DD]
+	[NYV — Hours/Min]
+	[MDR-OH-COL-001 ID — NYV]
+	Work Disruption
+	[FUNC-EXP] Interruption to remote professional engineering/software duties, scheduled client videoconferences, or workstation accessibility caused by ambient acoustic intrusion, power/circuit trips, HVAC failure, or unscheduled vendor entry.
+	☐ Isolated☐ Intermittent☐ Daily☐ Continuous[NYV]
+	☐ SEV-1☐ SEV-2☐ SEV-3☐ SEV-4[NYV]
+	[PER Photo/Screen Recording ID | MCR-OH-COL-001 Comm ID — NYV]
+	Muted microphone; postponed client meetings; relocated laptop station to alternate room.
+	☐ Unresolved / Active☐ Partially Mitigated☐ Resolved [Date][NYV]
+	QOL-003
+	[NYV — YYYY-MM-DD]
+	[NYV — Hours/Min]
+	[MDR-OH-COL-001 ID — NYV]
+	Study Disruption
+	[FUNC-EXP] Inability to conduct academic research, study technical literature, or complete writing assignments within designated home workspace due to persistent environmental disturbances or forced room vacation.
+	☐ Isolated☐ Intermittent☐ Daily☐ Continuous[NYV]
+	☐ SEV-1☐ SEV-2☐ SEV-3☐ SEV-4[NYV]
+	[PER Audio Capture ID | Study Log Record — NYV]
+	Re-routed study schedule; used passive noise-dampening headsets; sought alternate study spaces.
+	☐ Unresolved / Active☐ Partially Mitigated☐ Resolved [Date][NYV]
+	QOL-004
+	[NYV — YYYY-MM-DD]
+	[NYV — Days/Hours]
+	[MDR-OH-COL-001 ID — NYV]
+	Ability to Use Apartment Rooms
+	[FUNC-EXP] Total or partial denial of access to designated apartment square footage (e.g., bedroom, bathroom, closet, living area) resulting from active ceiling leaks, drying equipment, containment plastic, or moisture staging.
+	☐ Isolated☐ Intermittent☐ Daily☐ Continuous[NYV]
+	☐ SEV-1☐ SEV-2☐ SEV-3☐ SEV-4[NYV]
+	[PER Photographic Evidence ID | Floor Plan Notation — NYV]
+	Sealed doorway to contain humidity/dust; relocated personal furniture and bedding.
+	☐ Unresolved / Active☐ Partially Mitigated☐ Resolved [Date][NYV]
+	QOL-005
+	[NYV — YYYY-MM-DD]
+	[NYV — Days/Hours]
+	[MDR-OH-COL-001 ID — NYV]
+	Ability to Use Appliances
+	[FUNC-EXP] Operational failure, electrical hazard, or safety shutdown rendering in-unit appliances (e.g., clothes dryer, washing machine, HVAC, refrigerator, cooking range, water heater) unusable for normal residential purposes.
+	☐ Isolated☐ Intermittent☐ Daily☐ Continuous[NYV]
+	☐ SEV-1☐ SEV-2☐ SEV-3☐ SEV-4[NYV]
+	[PER Operational Video ID | Maintenance Portal Ticket ID — NYV]
+	Ceased operating appliance pending inspection; stored perishables in secondary cooler; routed manual laundry.
+	☐ Unresolved / Active☐ Partially Mitigated☐ Resolved [Date][NYV]
+	QOL-006
+	[NYV — YYYY-MM-DD]
+	[NYV — Hours/Min]
+	[MDR-OH-COL-001 ID — NYV]
+	Ability to Maintain Cleanliness
+	[FUNC-EXP] Impediment to basic household sanitary maintenance caused by recurring building-envelope water intrusion, residual drywall dust, sewage backup, stagnant drain water, or pest incursions.
+	☐ Isolated☐ Intermittent☐ Daily☐ Continuous[NYV]
+	☐ SEV-1☐ SEV-2☐ SEV-3☐ SEV-4[NYV]
+	[PER Swab/Surface Photo ID | Maintenance Ticket — NYV]
+	Manual cleanup with protective gear; staged absorbent toweling/buckets; requested HEPA vacuuming.
+	☐ Unresolved / Active☐ Partially Mitigated☐ Resolved [Date][NYV]
+	QOL-007
+	[NYV — YYYY-MM-DD]
+	[NYV — Hours/Days]
+	[MDR-OH-COL-001 ID — NYV]
+	Temperature Discomfort
+	[FUNC-EXP] Indoor ambient living temperatures breaching acceptable Columbus habitable ranges, verified by calibrated data logger/thermometer (e.g., temperatures falling below 68°F during heating season or exceeding safe thresholds).
+	☐ Isolated☐ Intermittent☐ Daily☐ Continuous[NYV]
+	☐ SEV-1☐ SEV-2☐ SEV-3☐ SEV-4[NYV]
+	[PER Datalogger CSV Export | Thermometer Display Photo — NYV]
+	Deployed supplemental electric space heaters or fans; wore multiple layers; logged hourly temperature variations.
+	☐ Unresolved / Active☐ Partially Mitigated☐ Resolved [Date][NYV]
+	QOL-008
+	[NYV — YYYY-MM-DD]
+	[NYV — Hours/Min]
+	[NV-### / MDR-OH-COL-001 ID — NYV]
+	Noise Disturbance
+	[FUNC-EXP] Continuous or recurrent structural, mechanical, plumbing, or building-component acoustic disturbance interfering with peace, rest, or communication, cross-referenced with companion Noise & Vibration Log (NVOR-OH-COL-001).
+	☐ Isolated☐ Intermittent☐ Daily☐ Continuous[NYV]
+	☐ SEV-1☐ SEV-2☐ SEV-3☐ SEV-4[NYV]
+	[NVOR-OH-COL-001 Log ID | Decibel Meter Recording ID — NYV]
+	Closed interior doors; documented sound pressure levels (dBA/dBC); submitted formal noise inquiry.
+	☐ Unresolved / Active☐ Partially Mitigated☐ Resolved [Date][NYV]
+	QOL-009
+	[NYV — YYYY-MM-DD]
+	[NYV — Hours/Min]
+	[MDR-OH-COL-001 ID — NYV]
+	Property Access Limitations
+	[FUNC-EXP] Physical restrictions impeding entry, egress, interior pathways, balcony access, or storage areas; or broad, repeated vendor entry windows compelling resident presence and restricting personal mobility.
+	☐ Isolated☐ Intermittent☐ Daily☐ Continuous[NYV]
+	☐ SEV-1☐ SEV-2☐ SEV-3☐ SEV-4[NYV]
+	[PER Hallway/Entryway Photo ID | Notice of Entry Letter — NYV]
+	Rerouted movement within unit; maintained on-site presence during broad 8-hour vendor inspection windows.
+	☐ Unresolved / Active☐ Partially Mitigated☐ Resolved [Date][NYV]
+	QOL-010
+	[NYV — YYYY-MM-DD]
+	[NYV — Days/Hours]
+	[MDR-OH-COL-001 ID — NYV]
+	Changes to Daily Routines
+	[FUNC-EXP] Alteration of personal schedule or relocation of basic life functions (e.g., showering at alternate facility, utilizing commercial laundromats, dining out due to kitchen inoperability, or shifting sleep hours).
+	☐ Isolated☐ Intermittent☐ Daily☐ Continuous[NYV]
+	☐ SEV-1☐ SEV-2☐ SEV-3☐ SEV-4[NYV]
+	[PER Off-site Receipts ID | Daily Calendar Annotation — NYV]
+	Transported clothing to off-site laundromat; altered cooking schedule; rearranged client calls.
+	☐ Unresolved / Active☐ Partially Mitigated☐ Resolved [Date][NYV]
+	QOL-011
+	[NYV — YYYY-MM-DD]
+	[NYV — Hours/Min]
+	[MDR-OH-COL-001 ID — NYV]
+	Additional Time Spent on Maintenance
+	[FUNC-EXP] Contemporaneous accounting of resident administrative and custodial hours expended inspecting conditions, capturing evidentiary media, submitting portal tickets, following up with management, and escorting vendors. (Non-monetized tracking; financial wage assertions strictly segregated to FDER-OH-COL-001).
+	☐ Isolated☐ Intermittent☐ Daily☐ Continuous[NYV]
+	☐ SEV-1☐ SEV-2☐ SEV-3☐ SEV-4[NYV]
+	[MCR Communication Log ID | Evidence Upload Metadata — NYV]
+	Logged detailed chronological records; compiled evidence packages; escorted service contractors.
+	☐ Unresolved / Active☐ Partially Mitigated☐ Resolved [Date][NYV]
+	SECTION 3.0 — WEEKLY QUALITY OF LIVING IMPACT SUMMARY
+Reporting Week
+	Active Deficiency IDs
+	Total Disrupted Hours (Sleep / Work / Study)
+	Rooms / Appliances Impaired
+	Administrative Time Spent on Maintenance
+	Peak Severity Recorded
+	Weekly Narrative Summary (Factual operational synthesis distinguishing personal experience from clinical/financial conclusions)
+	WK-01[NYV — YYYY-MM-DD to YYYY-MM-DD]
+	[MDR-### — NYV]
+	0.0 hrs [NYV]
+	[NYV]
+	0.0 hrs [NYV]
+	[NYV]
+	Initial baseline tracking window. Contemporaneous functional impacts logged without clinical diagnostic assertions or monetized damage conclusions.
+	WK-02[NYV — YYYY-MM-DD to YYYY-MM-DD]
+	[MDR-### — NYV]
+	0.0 hrs [NYV]
+	[NYV]
+	0.0 hrs [NYV]
+	[NYV]
+	Tracking ongoing operational interruptions, appliance functional statuses, and environmental readings across residential zones.
+	WK-03[NYV — YYYY-MM-DD to YYYY-MM-DD]
+	[MDR-### — NYV]
+	0.0 hrs [NYV]
+	[NYV]
+	0.0 hrs [NYV]
+	[NYV]
+	Aggregation of weekly habitability interruptions, room access limitations, and vendor entry coordination burdens.
+	WK-04[NYV — YYYY-MM-DD to YYYY-MM-DD]
+	[MDR-### — NYV]
+	0.0 hrs [NYV]
+	[NYV]
+	0.0 hrs [NYV]
+	[NYV]
+	Weekly synthesis of unresolved maintenance issues and corresponding daily residential routine modifications.
+	SECTION 4.0 — MONTHLY QUALITY OF LIVING IMPACT SUMMARY
+Reporting Month
+	Total Logged Impact Events
+	Cumulative Disruption Hours (Sleep / Work / Study)
+	Cumulative Days of Partial Room / Appliance Loss
+	Cumulative Administrative Time on Maintenance
+	Cross-Reference to Financial Register (FDER-OH-COL-001) & Notices (MCR / FWN)
+	Monthly Trend & Resolution Assessment
+	MO-01[NYV — YYYY-MM]
+	0 [NYV]
+	0.0 hrs [NYV]
+	0 days [NYV]
+	0.0 hrs [NYV]
+	FDER-OH-COL-001: Item Ref [NYV]MCR-OH-COL-001: Notice Ref [NYV]FWN-OH-COL-001: Notice Ref [NYV]
+	Initial baseline monitoring month. Evaluates maintenance response velocity against documented loss of residential use.
+	MO-02[NYV — YYYY-MM]
+	0 [NYV]
+	0.0 hrs [NYV]
+	0 days [NYV]
+	0.0 hrs [NYV]
+	FDER-OH-COL-001: Item Ref [NYV]MCR-OH-COL-001: Notice Ref [NYV]FWN-OH-COL-001: Notice Ref [NYV]
+	Longitudinal trend assessment evaluating recurrence of environmental and mechanical disruptions.
+	MO-03[NYV — YYYY-MM]
+	0 [NYV]
+	0.0 hrs [NYV]
+	0 days [NYV]
+	0.0 hrs [NYV]
+	FDER-OH-COL-001: Item Ref [NYV]MCR-OH-COL-001: Notice Ref [NYV]FWN-OH-COL-001: Notice Ref [NYV]
+	Quarterly cumulative habitability impact evaluation for legal portfolio review.
+	SECTION 5.0 — CUSTODIAN ATTESTATION & EVIDENTIARY BOUNDARY SIGN-OFF
+I, Jaime A. Hernandez, hereby certify and attest under penalty of evidentiary disqualification:
+
+
+1. Factual Authenticity & Zero Fabrication: All entries, recorded durations, physical observations, and functional disruptions compiled within this Quality of Living Impact Report (QOLIR-OH-COL-001) reflect truthful, contemporaneous, and factual personal experiences. Zero incidents, dates, or environmental measurements have been fabricated or simulated.
+2. Strict Non-Clinical Boundary: I recognize and affirm that entries documenting sleep disruption, stress, thermal discomfort, or environmental nuisance represent factual observations of daily living conditions and do not constitute clinical medical, psychiatric, or psychological diagnoses. Any medical assessments relating to these conditions shall originate solely from qualified, licensed medical providers.
+3. Strict Non-Financial Boundary: All administrative time logs and operational burdens documented herein reflect non-monetized time tracking maintained to demonstrate good-faith residential diligence. All economic assertions, rent reduction calculations, and compensatory damages evaluations are segregated into FDER-OH-COL-001 for formal legal review under Ohio law.
+4. Portfolio Integration: This log serves as an integrated component of the Apartment Maintenance and Legal Evidence Portfolio (AMLEP-OH-COL-001), supporting truth-in-evidence standards across all municipal code enforcement, rent escrow, and leasehold proceedings.
+
+
+Resident / Evidence Custodian:
+
+
+Jaime A. Hernandez
+Resident / Evidence Custodian
+
+
+Date Signed: Date
